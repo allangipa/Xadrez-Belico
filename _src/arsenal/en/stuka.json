@@ -1,0 +1,221 @@
+{
+  "_nota": "Faithful translation of ../stuka.json. Fixed fields come from the original.",
+  "nome": "Junkers Ju 87 Stuka",
+  "nome_busca": "Stuka (Ju 87)",
+  "papel": "two-seat dive bomber",
+  "pais": "Germany",
+  "periodo": "1937–1945",
+  "pergunta": "Why did the aircraft that opened the war in Poland have to be withdrawn from the Battle of Britain in August 1940?",
+  "resumo": "Junkers Ju 87 Stuka: specs for the Ju 87 B, the dive, the siren and why it left the Battle of Britain in August 1940. Every figure sourced.",
+  "abertura": [
+    "Stuka is short for Sturzkampfflugzeug, dive combat aircraft. The Ju 87, designed by Hermann Pohlmann for Junkers, first flew on 17 September 1935 and dropped the first bombs of the Second World War, at 4:26 a.m. on 1 September 1939.",
+    "It was slow, with fixed landing gear, and it hit the target like few aircraft of its time. While the Luftwaffe ruled the sky, it was the artillery that flew ahead of the tanks. Over England, in August 1940, it met fighters in numbers, and the sums changed. This page deals above all with the Ju 87 B, the version of 1939 and 1940."
+  ],
+  "numeros": [
+    {
+      "valor": "5,700–6,500",
+      "rotulo": "built from 1936 to 1944: the total changes with the source"
+    },
+    {
+      "valor": "500 kg",
+      "rotulo": "of bombs on the Ju 87 B: in the most cited arrangement, one of 250 kg under the fuselage and four of 50 kg under the wings"
+    },
+    {
+      "valor": "370–390 km/h",
+      "rotulo": "top speed of the Ju 87 B, depending on the source"
+    },
+    {
+      "valor": "6 g",
+      "rotulo": "in the automatic pull-out from the dive, made at between 60 and 90 degrees, according to Manfred Griehl, as cited by the English Wikipedia"
+    },
+    {
+      "valor": "109",
+      "rotulo": "Ju 87s sent against England on 18 August 1940; from 16 to 18 did not return or were beyond repair, depending on the source"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designation",
+      "valor": "Junkers Ju 87, nicknamed Stuka, from Sturzkampfflugzeug (dive combat aircraft). Designed by Hermann Pohlmann",
+      "nota": "The origin of the nickname is in the RAF Museum entry; the designer's name, in the English Wikipedia."
+    },
+    {
+      "item": "Manufacturers",
+      "valor": "Junkers and Weserflug. Up to 30 November 1944, 559 aircraft at Junkers and 5,193 at Weserflug",
+      "nota": "Table in the German Wikipedia. Manfred Griehl, as cited by the English Wikipedia, gives 5,930 for Weserflug."
+    },
+    {
+      "item": "First flight",
+      "valor": "17 September 1935, with the V1 prototype",
+      "nota": "English and German Wikipedias. The first prototype used a British Rolls-Royce Kestrel engine, according to P. Antill."
+    },
+    {
+      "item": "Entry into service",
+      "valor": "1937 in the Chicago museum entry and in the German Wikipedia; 1936 in the English Wikipedia infobox. Three Ju 87 As went to Spain with the Condor Legion in January 1938",
+      "nota": "The deployment to Spain is from John Weal, as cited by the English Wikipedia."
+    },
+    {
+      "item": "Total production",
+      "valor": "more than 5,700 in P. Antill and in Richard Rule; 5,752 up to November 1944 in the German Wikipedia; about 6,000 in the lead of the English Wikipedia; about 6,500 in Manfred Griehl, as cited by the same Wikipedia, and at the Chicago museum"
+    },
+    {
+      "item": "How many Ju 87 Bs",
+      "valor": "697 B-1s, from September 1938 to May 1940, and 225 B-2s, from February to October 1940",
+      "nota": "Table in the German Wikipedia. Griehl, as cited by the English Wikipedia, gives the same 697 B-1s and 129 B-2s up to 30 June 1940. At the start of the war there were 336 B-1s."
+    },
+    {
+      "item": "Crew",
+      "valor": "2: the pilot and, back to back with him, the radio operator and gunner"
+    },
+    {
+      "item": "Dimensions",
+      "valor": "13.80 m wingspan; 11.00 m long and 3.77 m high in the German Wikipedia. The Chicago museum measures its B-2 at 45 feet 4 inches of wingspan, 35 feet 6 inches of length and 12 feet 9 inches of height",
+      "nota": "The two sources agree on the wingspan; on the length, the museum's measurements give about 10.8 m."
+    },
+    {
+      "item": "Weight",
+      "valor": "4,250 kg loaded and about 2,750 kg empty, for the B-1, in the German Wikipedia; 9,300 pounds, about 4,200 kg, for the Chicago museum's B-2"
+    },
+    {
+      "item": "Engine",
+      "valor": "Junkers Jumo 211, a liquid-cooled inverted V-12, with 1,200 PS on the Ju 87 B",
+      "nota": "Griehl, as cited by the English Wikipedia, and P. Antill put the 1,200 PS Jumo 211 D on the B-1 already. The German Wikipedia gives the B-1 the Jumo 211 A, of 1,000 PS, and only the B-2 the one of 1,200."
+    },
+    {
+      "item": "Armament",
+      "valor": "two MG 17 machine guns of 7.92 mm in the wings, fixed to fire forward, and one flexible MG 15 of 7.92 mm in the rear position"
+    },
+    {
+      "item": "Bombs",
+      "valor": "up to 500 kg. The most cited arrangement is one bomb of 250 kg under the fuselage and four of 50 kg under the wings; the other option was a single one, of 500 kg, under the fuselage",
+      "nota": "German Wikipedia, which allows 1,000 kg in overload; the site Battle of Britain 1940; Stephan Wilkinson speaks of a main bomb of 1,100 pounds."
+    },
+    {
+      "item": "Top speed",
+      "valor": "230 miles per hour in John Correll, about 370 km/h; 232 miles per hour (374 km/h) at 13,500 feet on the site Battle of Britain 1940; 242 miles per hour in Richard Rule; 390 km/h in the German Wikipedia",
+      "nota": "Helmut Erfurth, as cited by the English Wikipedia, gives 340 km/h near the ground."
+    },
+    {
+      "item": "Dive",
+      "valor": "angle of 60 to 90 degrees, with the speed held between 500 and 600 km/h by the dive brakes under the wings; automatic pull-out at 6 g",
+      "nota": "Griehl, as cited by the English Wikipedia. Stephan Wilkinson gives 375 miles per hour in the dive and a pull-out at between 5 and 6 g; the RAF Museum records the brakes and the automatic pull-out."
+    },
+    {
+      "item": "Ceiling and range",
+      "valor": "8,000 m service ceiling and 550 km range with the normal bomb load, for the B-1",
+      "nota": "German Wikipedia; no second source was found for the two figures."
+    },
+    {
+      "item": "Siren",
+      "valor": "a noise device driven by a small propeller of 70 cm, on each landing gear leg; it cost from 20 to 25 km/h of speed and was removed by many units",
+      "nota": "The loss of speed is from Griehl, as cited by the English Wikipedia. The removal is in Stephan Wilkinson, who records occasional use until 1943."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "What it was for",
+      "paragrafos": [
+        "The Ju 87 was the Luftwaffe's precision piece: it carried a bomb to a small target, a bridge, a battery, a ship, a bunker, and put it on top of it. Stephan Wilkinson writes that a good hit fell on the target or at most 15 feet, about 4.5 meters, from the center. No level bomber of 1939 could do that.",
+        "In Poland, in 1939, and in the West, in 1940, it served as artillery for the armored columns, which moved faster than the guns. At the crossing of the Meuse at Sedan, according to the English Wikipedia, the Stukas flew 300 sorties against the French positions.",
+        "John Correll sums up the condition for that success: the Stuka made its name in the lightning war under German air supremacy."
+      ]
+    },
+    {
+      "titulo": "Strengths",
+      "paragrafos": [
+        "The first is the dive. The brakes under the wings held the speed down, and the pilot had time to point the whole aircraft at the target. According to Manfred Griehl, as cited by the English Wikipedia, a light on the altimeter signaled the height at which to release the bomb, generally 450 meters at the least; a U-shaped fork swung the bomb clear of the propeller disc; and the aircraft came out of the dive by itself, at 6 g, even if the pilot lost his vision for a few moments. For Wilkinson, the Ju 87 was one of the few dive bombers capable of a truly vertical dive.",
+        "The second is its ruggedness and ease of handling. The fixed gear could take a bad airstrip, and the pilots, Wilkinson records, described an aircraft that was easy to fly and to land. P. Antill adds that it was very hard to bring down with anti-aircraft fire.",
+        "The third is fear. The RAF Museum speaks of a characteristic and terrifying scream, and Correll, of a psychological effect that added to that of the bombs. It was against troops and civilians with no air defense that the siren made its name."
+      ]
+    },
+    {
+      "titulo": "Weak points",
+      "paragrafos": [
+        "It was slow, and slower still when loaded. The sources give from 370 to 390 km/h of top speed for the Ju 87 B, against more than 350 miles per hour for a Spitfire, about 560 km/h, in Correll's comparison. A University of Chicago page on the Luftwaffe calls it the slowest operational aircraft of the Battle of Britain.",
+        "The worst moment came after the bomb. Coming out of the dive, low and without speed, the Stuka climbed slowly, exposed to ground fire and to fighters. Its defense was a single machine gun facing backward.",
+        "And it depended on others. Antill describes it as highly vulnerable to interception by fighters, except where air superiority was assured. On 18 August 1940, according to Alfred Price, as cited by the English Wikipedia, the German fighters were twice as many as the British and even so could not protect the Stukas: the escort was spread over a front of 30 miles."
+      ]
+    },
+    {
+      "titulo": "After 1940",
+      "paragrafos": [
+        "The Ju 87 did not end over England. Antill notes that most of the production comes after 1940: the D version, with an engine of about 1,400 hp and more armor, entered service in 1941, with 476 delivered that year and 917 in 1942. That was the one that flew in the Mediterranean and on the Eastern Front.",
+        "In 1943 came the Ju 87 G, without dive brakes, with a 37 mm cannon under each wing, to hunt tanks. According to Griehl, as cited by the English Wikipedia, only a handful of them arrived in time for the battle of Kursk; 208 of the G-2 version were built. Hans-Ulrich Rudel, the best-known pilot of the type, claimed 519 Soviet tanks, in Wilkinson's account.",
+        "By day, the problem of 1940 came back. Antill writes that in 1943 the Ju 87s were being punished by the growing power of Soviet aviation, and the final versions went over to night attack."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "On 18 August 1940, the hardest day, on which both sides suffered the highest casualties of the campaign, the Ju 87 dive bomber left the battle."
+    }
+  ],
+  "veredito": [
+    "On the board, the Stuka is the piece that only plays well when another one is watching its back. With the sky clear of enemy fighters, it was the Luftwaffe's most precise weapon and was worth an artillery that kept up with the tanks.",
+    "Without that guard, it became a target. The England of August 1940 showed that in a few days, and the Eastern Front repeated the lesson from 1943 on. The aircraft did not get worse from one year to the next; what changed was who ruled the sky it flew in."
+  ],
+  "mitos": [
+    {
+      "circula": "Every Stuka dived with its siren on, the whole war.",
+      "registro": "The siren was fitted to the Ju 87 B and cost from 20 to 25 km/h of speed, according to Manfred Griehl, as cited by the English Wikipedia. Many units removed it, records Stephan Wilkinson, who finds reports of occasional use until 1943. In its place, whistles were used on the fins of the bombs."
+    },
+    {
+      "circula": "The Germans called the siren the Trumpet of Jericho.",
+      "registro": "The sources disagree. Stephan Wilkinson and Richard Rule give the nickname as being of the period. The German Wikipedia, on the basis of Wolfgang Thamm, says that the name only came to be used for the siren, by mistake, from the 1950s on, and that the real Jericho devices were cardboard tubes attached to the fins of the bombs."
+    },
+    {
+      "circula": "The Stuka was the invincible weapon of the lightning war.",
+      "registro": "It worked where the Luftwaffe held the sky. In Poland, according to John Weal, as cited by the English Wikipedia, 31 Ju 87s were lost in the whole campaign. Over England, by the Luftwaffe quartermaster's records cited by the same Wikipedia, 59 were destroyed and 33 damaged in six weeks."
+    },
+    {
+      "circula": "After the Battle of Britain, the Stuka left the stage.",
+      "registro": "It left the daylight attacks on England. Göring withdrew it on 19 August 1940, according to John Correll, until the enemy fighter force was broken. Production went on until 1944, most of it after 1940, and Wilkinson records that a Ju 87 flew the Luftwaffe's last ground-attack mission, on 4 May 1945."
+    }
+  ],
+  "perguntas": [
+    {"p": "What does Stuka mean?", "r": "It is short for Sturzkampfflugzeug, dive combat aircraft in German. The name applied to any dive bomber, but it stuck to the Junkers Ju 87."},
+    {"p": "How many Stukas were built?", "r": "The sources disagree: more than 5,700 in P. Antill, 5,752 up to November 1944 in the German Wikipedia, about 6,500 in Manfred Griehl and at the Chicago museum."},
+    {"p": "How fast was the Stuka?", "r": "The Ju 87 B reached somewhere between 370 and 390 km/h, depending on the source. In the dive, the brakes held the aircraft between 500 and 600 km/h."},
+    {"p": "Why did the Stuka make that noise when it dived?", "r": "Because of a wind-driven siren on each landing gear leg, put there to frighten. It cost from 20 to 25 km/h of speed, and many units removed it."},
+    {"p": "Why did the Stuka leave the Battle of Britain?", "r": "Because it was slow and depended on escort. On 18 August 1940, of 109 Ju 87s sent, between 16 and 18 were lost, depending on the source, and Göring withdrew the type the following day, according to John Correll."}
+  ],
+  "fontes": [
+    {
+      "texto": "RAF Museum, collection entry for the Junkers Ju 87 G-2."
+    },
+    {
+      "texto": "Griffin Museum of Science and Industry, Chicago, collection entry for the Junkers Ju 87 B-2."
+    },
+    {
+      "texto": "John T. Correll, \"How the Luftwaffe Lost the Battle of Britain\", Air Force Magazine, August 2008."
+    },
+    {
+      "texto": "Stephan Wilkinson, \"Screaming Bird of Prey\", Aviation History, September 2013 (HistoryNet)."
+    },
+    {
+      "texto": "P. Antill, \"Junkers Ju87 Stuka\", History of War, 2007."
+    },
+    {
+      "texto": "Richard Rule, \"The Stuka\", WWII History (Warfare History Network)."
+    },
+    {
+      "texto": "Encyclopaedia Romana, University of Chicago, page on the Ju 87 in the Battle of Britain."
+    },
+    {
+      "texto": "Battle of Britain 1940, \"Junkers Ju 87 Stuka\" (site with no list of sources)."
+    },
+    {
+      "texto": "Manfred Griehl (2001), John Weal (1997), Helmut Erfurth (2004), John Ward (2004) and Walter Boyne (1994), as cited by the English Wikipedia; Alfred Price, The Hardest Day, 2010 edition, as cited by the English Wikipedia; Wolfgang Thamm, Fliegerbomben, 2003, as cited by the German Wikipedia."
+    },
+    {
+      "texto": "Junkers Ju 87 — English Wikipedia."
+    },
+    {
+      "texto": "Junkers Ju 87 — German Wikipedia."
+    },
+    {
+      "texto": "The Hardest Day — English Wikipedia (for 18 August 1940)."
+    }
+  ],
+  "imagens": []
+}

@@ -232,6 +232,17 @@ só, em português.
 Inglês e espanhol completos desde 03/10/2026: as 20 batalhas, os 6 temas
 (`_src/temas.en.json`, `_src/temas.es.json`), Sobre, Contato e Privacidade. Na trava de bastidor, "TODO" só reprova em maiúscula ("todo" é palavra em espanhol).
 
+**Texto longo dos temas.** Cada tema pode ter o campo opcional `secoes`
+(2 a 6 itens `{titulo, paragrafos}`), que sai entre a introdução e os cartões
+das batalhas: é a campanha lida inteira. Só repete fatos das páginas das
+batalhas-membro; as traduções levam as mesmas seções e passam pela conferência
+de números.
+
+**Método.** `metodo.html` é página fixa: o texto em português mora em
+`pagina_metodo()` no `build.py`; inglês e espanhol, em
+`_src/paginas/<id>/metodo.html`. Toda correção publicada entra no fim da lista
+"Registro de correções", nos três idiomas.
+
 ### Traduzir uma batalha (o fluxo)
 
 1. Copie `_src/batalhas/NN-slug.json` para `_src/batalhas/en/NN-slug.json`

@@ -1,0 +1,223 @@
+{
+  "_nota": "Faithful translation of ../enterprise.json. Fixed fields come from the original.",
+  "nome": "USS Enterprise (CV-6)",
+  "nome_busca": "USS Enterprise aircraft carrier",
+  "papel": "fleet carrier, Yorktown class",
+  "pais": "United States",
+  "periodo": "1938–1947",
+  "pergunta": "How did a 1938 aircraft carrier, hit on six occasions, make it through the whole war in the Pacific?",
+  "resumo": "USS Enterprise (CV-6): specs for the American aircraft carrier that escaped Pearl Harbor and fought at Midway. Every figure sourced and graded.",
+  "abertura": [
+    "The Enterprise was the second carrier of the Yorktown class, launched in 1936 and commissioned into the United States Navy in May 1938. On her shakedown cruise she crossed the Equator and visited Rio de Janeiro, from 25 August to 3 September of that year.",
+    "The report the U.S. Navy wrote about her in 1947 calls her war record unique in length of active service, in destruction inflicted on the enemy and in the number of damages she survived. She was at sea on the morning of Pearl Harbor, launched the bombers that hit three Japanese carriers at Midway and only left the line in May 1945, with a suicide plane in her flight deck. This page separates what the American naval record says from what fame has added."
+  ],
+  "numeros": [
+    {
+      "valor": "20",
+      "rotulo": "battle stars by the U.S. Navy's count today; the Bureau of Ships report of 1947 speaks of 18 out of a possible 22"
+    },
+    {
+      "valor": "6 times",
+      "rotulo": "damaged by the enemy, with 13 hits or near-misses by bombs and suicide planes, according to the 1947 damage report"
+    },
+    {
+      "valor": "71",
+      "rotulo": "enemy ships sunk by her aircraft, alone or jointly, and 192 damaged, in the same report"
+    },
+    {
+      "valor": "32.5–33 knots",
+      "rotulo": "top speed, about 60 km/h: 32.5 in the design, 33 in the Navy's ship dictionary"
+    },
+    {
+      "valor": "≈ 80",
+      "rotulo": "aircraft carried: 81 on board on 30 June 1938, in four squadrons of 18 to 20 machines"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designation",
+      "valor": "USS Enterprise (CV-6), second ship of the Yorktown class and seventh of the U.S. Navy to bear the name. Reclassified CVA-6 in 1952 and CVS-6 in 1953, already in reserve",
+      "nota": "The U.S. Navy's ship dictionary (DANFS) and War Damage Report No. 59 of the Bureau of Ships, of 1947."
+    },
+    {
+      "item": "Builder and construction",
+      "valor": "Newport News Shipbuilding & Dry Dock Co., in Newport News, Virginia. Ordered on 3 August 1933; keel laid on 16 July 1934; launched on 3 October 1936; commissioned on 12 May 1938",
+      "nota": "All four dates are in the 1947 report; the last three are also in DANFS."
+    },
+    {
+      "item": "Disposal",
+      "valor": "decommissioned on 17 February 1947, at Bayonne, New Jersey; stricken from the Navy list on 2 October 1956; sold for scrap on 1 July 1958, for 561,333 dollars; broken up at Kearny by February 1960",
+      "nota": "DANFS. The English Wikipedia gives May 1960 for the end of the scrapping."
+    },
+    {
+      "item": "Standard displacement",
+      "valor": "19,800 tons in DANFS; 19,900 tons, before the side blisters, in the Bureau of Ships report",
+      "nota": "Long tons, the American naval unit of the time."
+    },
+    {
+      "item": "Full load displacement",
+      "valor": "about 25,500 tons as built; 32,060 tons after the 1943 refit",
+      "nota": "No open primary source carries these numbers. The first is in the English Wikipedia and, as 25,484, in Naval Encyclopedia; the second, only in Wikipedia, without a footnote."
+    },
+    {
+      "item": "Length",
+      "valor": "809 feet 6 inches (246.7 m) overall as built; 827 feet 4 inches (252.2 m) after 1943; 770 feet (234.7 m) between perpendiculars",
+      "nota": "The first number is from DANFS; the other two, from the 1947 report. Conversions to meters made here."
+    },
+    {
+      "item": "Beam and draft",
+      "valor": "beam of 83 feet 1 inch (25.3 m) at the hull and of 95 feet 4.5 inches (29.1 m) with the 1943 blisters; extreme width of 114 feet (34.7 m); draft of 28 feet (8.5 m)",
+      "nota": "DANFS and the 1947 report. The draft and the extreme width come from DANFS alone."
+    },
+    {
+      "item": "Propulsion and power",
+      "valor": "nine Babcock & Wilcox boilers, geared steam turbines and four shafts, with 120,000 shp. The turbines are Parsons in the English Wikipedia and Westinghouse in Naval Encyclopedia",
+      "nota": "No open primary source gives the power. The 1947 report confirms the four shafts and the high-pressure turbines numbered 1 to 4."
+    },
+    {
+      "item": "Speed",
+      "valor": "32.5 knots in the design, according to the 1947 report; 33 knots in DANFS",
+      "nota": "About 60 to 61 km/h, in a conversion made here."
+    },
+    {
+      "item": "Range",
+      "valor": "12,500 nautical miles at 15 knots in the English Wikipedia; 12,000 nautical miles at 15 knots in Naval Encyclopedia",
+      "nota": "No open primary source. In kilometers, from 22 thousand to 23 thousand, in a conversion made here."
+    },
+    {
+      "item": "Embarked air group",
+      "valor": "80 aircraft in DANFS. On 30 June 1938 there were 81 on board. On 30 November 1941, 19 Wildcat fighters, 38 Dauntless dive bombers and 18 Devastator torpedo bombers, plus four utility aircraft",
+      "nota": "The English Wikipedia gives 96 as the maximum and 80 to 90 as the average."
+    },
+    {
+      "item": "Elevators and catapults",
+      "valor": "three elevators; two hydraulic catapults on the flight deck and one set athwartships on the hangar deck",
+      "nota": "DANFS. After Midway, it records the removal of the forward auxiliary elevator and of catapults, without making clear which; the 1947 report records the replacement of the two on the flight deck by a newer model in 1943."
+    },
+    {
+      "item": "Armament as built",
+      "valor": "eight 5-inch (127 mm) 38-caliber dual-purpose guns; four quadruple 1.1-inch (28 mm) mounts; 24 .50-inch machine guns",
+      "nota": "The 5-inch guns are in DANFS; the rest, in the English Wikipedia and in Naval Encyclopedia."
+    },
+    {
+      "item": "Wartime anti-aircraft armament",
+      "valor": "March 1942: almost all the .50 machine guns come off and 30 guns of 20 mm go on. September and October 1942: 12 more of 20 mm, and four quadruple 40 mm mounts in place of four of 1.1 inch. 1943 refit: eight more twin 40 mm mounts and several of 20 mm",
+      "nota": "DANFS and the 1947 report. The English Wikipedia gives 54 barrels of 40 mm and 32 of 20 mm in September 1945."
+    },
+    {
+      "item": "Armor",
+      "valor": "belt of 2.5 to 4 inches (64 to 102 mm) at the waterline; protective deck of special steel of 1.5 inch (38 mm); bulkheads of 4 inches. The flight deck was of wood, unarmored",
+      "nota": "Thicknesses from the English Wikipedia and from Naval Encyclopedia, which cites Friedman and the Conway's yearbook. The 1947 report mentions the belt and the special steel plating, without giving the thickness of the belt."
+    },
+    {
+      "item": "Crew",
+      "valor": "2,919 in DANFS; 2,217 in 1941 in the English Wikipedia; 2,175 in 1942 in Naval Encyclopedia",
+      "nota": "DANFS does not say what date its number refers to."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "What it was for",
+      "paragrafos": [
+        "A fleet carrier is an airfield that moves at more than 30 knots. The armament that counts is not the guns: it is the aircraft. The damage report the Bureau of Ships wrote about the Enterprise in 1947 calls the aircraft the ship's big guns.",
+        "The Yorktown class was born of the limits of the Washington Treaty. According to the same report, the design began in 1931, with the lessons of the Ranger, and raised the displacement from 14,500 to 19,900 tons and the speed from 29.5 to 32.5 knots. The air group had four squadrons: one of fighters, one of dive bombers, one of scouts, also with dive bombers, and one of torpedo bombers.",
+        "At the end of the war the role changed. From December 1944 the Enterprise carried an air group trained to fly at night. At Iwo Jima, according to DANFS, she kept aircraft in the air without a break for 174 hours, from 23 February to 2 March 1945."
+      ]
+    },
+    {
+      "titulo": "Strengths",
+      "paragrafos": [
+        "The first is damage control. The 1947 report counts six occasions of damage by enemy action, with 13 hits or near-misses, plus a fire started by an American 5-inch shell. It concludes that, in every case but one, the damage control organization prevented serious consequences and kept the ship in action.",
+        "The second is radar. According to DANFS, the Enterprise was one of the six ships that received the CXAM-1 radar, from the U.S. Navy's first radar contract, and was already operating it at Midway.",
+        "The third is the capacity to take new weapons. The ship left the yard with machine guns and 1.1-inch guns and ended the war covered in guns of 20 and of 40 mm. The extra weight forced the fitting of side blisters in 1943, which widened the hull by 3.7 meters, by a calculation made here, and restored her stability."
+      ]
+    },
+    {
+      "titulo": "Weak points",
+      "paragrafos": [
+        "The original anti-aircraft defense was weak. After the first attack the ship suffered, on 1 February 1942, the air group itself asked that the anti-aircraft batteries be improved and increased as soon as could be, DANFS records.",
+        "The flight deck was not armored, and bombs went through it. On 24 August 1942, in the Eastern Solomons, three bombs killed 74 men and wounded 95, and the firefighting water ran down a duct and jammed the rudder hard to starboard for 38 minutes. At Santa Cruz, on 26 October, there were 44 dead and 75 wounded.",
+        "There were defects of material. The cast-iron pedestals of the turbines cracked under the shock of underwater explosions in 1942 and again in 1945, and the 1947 report notes that the riveted seams of the original hull opened where the welded plating of the blisters held.",
+        "The last blow came on 14 May 1945: a suicide Zero fighter went into the flight deck just aft of the forward elevator. It killed 14 men; the wounded number 68 in the current version of DANFS and 34 in the old edition. It was the only damage that took the ship out of combat. After the war, the letter Truman approved on the fate of the ship said that modern aircraft could no longer operate in combat from that flight deck."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "She was not in the harbor. She was returning from delivering fighters to Wake and was due back on 6 December, but was delayed by bad weather. The Utah, a former battleship converted into a target ship, sunk that morning, occupied the berth meant for the Enterprise. The Pacific Fleet's other two carriers were also away."
+    },
+    {
+      "texto": "With the Hornet, she formed Spruance's Task Force 16. Her torpedo squadron, VT-6, lost 9 of 14 aircraft without landing a torpedo. Wade McClusky's dive bombers, lost and at the limit of their fuel, followed the destroyer Arashi to the Japanese force: they landed at least four bombs on the Kaga, and Richard Best put one into the Akagi. In the afternoon, bombers from the Enterprise, with Yorktown aircraft that had landed on her, landed four bombs on the Hiryū."
+    }
+  ],
+  "veredito": [
+    "On the board, the Enterprise was not a piece without flaws. The damage report itself shows a 1934 hull with cast iron in the machinery, riveted seams and a flight deck that bombs went through.",
+    "What she was worth was being there. The 1947 report records that she served with the fleet the whole war, steamed more than 275 thousand miles and missed only the Battle of the Coral Sea and three operations in the Southwest Pacific. A piece that never leaves the board ends up playing more moves than the others."
+  ],
+  "mitos": [
+    {
+      "circula": "The carriers were taken out of Pearl Harbor because Washington knew about the attack.",
+      "registro": "The Enterprise was due to dock on 6 December. The Bureau of Ships report of 1947 says she was delayed one day by bad weather, and DANFS adds that the mission to Wake and the heavy seas of 5 and 6 December pushed her arrival to the following morning."
+    },
+    {
+      "circula": "The Enterprise came through 7 December without losses.",
+      "registro": "The ship was not attacked, but her aircraft were. The Dauntless bombers sent ahead reached Oahu in the middle of the attack, and several were shot down, one of them on colliding with a Japanese bomber. That night, American anti-aircraft fire brought down four of her six Wildcat fighters as they tried to land. All of this is in DANFS."
+    },
+    {
+      "circula": "At the end of 1942 she was the only American carrier in the Pacific.",
+      "registro": "DANFS is narrower: after Santa Cruz, she was the only American fleet carrier in operation in the South Pacific. The Saratoga was under repair, and there was an escort carrier, the Nassau, in the same area."
+    },
+    {
+      "circula": "The 20 battle stars are a number beyond dispute.",
+      "registro": "It is the number the U.S. Navy uses today, and it adds that this is three more than any other ship's. The Bureau of Ships report, written in 1947, counts 18 of 22 possible stars for carriers in the Pacific. Neither source explains the difference."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "Was the USS Enterprise at Pearl Harbor on the day of the attack?",
+      "r": "No. She was returning from delivering Marine fighters to Wake Island and was about 200 miles west of Oahu. She was due back on 6 December and was delayed by bad weather."
+    },
+    {
+      "p": "How many aircraft did the Enterprise carry?",
+      "r": "About 80. The U.S. Navy's ship dictionary gives 80, and there were 81 on board on 30 June 1938."
+    },
+    {
+      "p": "How many times was the Enterprise hit?",
+      "r": "The Bureau of Ships damage report, of 1947, counts six occasions of damage by enemy action, with 13 hits or near-misses by bombs and suicide planes, plus a fire caused by an American shell."
+    },
+    {
+      "p": "What happened to the Enterprise after the war?",
+      "r": "She was decommissioned in 1947. A veterans' association tried to turn her into a memorial in Washington, but did not raise the money. The ship was sold for scrap in 1958 and broken up by 1960."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships (DANFS), \"Enterprise VII (CV-6), 1938–1956\", by Mark L. Evans, 2017."
+    },
+    {
+      "texto": "U.S. Navy, Bureau of Ships, War Damage Report No. 59, \"U.S.S. Enterprise (CV6) War History, 7 December 1941 to 15 August 1945\", 1947 (Naval History and Heritage Command)."
+    },
+    {
+      "texto": "Naval History and Heritage Command, \"Enterprise (CV-6): The Big E\"."
+    },
+    {
+      "texto": "Dictionary of American Naval Fighting Ships, \"Enterprise\" entry in the old edition, transcribed at HyperWar."
+    },
+    {
+      "texto": "Naval Encyclopedia, \"Yorktown class aircraft carriers\"."
+    },
+    {
+      "texto": "Norman Friedman, U.S. Aircraft Carriers: An Illustrated Design History, 1983; Conway's All the World's Fighting Ships 1922–1946 (as cited by the English Wikipedia and by Naval Encyclopedia)."
+    },
+    {
+      "texto": "USS Enterprise (CV-6) and Yorktown-class aircraft carrier — English Wikipedia."
+    }
+  ],
+  "imagens": [
+    {
+      "alt": "Single-engine torpedo bombers with wings spread, grouped at the stern of a carrier's flight deck, with crewmen walking in front and escort ships in the background",
+      "legenda": "The Enterprise's flight deck on the morning of 4 June 1942, at Midway, with the TBD Devastator torpedo bombers of squadron VT-6 ready to take off. The deck is of wood, as on all American carriers of the time.",
+      "autor": "Unidentified photographer · U.S. Navy, NARA 80-G-41686"
+    }
+  ]
+}

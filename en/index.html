@@ -283,6 +283,7 @@ picture{display:contents}
 .privacidade h1{font-size:clamp(1.9rem,4.6vw,3rem);margin:.6rem 0 1rem}
 .privacidade .lead{font-family:var(--f-titulo);font-size:1.12rem;color:var(--perg)}
 .privacidade h2{font-size:1.4rem;margin:2.4rem 0 .8rem}
+.privacidade h3{font-size:1.12rem;margin:1.8rem 0 .6rem}
 .privacidade p,.privacidade li{color:var(--perg-2)}
 .privacidade li{margin:.4rem 0}
 .privacidade code{font-size:.9em;color:var(--ambar)}
@@ -311,6 +312,8 @@ picture{display:contents}
 .tema-abre h1{margin:.6rem 0 1.4rem}
 .tema-abre .intro{max-width:var(--texto)}
 .tema-abre .intro p{color:var(--perg-2);font-size:1.05rem;margin:0 0 1.1em}
+.tema-texto{padding-bottom:clamp(1rem,3vw,2rem)}
+.tema-texto .texto h2:first-child{margin-top:1.2rem}
 .card.sem-foto .foto{aspect-ratio:16/5;background:conic-gradient(var(--mesa-3) 25%,var(--mesa-2) 0 50%,var(--mesa-3) 0 75%,var(--mesa-2) 0) 0 0/48px 48px}
 .card.sem-foto .foto::after{display:none}
 .arsenal{padding-top:0}
@@ -358,7 +361,7 @@ picture{display:contents}
     <nav class="nav" aria-label="Main">
       <a href="../en/index.html#batalhas">Battles</a>
       <a href="../en/arsenal/index.html">Arsenal</a>
-      <a href="../en/index.html#metodo">Method</a>
+      <a href="../en/metodo.html">Method</a>
       <a href="../en/sobre.html">About</a>
       <a class="yt" href="https://www.youtube.com/@XadrezB%C3%A9lico" target="_blank" rel="noopener">YouTube</a><div class="idiomas" role="group" aria-label="Language"><a class="idioma" href="../index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Português" title="Português">PT</a><a class="idioma" href="../en/index.html" hreflang="en" lang="en" aria-label="English" title="English" aria-current="true">EN</a><a class="idioma" href="../es/index.html" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a></div>
     </nav>
@@ -658,10 +661,10 @@ picture{display:contents}
 
 <section class="secao temas" id="arsenal">
   <div class="casca">
-    <header><div><span class="rotulo">The pieces · <b>06</b> sheets</span><h2>Arsenal</h2>
+    <header><div><span class="rotulo">The pieces · <b>12</b> sheets</span><h2>Arsenal</h2>
       <p>The tanks, aircraft and armored cars that appear in the battles: specs, weak points and where each piece fought.</p></div>
       <a class="botao" href="../en/arsenal/index.html">See the arsenal</a></header>
-    <ul class="temas-lista"><li><a href="../en/arsenal/sherman.html"><span class="rotulo">Tank · United States</span><strong>M4 Sherman</strong><span class="onde">medium tank</span></a></li><li><a href="../en/arsenal/panzer-iv.html"><span class="rotulo">Tank · Germany</span><strong>Panzer IV</strong><span class="onde">medium tank</span></a></li><li><a href="../en/arsenal/m8-greyhound.html"><span class="rotulo">Armored car · United States</span><strong>M8 Greyhound</strong><span class="onde">light armored reconnaissance car</span></a></li><li><a href="../en/arsenal/hurricane.html"><span class="rotulo">Aircraft · United Kingdom</span><strong>Hawker Hurricane</strong><span class="onde">single-seat fighter</span></a></li><li><a href="../en/arsenal/bf-109.html"><span class="rotulo">Aircraft · Germany</span><strong>Messerschmitt Bf 109</strong><span class="onde">single-seat fighter</span></a></li><li><a href="../en/arsenal/spitfire.html"><span class="rotulo">Aircraft · United Kingdom</span><strong>Supermarine Spitfire</strong><span class="onde">single-seat fighter</span></a></li></ul>
+    <ul class="temas-lista"><li><a href="../en/arsenal/sherman.html"><span class="rotulo">Tank · United States</span><strong>M4 Sherman</strong><span class="onde">medium tank</span></a></li><li><a href="../en/arsenal/panther.html"><span class="rotulo">Tank · Germany</span><strong>Panther</strong><span class="onde">medium tank</span></a></li><li><a href="../en/arsenal/panzer-iv.html"><span class="rotulo">Tank · Germany</span><strong>Panzer IV</strong><span class="onde">medium tank</span></a></li><li><a href="../en/arsenal/t-34.html"><span class="rotulo">Tank · Soviet Union</span><strong>T-34</strong><span class="onde">medium tank</span></a></li><li><a href="../en/arsenal/tiger.html"><span class="rotulo">Tank · Germany</span><strong>Tiger I</strong><span class="onde">heavy tank</span></a></li><li><a href="../en/arsenal/m8-greyhound.html"><span class="rotulo">Armored car · United States</span><strong>M8 Greyhound</strong><span class="onde">light armored reconnaissance car</span></a></li><li><a href="../en/arsenal/hurricane.html"><span class="rotulo">Aircraft · United Kingdom</span><strong>Hawker Hurricane</strong><span class="onde">single-seat fighter</span></a></li><li><a href="../en/arsenal/stuka.html"><span class="rotulo">Aircraft · Germany</span><strong>Junkers Ju 87 Stuka</strong><span class="onde">two-seat dive bomber</span></a></li><li><a href="../en/arsenal/bf-109.html"><span class="rotulo">Aircraft · Germany</span><strong>Messerschmitt Bf 109</strong><span class="onde">single-seat fighter</span></a></li><li><a href="../en/arsenal/spitfire.html"><span class="rotulo">Aircraft · United Kingdom</span><strong>Supermarine Spitfire</strong><span class="onde">single-seat fighter</span></a></li><li><a href="../en/arsenal/amazonas.html"><span class="rotulo">Ship · Empire of Brazil</span><strong>Frigate Amazonas</strong><span class="onde">paddle steam frigate</span></a></li><li><a href="../en/arsenal/enterprise.html"><span class="rotulo">Ship · United States</span><strong>USS Enterprise (CV-6)</strong><span class="onde">fleet carrier, Yorktown class</span></a></li></ul>
   </div>
 </section>
 <section class="secao temas" id="temas">
@@ -679,6 +682,7 @@ picture{display:contents}
       <h2>What was in plain sight, <span class="destaque">read again</span></h2>
       <p>Military history readers correct dates, units and calibers — and rightly so. Every number here carries a seal saying how far it can be trusted.</p>
       <p>When the sources disagree, we show the versions and do not pick one. Unit names and times only go in after being verified. And no image on this site was generated by AI: it is period material, a military map or a photo of the place, with the year on screen.</p>
+      <p><a href="../en/metodo.html">The full method, with examples and the corrections log →</a></p>
     </div>
     <ul class="graus"><li><span class="conf conf-2" title="Confirmed in two or more independent sources.">2+ sources</span><p><strong>Confirmed</strong>Confirmed in two or more independent sources.</p></li><li><span class="conf conf-1" title="A single source; the text says which.">1 source</span><p><strong>Single source</strong>A single source; the text says which.</p></li><li><span class="conf conf-div" title="The sources disagree; we show the versions and do not pick one.">disputed</span><p><strong>Disagreement</strong>The sources disagree; we show the versions and do not pick one.</p></li><li><span class="conf conf-sem" title="Nobody recorded it. We say so instead of making it up.">no record</span><p><strong>No record</strong>Nobody recorded it. We say so instead of making it up.</p></li></ul>
   </div>
@@ -701,7 +705,7 @@ picture{display:contents}
     <div>
       <h2>This site</h2>
       <ul>
-        <li><a href="../en/arsenal/index.html">Arsenal</a> · <a href="../en/sobre.html">About</a> ·<a href="../en/contato.html">Contact</a></li>
+        <li><a href="../en/arsenal/index.html">Arsenal</a> · <a href="../en/sobre.html">About</a> · <a href="../en/metodo.html">Method</a> ·<a href="../en/contato.html">Contact</a></li>
         <li>Shows Google AdSense ads. <a href="../en/privacidade.html">Privacy policy</a>. <a href="#" role="button" data-rever-cookies>Review cookie choice</a>.</li>
         <li>Only period material or real photos, credited. No AI-generated images.</li>
       </ul>

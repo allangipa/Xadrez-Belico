@@ -1,0 +1,225 @@
+{
+  "_nota": "Traducción fiel de ../t-34.json. Los campos fijos vienen del original.",
+  "nome": "T-34",
+  "nome_busca": "Tanque T-34",
+  "papel": "tanque medio",
+  "pais": "Unión Soviética",
+  "periodo": "1940–1945",
+  "pergunta": "¿Cómo un tanque estrecho, casi sin radio y que se averiaba en la marcha se volvió la pieza que el Ejército Rojo fabricó por millares?",
+  "resumo": "T-34: el tanque medio soviético de blindaje inclinado y oruga ancha. Ficha del T-34/76 de 1941 a 1943, defectos y mitos, con fuente en cada dato.",
+  "abertura": [
+    "El T-34 fue aceptado por el Ejército Rojo en diciembre de 1939 y empezó a salir de la fábrica de Járkov en 1940. Reunía tres cosas que ningún tanque medio de la época juntaba: cañón de 76 mm, plancha frontal de 45 mm inclinada a 60 grados y orugas de 55 cm, movidas por un motor diésel de 500 hp.",
+    "Reunía también defectos que los propios ensayos soviéticos de 1940 pusieron por escrito: torreta estrecha para dos hombres, mala visión, embrague y caja de cambios frágiles, radio débil. Esta ficha trata del T-34/76, la versión de 1941 a 1943, con una línea sobre el T-34-85 de 1944."
+  ],
+  "numeros": [
+    {
+      "valor": "≈ 35.000",
+      "rotulo": "T-34 con cañón de 76 mm construidos de 1940 a 1944: las fuentes van de 34.780 a 35.467"
+    },
+    {
+      "valor": "967",
+      "rotulo": "T-34 en el Ejército Rojo en la invasión alemana del 22 de junio de 1941, en J. Rickard y en la Wikipedia en inglés; la rusa cuenta 1.080 salidos de las fábricas"
+    },
+    {
+      "valor": "45 mm a 60°",
+      "rotulo": "la plancha frontal del casco: espesor modesto, inclinación fuerte"
+    },
+    {
+      "valor": "55 cm",
+      "rotulo": "de ancho de oruga en los primeros T-34; 50 cm a partir del modelo de 1941"
+    },
+    {
+      "valor": "343 km",
+      "rotulo": "recorrió el T-34 ensayado en Aberdeen, en Estados Unidos, hasta que el motor se averió, según el resumen soviético del ensayo"
+    },
+    {
+      "valor": "47–55 km/h",
+      "rotulo": "de velocidad máxima en carretera, según la fuente"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designación",
+      "valor": "T-34, aceptado en servicio el 19 de diciembre de 1939 por la resolución n.º 443 del Comité de Defensa. T-34/76 es el nombre dado después a las versiones con cañón de 76 mm, para separarlas del T-34-85",
+      "nota": "J. Rickard cita la resolución 443; la Wikipedia en ruso da la fecha. En Occidente las versiones se llaman por el año: modelo 1940, 1941, 1942 y 1943."
+    },
+    {
+      "item": "Diseño y fábricas",
+      "valor": "Oficina de diseño de la Fábrica n.º 183, en Járkov, dirigida por Mijaíl Koshkin. Producción en Járkov y después en Nizhni Taguil (n.º 183), en la Fábrica de Tractores de Stalingrado, en la n.º 112 de Gorki, en Cheliábinsk, Omsk y Sverdlovsk",
+      "nota": "La n.º 183 hizo 28.952 tanques y la n.º 112, 12.604, según la Wikipedia en inglés. Koshkin murió el 26 de septiembre de 1940, en la Wikipedia en ruso; la inglesa dice a fines de septiembre, de neumonía."
+    },
+    {
+      "item": "Producción del T-34/76",
+      "valor": "35.467 en el Tank Museum; 35.120 en Steven Zaloga y Jim Kinnear, citados por la Wikipedia en inglés; 35.330 en la Wikipedia en ruso; 34.780 en otra cuenta de la Wikipedia en inglés",
+      "nota": "En 1940 salieron 115 tanques, de un plan de 500; en 1942, 12.521 (Wikipedia en ruso). Rickard da más de 15.500 en 1943."
+    },
+    {
+      "item": "Tripulación",
+      "valor": "4, dos de ellos en la torreta; el comandante era también el artillero"
+    },
+    {
+      "item": "Peso",
+      "valor": "26,5 t en el Tank Museum y en la Wikipedia en inglés (modelo 1941); 26 t para el modelo 1940 y 28 t para el 1941 en el sitio OnWar; de 26,5 a 30,9 t, según el año, en la Wikipedia en ruso",
+      "nota": "Rickard da 28 y 30 tons para los modelos 1940 y 1941, sin decir qué tonelada."
+    },
+    {
+      "item": "Dimensiones (modelo 1941)",
+      "valor": "6,68 m de largo con el cañón, 5,92 m solo el casco; 3,00 m de ancho; 2,45 m de alto",
+      "nota": "OnWar y Wikipedia en inglés, que da 2,46 m de alto."
+    },
+    {
+      "item": "Cañón",
+      "valor": "76,2 mm L-11, de 30,5 calibres, en el modelo 1940; 76,2 mm F-34, más largo, a partir de 1941",
+      "nota": "Rickard, sobre el F-34: velocidad inicial de 680 m/s y perforación de 92 mm de acero vertical a 500 metros o 60 mm a 1.000 metros."
+    },
+    {
+      "item": "Munición y ametralladoras",
+      "valor": "77 disparos para el cañón; dos ametralladoras DT de 7,62 mm, una coaxial y una en el casco",
+      "nota": "OnWar y Wikipedia en inglés, que da 100 disparos para el modelo 1943."
+    },
+    {
+      "item": "Blindaje frontal del casco",
+      "valor": "45 mm, inclinado a 60 grados respecto a la vertical",
+      "nota": "Rickard, Wikipedia en inglés y en ruso. Rickard compara: 15 mm más que el Panzer IV versión D, antes de contar la inclinación."
+    },
+    {
+      "item": "Costados del casco",
+      "valor": "40 mm en el modelo 1940 y 45 mm en el 1941, en J. Rickard; 40 mm en el cuadro de la Wikipedia en inglés; 45 mm en OnWar para los dos modelos"
+    },
+    {
+      "item": "Torreta",
+      "valor": "45 mm en el modelo 1940; 52 mm en el modelo 1941, según OnWar; de 45 a 52 mm en la Wikipedia en ruso. Lugar para dos hombres",
+      "nota": "La torreta hexagonal, de mediados de 1942, siguió siendo de dos hombres. La cúpula del comandante llegó en el verano de 1943 y alcanzó a 5.740 tanques (Rickard)."
+    },
+    {
+      "item": "Motor",
+      "valor": "V-2-34, V-12 diésel, de 38,8 litros, 500 hp a 1.800 rpm",
+      "nota": "Rickard: en la práctica trabajaba a 1.700–1.750 rpm, con 400 a 450 hp, y duraba unas 100 horas, por debajo de las 150 de la garantía de fábrica."
+    },
+    {
+      "item": "Suspensión y orugas",
+      "valor": "Suspensión Christie, de muelles helicoidales, heredada de los tanques BT; orugas de 55 cm, reducidas a 50 cm en el modelo de 1941",
+      "nota": "OnWar y Wikipedia en ruso para los anchos; Zaloga y Grandsen, citados por la Wikipedia en inglés, para la suspensión."
+    },
+    {
+      "item": "Presión sobre el suelo",
+      "valor": "0,62 kg/cm² en la Wikipedia en ruso; 0,64 en OnWar, para el modelo 1940; de 0,68 a 0,75 en OnWar, para el 1941, según la oruga; cerca de 0,72 en la Wikipedia en inglés"
+    },
+    {
+      "item": "Velocidad en carretera",
+      "valor": "53 km/h en el Tank Museum y en la Wikipedia en inglés; 54 km/h en la Wikipedia en ruso; 55 km/h en OnWar; 47 a 48 km/h en J. Rickard",
+      "nota": "Rickard calcula la velocidad con la potencia de uso, no con los 500 hp nominales."
+    },
+    {
+      "item": "Autonomía en carretera",
+      "valor": "más de 300 km en OnWar; 188 millas en carretera pavimentada, en J. Rickard, unos 300 km; 330 km en la Wikipedia en inglés; 380 km en la Wikipedia en ruso",
+      "nota": "La conversión de las millas de Rickard a kilómetros es de esta ficha. Rickard da 460 litros de diésel."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Para qué servía",
+      "paragrafos": [
+        "El T-34 nació para sustituir a los tanques rápidos BT, de blindaje delgado. Según J. Rickard, el camino empieza con una resolución de agosto de 1937 y pasa por los prototipos A-20 y A-32; el primer prototipo del T-34 quedó listo en enero de 1940. En abril y mayo de aquel año, dos de ellos recorrieron unos 2.000 km de Járkov a Moscú para ser mostrados en el Kremlin, registra la Wikipedia en inglés.",
+        "La idea era un solo tanque para el papel que los alemanes dividían en dos: cañón capaz de enfrentar a otros tanques y de batir posiciones, blindaje contra los cañones antitanque de la época y velocidad para explotar la ruptura. El informe soviético de los ensayos de producción, de diciembre de 1940, concluye que el T-34 debía ser el tanque predominante en el armamento del Ejército Rojo, siempre que el diseño quedara muy bien acabado."
+      ]
+    },
+    {
+      "titulo": "Puntos fuertes",
+      "paragrafos": [
+        "El Tank Museum resume: en 1941 el cañón de 76,2 mm era más que rival para cualquier otro tanque en servicio, y el blindaje grueso e inclinado resistía las armas antitanque de aquel momento. La Wikipedia en inglés cita el caso de un T-34 alcanzado más de 30 veces por cañones antitanque alemanes de 37 y 50 mm y que siguió entero.",
+        "La oruga ancha es el segundo punto. Con 55 cm, después 50 cm, le daba al T-34 mejor desempeño que el de los tanques contemporáneos en camino de tierra y fuera de él, dice la Wikipedia en inglés, que anota también que hubo T-34 atascados en el barro.",
+        "El tercero es la fábrica. Rickard cuenta que el T-34 era la mitad de todos los tanques soviéticos producidos en 1942, casi el 80% en 1943 y el 86% en 1944. El precio de cada uno bajó de 269.500 rublos en 1941 a 135.000 en 1943, según Zaloga y Grandsen, citados por la Wikipedia en inglés."
+      ]
+    },
+    {
+      "titulo": "Puntos débiles",
+      "paragrafos": [
+        "La torreta de dos hombres obligaba al comandante a apuntar y disparar el cañón. Burkhart Müller-Hillebrand, oficial alemán que describe la experiencia de su regimiento blindado en Ucrania a fines de 1943, escribió después de la guerra que, en cuanto empezaba a disparar, el comandante soviético perdía la visión de conjunto y no lograba dirigir su propio tanque. El informe soviético de 1940 ya decía que la potencia de fuego no se aprovechaba por culpa de los aparatos de observación, de la instalación del cañón y del compartimento estrecho.",
+        "El mismo informe dice que el uso del tanque lejos de las bases de reparación era imposible, por la poca fiabilidad del embrague principal y del tren de rodaje, y que la radio 71-TK-3 no bastaba para un tanque de aquella clase. Según Zaloga y Grandsen, citados por la Wikipedia en inglés, solo los tanques de los comandantes de compañía llevaban radio; los demás se entendían con banderas. Los mismos autores atribuyen a averías mecánicas al menos la mitad de las pérdidas de tanques en el verano de 1941.",
+        "Después la ventaja se acabó. Rickard escribe que el T-34 quedó superado con la aparición del Tiger, en 1942, y del Panther, en 1943. La Wikipedia en inglés registra que, en el verano de 1943, el cañón de 76 mm no vencía el blindaje frontal del Tiger ni el del Panther a las distancias normales de combate sin munición de tungsteno. La respuesta fue el T-34-85: producción a partir de enero de 1944, cañón de 85 mm y torreta mayor, para tres hombres, con tripulación de cinco y 32 toneladas en la ficha del Tank Museum."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "En octubre de 1941 las lluvias ataron los blindados alemanes a las carreteras. Atados a la carretera, se los podía enfrentar de frente, kilómetro a kilómetro, y el T-34, de oruga más ancha, se movía mejor en el barro. A fines de octubre el grupo de ejércitos estaba prácticamente detenido entre Kalinin y el río Oka, a unos 60 km de Moscú."
+    },
+    {
+      "texto": "En los flancos del 6.º Ejército, los rumanos tenían cañones antitanque de 37 mm, inútiles contra el T-34, y su división blindada usaba cerca de 100 tanques checos con cañón del mismo calibre. La reserva alemana detrás de ellos, el XLVIII Cuerpo Panzer, tenía menos de 100 tanques modernos en condiciones. Fue en esos flancos donde golpeó la Operación Urano."
+    }
+  ],
+  "veredito": [
+    "En el tablero, el T-34 de 1941 es una pieza fuerte mal jugada. Tenía cañón, blindaje y oruga mejores que los del adversario, y aun así se perdió por millares, porque se averiaba en la marcha, no hablaba con los vecinos y tenía un comandante ocupado en disparar.",
+    "Lo que lo mantuvo en juego fue la cantidad y la sencillez. La Unión Soviética eligió no parar la línea para rehacer el tanque, y lo pagó en 1943, cuando el cañón de 76 mm ya no bastaba. El T-34-85, de 1944, corrigió la torreta y el cañón sin cambiar el casco."
+  ],
+  "mitos": [
+    {
+      "circula": "En 1941 el T-34 era invulnerable y los alemanes no tenían cómo pararlo.",
+      "registro": "El blindaje resistía de hecho los cañones antitanque de 37 mm, y el Tank Museum habla de sorpresa desagradable para los alemanes. Pero J. Rickard registra que los T-34 de aquel año no eran más fiables que los viejos T-26 y BT y que las averías responden por cerca de la mitad de las pérdidas del tanque; Zaloga y Grandsen, citados por la Wikipedia en inglés, dan al menos el 50% de las pérdidas de tanques en el verano de 1941 por avería mecánica."
+    },
+    {
+      "circula": "Kleist llamó al T-34 el mejor tanque del mundo; luego, era el mejor tanque de la guerra.",
+      "registro": "La frase del general Ewald von Kleist aparece en el Tank Museum y en la Wikipedia en inglés y se refiere al encuentro de 1941. El propio Tank Museum añade que la eficacia del tanque fue cuestionada más tarde en la guerra, y Rickard escribe que quedó aún más superado con el Tiger, en 1942, y el Panther, en 1943. El libro de donde sale la frase no fue localizado."
+    },
+    {
+      "circula": "El T-34 era un tanque tosco y nada más; los estadounidenses lo reprobaron en Aberdeen.",
+      "registro": "El resumen soviético del ensayo, guardado en el archivo del Ministerio de Defensa ruso y traducido por el sitio Tank Archives, trae las dos mitades. Los estadounidenses criticaron el filtro de aire, la caja de cambios, las orugas y la torreta estrecha, y el motor se averió después de 343 km. Los mismos estadounidenses encontraron el cañón F-34 muy bueno y las miras las mejores del mundo. La parte soviética respondió que el filtro no se limpió durante el ensayo."
+    },
+    {
+      "circula": "El T-34 fue el mismo tanque del comienzo al fin de la guerra.",
+      "registro": "Solo la Fábrica n.º 183 hizo más de 5.500 cambios en 1940 y 1941 y al menos otros 10.000 hasta el fin de la guerra, según Rickard. Cambiaron el cañón, la torreta, las ruedas, que en 1942 salieron de acero puro por falta de caucho, y las orugas. El T-34-85 de 1944 tiene otra torreta, otro cañón y un tripulante más."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "¿Cuántos T-34 se fabricaron?",
+      "r": "Del T-34/76, cerca de 35.000: las fuentes van de 34.780 a 35.467. Sumando el T-34-85 y la producción de posguerra, Steven Zaloga y Jim Kinnear, citados por la Wikipedia en inglés, llegan a 84.070."
+    },
+    {
+      "p": "¿Cuál era el cañón del T-34?",
+      "r": "Un cañón de 76,2 mm: el L-11 en el modelo 1940 y el F-34, más largo, a partir de 1941. El T-34-85, producido desde enero de 1944, llevaba un cañón de 85 mm."
+    },
+    {
+      "p": "¿Por qué el T-34 andaba mejor en el barro?",
+      "r": "Por la oruga ancha, de 55 cm en los primeros tanques y 50 cm después, que daba una presión sobre el suelo entre 0,62 y 0,75 kg/cm², según la fuente y el modelo. Aun así hay registro de T-34 atascados."
+    },
+    {
+      "p": "¿Cuál era el mayor defecto del T-34/76?",
+      "r": "La torreta de dos hombres. El comandante era también el artillero y, cuando disparaba, dejaba de mandar. A eso se sumaban la mala visión, la falta de radio en la mayoría de los tanques y la transmisión frágil."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "The Tank Museum, ficha del T-34/76 de la colección."
+    },
+    {
+      "texto": "The Tank Museum, ficha del T-34/85 de la colección."
+    },
+    {
+      "texto": "Informe de los ensayos de producción del T-34, diciembre de 1940, Archivo Militar Estatal Ruso (RGVA), fondo 31811, inventario 3, expediente 2116; traducción de Tank Archives, 2019."
+    },
+    {
+      "texto": "Resumen soviético del ensayo del T-34 y del KV-1 en Aberdeen, Archivo Central del Ministerio de Defensa de Rusia, fondo 38, inventario 11355, expediente 1712; traducción de Tank Archives, 2013."
+    },
+    {
+      "texto": "J. Rickard, \"T-34-76 Medium Tank – Introduction and Overview\" y \"Designations and Variants\", History of War, 2008."
+    },
+    {
+      "texto": "Burkhart Müller-Hillebrand, The Story of Soviet Armor: Commentary, MS D-396, División Histórica del Ejército de EE. UU. en Europa, 1950 (fragmentos en el sitio Panzerworld)."
+    },
+    {
+      "texto": "OnWar, fichas de datos del T-34-76 modelo 1940 y modelo 1941."
+    },
+    {
+      "texto": "Steven Zaloga y James Grandsen, T-34 in Action, 1983, y Soviet Tanks and Combat Vehicles of World War Two, 1984; Steven Zaloga y Jim Kinnear, T-34-85 Medium Tank 1944–94, 1996 (citados por la Wikipedia en inglés)."
+    },
+    {
+      "texto": "T-34 — Wikipedia en inglés."
+    },
+    {
+      "texto": "Т-34 — Wikipedia en ruso."
+    }
+  ],
+  "imagens": []
+}

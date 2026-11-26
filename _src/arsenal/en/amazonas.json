@@ -1,0 +1,219 @@
+{
+  "_nota": "Faithful translation of ../amazonas.json. Fixed fields come from the original.",
+  "nome": "Frigate Amazonas",
+  "nome_busca": "Frigate Amazonas",
+  "papel": "paddle steam frigate",
+  "pais": "Empire of Brazil",
+  "periodo": "1852–1884",
+  "pergunta": "How did a wooden frigate, driven by paddle wheels and carrying six guns, become the piece that decided the Battle of Riachuelo?",
+  "resumo": "Frigate Amazonas, Barroso's flagship at Riachuelo: specs of the 1851 paddle steamer, with each source's measurements and where they disagree.",
+  "abertura": [
+    "The Amazonas was launched at Birkenhead, England, in September 1851: a wooden hull, two side paddle wheels, a barque rig and six 68-pounder guns. It was what a navy bought that year to have a seagoing steamship.",
+    "Fourteen years later, already old next to the screw ships, she was Francisco Manuel Barroso's flagship on the Paraná River. This page gathers what the records say about the ship, and they disagree a good deal: on the length, the displacement, the power and even the month of the launch."
+  ],
+  "numeros": [
+    {
+      "valor": "6",
+      "rotulo": "guns of caliber 68, four on the broadside and two on pivots, in the Navy's ship history and in the Liverpool newspaper that reported the launch"
+    },
+    {
+      "valor": "≈ 59 m",
+      "rotulo": "in length: 195 feet in the Navy's ship history, 192 in the Liverpool Mercury of 1851, 56.88 m in Wikipedia"
+    },
+    {
+      "valor": "370 to 1,800 t",
+      "rotulo": "of displacement, depending on the source: 370 in the Navy's ship history, 1,050 in Pablo Palermo, 1,800 in Wikipedia"
+    },
+    {
+      "valor": "300–350",
+      "rotulo": "horsepower in the Hick engines: 300 in the 1851 newspaper, 350 in the Navy's ship history"
+    },
+    {
+      "valor": "476",
+      "rotulo": "men aboard in the 1865 campaign: 163 from the Navy and 313 embarked troops, in the Navy's ship history"
+    },
+    {
+      "valor": "1897",
+      "rotulo": "the year a mine wrecked the hull, already sunk beside Enxadas island, in Rio de Janeiro"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Type",
+      "valor": "side-wheel paddle steam frigate, with mixed propulsion, barque-rigged; wooden hull, of East India teak and English oak",
+      "nota": "Ship history from the Brazilian Navy's Directorate of Historical Heritage and Documentation (DPHDM) and Liverpool Mercury of 26 September 1851. The timbers come from the newspaper alone."
+    },
+    {
+      "item": "Shipyard",
+      "valor": "Thomas Wilson, at Birkenhead, opposite Liverpool, England",
+      "nota": "According to the Liverpool Mercury, she was the first ship Wilson built on that bank of the River Mersey."
+    },
+    {
+      "item": "Launch",
+      "valor": "25 September 1851. The name had been given by the ministerial notice (Aviso) of 21 August",
+      "nota": "DPHDM and the Liverpool Mercury of the following day. The Portuguese and English Wikipedias have 25 August."
+    },
+    {
+      "item": "Commissioning",
+      "valor": "7 April 1852, at the commissioning ceremony in Liverpool, in the DPHDM ship history; 21 August 1851 in a piece by Agência Marinha de Notícias, the Navy's news agency. She reached Rio de Janeiro on 2 June 1852"
+    },
+    {
+      "item": "Displacement",
+      "valor": "370 t in the DPHDM ship history; 1,050 t in Pablo Palermo, who refers to Louis Schneider; 1,800 t in Wikipedia, without a footnote. The 1851 newspaper gives 950 tons burthen by builder's measurement, which is not displacement"
+    },
+    {
+      "item": "Length",
+      "valor": "195 feet (59.4 m) in the DPHDM ship history; 192 feet (58.5 m) in the Liverpool Mercury; 56.88 m in Wikipedia, without a footnote",
+      "nota": "The conversions from feet to meters are this page's own."
+    },
+    {
+      "item": "Beam and depth",
+      "valor": "beam of 32 feet (9.75 m) in both sources; depth of 20 feet 5 inches (6.22 m) in the DPHDM or of 19 feet 3 inches (5.87 m) in the 1851 newspaper",
+      "nota": "The beam is the same in the DPHDM and in the Liverpool Mercury; the disagreement is in the depth."
+    },
+    {
+      "item": "Draft",
+      "valor": "13 feet forward (3.96 m) and 14 aft (4.27 m) in the DPHDM ship history; 4.45 m in Wikipedia, without a footnote"
+    },
+    {
+      "item": "Propulsion",
+      "valor": "two side paddle wheels driven by steam engines by Hick, of Bolton, with four boilers and one funnel; barque rig",
+      "nota": "The maker is in the 1851 newspaper and in the DPHDM, which writes Benjamin Hick & Son, of Boston; the 1851 newspaper gives the firm as of Bolton, in England. Boilers and funnel come from the DPHDM alone."
+    },
+    {
+      "item": "Power",
+      "valor": "300 horsepower, the two engines together, in the Liverpool Mercury of 1851; 350 CV in the DPHDM ship history"
+    },
+    {
+      "item": "Speed",
+      "valor": "11 miles in the DPHDM ship history; 10 to 11 knots, expected before the trials, in the 1851 newspaper. Wikipedia read the 11 miles as statute miles and gives 17.7 km/h",
+      "nota": "Eleven knots are about 20 km/h, by this page's conversion."
+    },
+    {
+      "item": "Coal",
+      "valor": "300 t in the bunkers, burning 28 t every 24 hours",
+      "nota": "DPHDM. That works out to a little over ten days of steaming."
+    },
+    {
+      "item": "Armament",
+      "valor": "six pieces of caliber 68: four on the broadside, of 90 quintals, and two on pivots, of 113 quintals, firing along the line of the keel. They fired an 8-inch projectile",
+      "nota": "DPHDM; the Liverpool Mercury records ports for six 68-pounder pieces. The guns were taken aboard in Lisbon."
+    },
+    {
+      "item": "Armament in 1865",
+      "valor": "six pieces: four 68 guns, one 68 howitzer and one 70 rifled piece",
+      "nota": "Pablo Palermo, who refers to Louis Schneider (1876) and to Grau Paolini and Iricíbar (2008)."
+    },
+    {
+      "item": "Crew",
+      "valor": "170 men in peacetime and 200 in war. In the 1865 campaign she carried 149 enlisted men and 14 officers of the Navy, plus 303 enlisted men and 10 officers of embarked troops",
+      "nota": "DPHDM. Palermo gives 149 sailors and 313 infantry."
+    },
+    {
+      "item": "Final fate",
+      "valor": "training ship of the Practical School of Artillery and Torpedoes from 25 January 1884; occupied by the rebels in the Naval Revolt of 1893, she ran aground west of Enxadas island and sank; a mine wrecked the hull in 1897",
+      "nota": "DPHDM. A mast, the figurehead and the ship's wheel had been removed beforehand."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "What it was for",
+      "paragrafos": [
+        "The Amazonas was bought to make up for lost ground. Admiral Armando Vidigal, in the Revista Marítima Brasileira, puts the frigate at the top of the list: Brazil made up for the technological gap by buying ships abroad, and in 1852 the mixed-propulsion paddle frigate arrived. Two years later the first screw ships came from England.",
+        "She was a seagoing ship and a command ship. The Navy's ship history shows her going to and from the River Plate for more than ten years, more than once flying a commodore's pennant. In February 1855 she reached Três Bocas at the head of the naval expedition against Paraguay. In 1864 she took the Saraiva Mission to Montevideo.",
+        "She had a spacious cabin for the commander, eight officers' cabins and a sick bay with eight bunks. On top of the paddle boxes, which were flat, went two launches."
+      ]
+    },
+    {
+      "titulo": "Strengths",
+      "paragrafos": [
+        "The first is the construction. The Liverpool Mercury, reporting the launch, wrote that the framing was remarkably strong, braced diagonally with wood and iron, more tightly fastened than was usual in the British navy, and that more attention had been given to strength than to speed.",
+        "The second is the size. In Pablo Palermo's list, the Amazonas had 1,050 tons and the next largest ships of the 1865 squadron, the Jequitinhonha and the Parnaíba, 637.",
+        "The third is the caliber. There were only six pieces, but they were 68s, and the two pivot guns fired on a line parallel to the keel."
+      ]
+    },
+    {
+      "titulo": "Weak points",
+      "paragrafos": [
+        "The paddle wheel. In 1865 the Amazonas was the only paddle ship in Barroso's squadron; the other eight were screw ships. The wheel sits above the water, on the ship's side, where shot and collision reach it. Riachuelo itself shows what happens: according to the engineer George Gibson, cited by Palermo, the Marqués de Olinda was hit in the starboard paddle box, and wheel, engine and a good part of the side were smashed.",
+        "The space. Palermo, drawing on Carlos André Lopes da Silva, compares: the ship of the line Pedro I, of the 1820s, about 60 meters long, carried 74 pieces; the Amazonas, of the same length, six. Engine, wheels, water tanks and coal took up the rest.",
+        "The draft and the coal. Drawing 13 to 14 feet of water, she was a seagoing ship put into a river of sandbanks and narrow channels. And she burned 28 tons of coal a day, against bunkers of 300."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "She was Barroso's flagship, commanded by Commander Theotonio Raymundo de Brito, and the only paddle ship among the nine Brazilian steamers. She fell behind when the column went down the channel; after about two hours, she came down between the two lines and Barroso ordered by speaking trumpet that the others follow him. On the way back, once the pilot Bernardino Gustavino had been consulted about the depth of water, she went at the Paraguayan steamers bow first. Barroso speaks of four rammed; Pablo Palermo gives the Jejuí, the Salto Oriental, the Marqués de Olinda and the Paraguarí, as well as a barge."
+    }
+  ],
+  "veredito": [
+    "On the board, the Amazonas is the old rook that decides the game through a use nobody designed. As a warship of 1865, she was the past: wood, paddle wheels, six guns. As mass, she was the biggest piece on the river, and she was built with more attention to strength than to speed.",
+    "There is no reliable measure of how much she weighed. What the records allow us to say is that she was far bigger than any other ship in the battle and that she came out of it under way: a week later she was forcing the Mercedes pass, still flying Barroso's flag."
+  ],
+  "mitos": [
+    {
+      "circula": "The Amazonas had a ram; she was a ram ship.",
+      "registro": "No description of the ship mentions a ram. The Navy's ship history describes a carved figure at the bow, a full-length Indian woman with quiver and oar, and the newspaper that reported the launch in 1851 gives the hull as teak and oak. The ramming was done with the bow of an ordinary frigate."
+    },
+    {
+      "circula": "She was an ironclad, with a steel hull.",
+      "registro": "There is a recent list of the ships of 1865 that gives her as such. The Liverpool Mercury of 26 September 1851 records East India teak and English oak throughout the ship, and Agência Marinha de Notícias writes wooden hull."
+    },
+    {
+      "circula": "She had triple-expansion engines.",
+      "registro": "The expression is in the Navy's own ship history. The 1851 newspaper speaks of two engines by Hick, of Bolton, with 300 horsepower together. The triple-expansion engine only had its first successful commercial use in 1881, in the steamer Aberdeen, according to Day and McNeil, as cited by the English Wikipedia."
+    },
+    {
+      "circula": "She was launched and commissioned in August 1851.",
+      "registro": "On 21 August 1851 the ministerial notice that gave her the name was issued. The launch was on 25 September, as the Navy's ship history and the Liverpool Mercury of the following day say, and the commissioning ceremony, in Liverpool, on 7 April 1852."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "What was the frigate Amazonas?",
+      "r": "A side-wheel paddle steam frigate of the Brazilian Imperial Navy, with a wooden hull, built by Thomas Wilson at Birkenhead, England, and launched on 25 September 1851. She was Barroso's flagship at the Battle of Riachuelo, in 1865."
+    },
+    {
+      "p": "How many guns did the frigate Amazonas have?",
+      "r": "Six, of caliber 68: four on the broadside and two on pivots. In 1865, according to Pablo Palermo, they were four 68 guns, one 68 howitzer and one 70 rifled piece."
+    },
+    {
+      "p": "How big was the frigate Amazonas?",
+      "r": "The sources disagree. The length is 195 feet (59.4 m) in the Navy's ship history and 192 feet in the newspaper that reported the launch; the beam, 32 feet (9.75 m). The displacement runs from 370 to 1,800 tons depending on the source."
+    },
+    {
+      "p": "What happened to the frigate Amazonas?",
+      "r": "She became a training ship in 1884. In the Naval Revolt of 1893 she was occupied by the rebels, ran aground west of Enxadas island and sank. In 1897 a mine wrecked the hull."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Diretoria do Patrimônio Histórico e Documentação da Marinha, ship history \"Amazonas, fragata\" (commissioned in 1852, stricken in 1884)."
+    },
+    {
+      "texto": "Liverpool Mercury, 26 September 1851, \"Launch of a steam frigate\", and Liverpool Albion, 29 March 1852, transcribed by Chris Michael in \"Mersey built steam ships, pre 1860\", University of Liverpool."
+    },
+    {
+      "texto": "Pablo Palermo, \"La batalla de Riachuelo\", Revista de Historia Naval, no. 160, Madrid, 2023, pp. 109-142."
+    },
+    {
+      "texto": "Armando Amorim Ferreira Vidigal, \"A evolução tecnológica no setor naval na segunda metade do século XIX e as consequências para a Marinha do Brasil\", Revista Marítima Brasileira, v. 120, no. 1012, 2000, pp. 131-197."
+    },
+    {
+      "texto": "Daniela Meireles, Agência Marinha de Notícias, piece on the frigate Amazonas at Riachuelo, republished by Portal Amazônia."
+    },
+    {
+      "texto": "Louis Schneider, A guerra da Tríplice Aliança contra o governo da República do Paraguai, 1876; Carlos André Lopes da Silva, \"Armamentos e novas tecnologias empregadas pela Armada Imperial na guerra da Tríplice Aliança\", 2021 (as cited by Pablo Palermo)."
+    },
+    {
+      "texto": "Lance Day and Ian McNeil, Biographical Dictionary of the History of Technology, 2013 (as cited by the English Wikipedia, article Marine steam engine)."
+    },
+    {
+      "texto": "Amazonas (fragata) — Portuguese Wikipedia."
+    },
+    {
+      "texto": "Brazilian frigate Amazonas — English Wikipedia."
+    }
+  ],
+  "imagens": []
+}

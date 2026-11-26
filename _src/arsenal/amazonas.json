@@ -1,0 +1,253 @@
+{
+  "slug": "amazonas",
+  "nome": "Fragata Amazonas",
+  "nome_busca": "Fragata Amazonas",
+  "classe": "navio",
+  "papel": "fragata a vapor de rodas",
+  "pais": "Império do Brasil",
+  "periodo": "1852–1884",
+  "relacionados": ["enterprise"],
+  "pergunta": "Como uma fragata de madeira, movida a rodas e com seis canhões, virou a peça que decidiu a Batalha do Riachuelo?",
+  "resumo": "Fragata Amazonas, a capitânia de Barroso no Riachuelo: ficha técnica do vapor de rodas de 1851, com as medidas de cada fonte e onde elas divergem.",
+  "abertura": [
+    "A Amazonas foi lançada ao mar em Birkenhead, na Inglaterra, em setembro de 1851: casco de madeira, duas rodas laterais, velas de brigue-barca e seis canhões de 68 libras. Era o que uma marinha comprava naquele ano para ter um navio a vapor de alto-mar.",
+    "Catorze anos depois, já antiga diante dos navios de hélice, foi a capitânia de Francisco Manuel Barroso no rio Paraná. Esta ficha reúne o que os registros dizem do navio, e eles discordam bastante: no comprimento, no deslocamento, na potência e até no mês do lançamento."
+  ],
+  "numeros": [
+    {
+      "valor": "6",
+      "rotulo": "canhões de calibre 68, quatro em bateria e dois em rodízio, no histórico da Marinha e no jornal de Liverpool que noticiou o lançamento",
+      "conf": "2+"
+    },
+    {
+      "valor": "≈ 59 m",
+      "rotulo": "de comprimento: 195 pés no histórico da Marinha, 192 no Liverpool Mercury de 1851, 56,88 m na Wikipédia",
+      "conf": "DIV"
+    },
+    {
+      "valor": "370 a 1.800 t",
+      "rotulo": "de deslocamento, conforme a fonte: 370 no histórico da Marinha, 1.050 em Pablo Palermo, 1.800 na Wikipédia",
+      "conf": "DIV"
+    },
+    {
+      "valor": "300–350",
+      "rotulo": "cavalos de força nas máquinas de Hick: 300 no jornal de 1851, 350 no histórico da Marinha",
+      "conf": "DIV"
+    },
+    {
+      "valor": "476",
+      "rotulo": "homens a bordo na campanha de 1865: 163 da Armada e 313 de tropa embarcada, no histórico da Marinha",
+      "conf": "1"
+    },
+    {
+      "valor": "1897",
+      "rotulo": "o ano em que uma mina destroçou o casco, já afundado junto à ilha das Enxadas, no Rio de Janeiro",
+      "conf": "1"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Tipo",
+      "valor": "fragata a vapor de rodas laterais, de propulsão mista, aparelhada a brigue-barca; casco de madeira, de teca das Índias Orientais e carvalho inglês",
+      "conf": "2+",
+      "nota": "Histórico da Diretoria do Patrimônio Histórico e Documentação da Marinha (DPHDM) e Liverpool Mercury de 26 de setembro de 1851. As madeiras vêm só do jornal."
+    },
+    {
+      "item": "Estaleiro",
+      "valor": "Thomas Wilson, em Birkenhead, diante de Liverpool, Inglaterra",
+      "conf": "2+",
+      "nota": "Segundo o Liverpool Mercury, foi o primeiro navio que Wilson construiu naquela margem do rio Mersey."
+    },
+    {
+      "item": "Lançamento",
+      "valor": "25 de setembro de 1851. O nome tinha sido dado pelo Aviso de 21 de agosto",
+      "conf": "2+",
+      "nota": "DPHDM e Liverpool Mercury do dia seguinte. As Wikipédias em português e em inglês trazem 25 de agosto."
+    },
+    {
+      "item": "Incorporação",
+      "valor": "7 de abril de 1852, na mostra de armamento em Liverpool, no histórico da DPHDM; 21 de agosto de 1851 em texto da Agência Marinha de Notícias. Chegou ao Rio de Janeiro em 2 de junho de 1852",
+      "conf": "DIV"
+    },
+    {
+      "item": "Deslocamento",
+      "valor": "370 t no histórico da DPHDM; 1.050 t em Pablo Palermo, que remete a Louis Schneider; 1.800 t na Wikipédia, sem nota. O jornal de 1851 dá 950 toneladas de arqueação pela medida de construtor, que não é deslocamento",
+      "conf": "DIV"
+    },
+    {
+      "item": "Comprimento",
+      "valor": "195 pés (59,4 m) no histórico da DPHDM; 192 pés (58,5 m) no Liverpool Mercury; 56,88 m na Wikipédia, sem nota",
+      "conf": "DIV",
+      "nota": "As conversões de pés para metros são desta ficha."
+    },
+    {
+      "item": "Boca e pontal",
+      "valor": "boca de 32 pés (9,75 m) nas duas fontes; pontal de 20 pés e 5 polegadas (6,22 m) na DPHDM ou de 19 pés e 3 polegadas (5,87 m) no jornal de 1851",
+      "conf": "DIV",
+      "nota": "A boca é a mesma na DPHDM e no Liverpool Mercury; a divergência está no pontal."
+    },
+    {
+      "item": "Calado",
+      "valor": "13 pés à proa (3,96 m) e 14 à popa (4,27 m) no histórico da DPHDM; 4,45 m na Wikipédia, sem nota",
+      "conf": "DIV"
+    },
+    {
+      "item": "Propulsão",
+      "valor": "duas rodas laterais movidas por máquinas a vapor de Hick, de Bolton, com quatro caldeiras e uma chaminé; velas de brigue-barca",
+      "conf": "2+",
+      "nota": "O fabricante está no jornal de 1851 e na DPHDM, que escreve Benjamin Hick & Son, de Boston; o jornal de 1851 dá a firma como de Bolton, na Inglaterra. Caldeiras e chaminé vêm só da DPHDM."
+    },
+    {
+      "item": "Potência",
+      "valor": "300 cavalos, somadas as duas máquinas, no Liverpool Mercury de 1851; 350 CV no histórico da DPHDM",
+      "conf": "DIV"
+    },
+    {
+      "item": "Velocidade",
+      "valor": "11 milhas no histórico da DPHDM; de 10 a 11 nós, esperados antes das provas, no jornal de 1851. A Wikipédia leu as 11 milhas como terrestres e dá 17,7 km/h",
+      "conf": "DIV",
+      "nota": "Onze nós são cerca de 20 km/h, na conversão desta ficha."
+    },
+    {
+      "item": "Carvão",
+      "valor": "300 t nas carvoeiras, com gasto de 28 t a cada 24 horas",
+      "conf": "1",
+      "nota": "DPHDM. A conta dá pouco mais de dez dias de vapor."
+    },
+    {
+      "item": "Armamento",
+      "valor": "seis peças de calibre 68: quatro em bateria, de 90 quintais, e duas em rodízio, de 113 quintais, atirando na linha da quilha. Lançavam projétil de 8 polegadas",
+      "conf": "2+",
+      "nota": "DPHDM; o Liverpool Mercury registra portinholas para seis peças de 68 libras. A artilharia foi recebida em Lisboa."
+    },
+    {
+      "item": "Armamento em 1865",
+      "valor": "seis peças: quatro canhões de 68, um obus de 68 e uma peça raiada de 70",
+      "conf": "1",
+      "nota": "Pablo Palermo, que remete a Louis Schneider (1876) e a Grau Paolini e Iricíbar (2008)."
+    },
+    {
+      "item": "Tripulação",
+      "valor": "170 homens em tempo de paz e 200 em guerra. Na campanha de 1865 levava 149 praças e 14 oficiais da Armada, mais 303 praças e 10 oficiais de tropa embarcada",
+      "conf": "1",
+      "nota": "DPHDM. Palermo dá 149 marinheiros e 313 de infantaria."
+    },
+    {
+      "item": "Destino final",
+      "valor": "navio de instrução da Escola Prática de Artilharia e Torpedos desde 25 de janeiro de 1884; ocupada pelos rebeldes na Revolta da Armada de 1893, encalhou a oeste da ilha das Enxadas e foi a pique; uma mina destroçou o casco em 1897",
+      "conf": "1",
+      "nota": "DPHDM. Foram retirados antes um mastro, a figura de proa e a roda do leme."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Para que servia",
+      "paragrafos": [
+        "A Amazonas foi comprada para tirar um atraso. O almirante Armando Vidigal, na Revista Marítima Brasileira, põe a fragata no começo da lista: o Brasil compensava a distância tecnológica comprando navios no exterior, e em 1852 chegou a fragata de propulsão mista, a roda. Dois anos depois vieram da Inglaterra os primeiros navios a hélice.",
+        "Era navio de mar e de chefia. O histórico da Marinha a mostra indo e voltando do rio da Prata durante mais de dez anos, mais de uma vez com a insígnia de um chefe de divisão. Em fevereiro de 1855 chegou às Três Bocas à frente da expedição naval contra o Paraguai. Em 1864 levou a Missão Saraiva a Montevidéu.",
+        "Tinha uma câmara espaçosa para o comandante, oito camarotes de oficiais e enfermaria de oito beliches. Sobre as caixas das rodas, que eram planas, iam duas lanchas."
+      ]
+    },
+    {
+      "titulo": "Pontos fortes",
+      "paragrafos": [
+        "O primeiro é a construção. O Liverpool Mercury, ao noticiar o lançamento, escreveu que o cavername era notavelmente forte, travado em diagonal com madeira e ferro, mais amarrado do que era costume na marinha britânica, e que se tinha dado mais atenção à resistência que à velocidade.",
+        "O segundo é o tamanho. Na relação de Pablo Palermo, a Amazonas tinha 1.050 toneladas e os maiores navios seguintes da esquadra de 1865, a Jequitinhonha e a Parnaíba, 637.",
+        "O terceiro é o calibre. Eram só seis peças, mas de 68, e as duas de rodízio atiravam em linha paralela à quilha."
+      ]
+    },
+    {
+      "titulo": "Pontos fracos",
+      "paragrafos": [
+        "A roda. Em 1865 a Amazonas era o único navio de rodas da esquadra de Barroso; os outros oito eram de hélice. A roda fica acima da água, no costado, onde o tiro e o choque chegam. O próprio Riachuelo mostra o que acontece: segundo o maquinista George Gibson, citado por Palermo, o Marqués de Olinda foi atingido no tambor da roda de estibordo, e roda, máquina e boa parte do costado se quebraram.",
+        "O espaço. Palermo, apoiado em Carlos André Lopes da Silva, compara: a nau Pedro I, dos anos 1820, com cerca de 60 metros, levava 74 peças; a Amazonas, do mesmo comprimento, seis. Máquina, rodas, tanques de água e carvão ocupavam o resto.",
+        "O calado e o carvão. Com 13 a 14 pés de água, era navio de mar posto num rio de bancos e canais estreitos. E queimava 28 toneladas de carvão por dia, para carvoeiras de 300."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "slug": "riachuelo",
+      "texto": "Foi a capitânia de Barroso, comandada pelo capitão de fragata Theotonio Raymundo de Brito, e o único navio de rodas entre os nove vapores brasileiros. Ficou para trás quando a coluna desceu o canal; depois de cerca de duas horas, desceu entre as duas linhas e Barroso mandou de megafone que a seguissem. Na volta, consultado o prático Bernardino Gustavino sobre a água, foi de proa sobre os vapores paraguaios. Barroso fala em quatro abalroados; Pablo Palermo dá o Jejuí, o Salto Oriental, o Marqués de Olinda e o Paraguarí, além de uma chata."
+    }
+  ],
+  "veredito": [
+    "No tabuleiro, a Amazonas é a torre velha que decide a partida por um uso que ninguém desenhou. Como navio de guerra de 1865, era o passado: madeira, rodas, seis canhões. Como massa, era a maior peça do rio, e foi construída com mais atenção à resistência que à velocidade.",
+    "Não há medida segura de quanto pesava. O que os registros permitem dizer é que era bem maior que qualquer outro navio da batalha e que saiu dela navegando: uma semana depois forçava o passo de Mercedes, ainda com o pavilhão de Barroso."
+  ],
+  "mitos": [
+    {
+      "circula": "A Amazonas tinha esporão, era um navio-aríete.",
+      "registro": "Nenhuma descrição do navio fala em esporão. O histórico da Marinha descreve na proa uma figura esculpida, uma índia de corpo inteiro com aljava e remo, e o jornal que noticiou o lançamento em 1851 dá o casco como de teca e carvalho. O abalroamento foi feito com a proa de uma fragata comum."
+    },
+    {
+      "circula": "Era um encouraçado, de casco de aço.",
+      "registro": "Há relação recente dos navios de 1865 que a dá assim. O Liverpool Mercury de 26 de setembro de 1851 registra teca das Índias Orientais e carvalho inglês em todo o navio, e a Agência Marinha de Notícias escreve casco de madeira."
+    },
+    {
+      "circula": "Tinha máquinas de tríplice expansão.",
+      "registro": "A expressão está no histórico da própria Marinha. O jornal de 1851 fala em duas máquinas de Hick, de Bolton, com 300 cavalos somados. A máquina de tríplice expansão só teve o primeiro uso comercial bem-sucedido em 1881, no vapor Aberdeen, segundo Day e McNeil, citados pela Wikipédia em inglês."
+    },
+    {
+      "circula": "Foi lançada e incorporada em agosto de 1851.",
+      "registro": "Em 21 de agosto de 1851 saiu o Aviso que lhe deu o nome. O lançamento foi em 25 de setembro, como dizem o histórico da Marinha e o Liverpool Mercury do dia seguinte, e a mostra de armamento, em Liverpool, em 7 de abril de 1852."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "O que foi a fragata Amazonas?",
+      "r": "Uma fragata a vapor de rodas laterais da Marinha Imperial brasileira, de casco de madeira, construída por Thomas Wilson em Birkenhead, na Inglaterra, e lançada em 25 de setembro de 1851. Foi a capitânia de Barroso na Batalha do Riachuelo, em 1865."
+    },
+    {
+      "p": "Quantos canhões tinha a fragata Amazonas?",
+      "r": "Seis, de calibre 68: quatro em bateria e dois em rodízio. Em 1865, segundo Pablo Palermo, eram quatro canhões de 68, um obus de 68 e uma peça raiada de 70."
+    },
+    {
+      "p": "Qual era o tamanho da fragata Amazonas?",
+      "r": "As fontes divergem. O comprimento é de 195 pés (59,4 m) no histórico da Marinha e de 192 pés no jornal que noticiou o lançamento; a boca, de 32 pés (9,75 m). O deslocamento vai de 370 a 1.800 toneladas conforme a fonte."
+    },
+    {
+      "p": "O que aconteceu com a fragata Amazonas?",
+      "r": "Virou navio de instrução em 1884. Na Revolta da Armada de 1893 foi ocupada pelos rebeldes, encalhou a oeste da ilha das Enxadas e foi a pique. Em 1897 uma mina destroçou o casco."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Diretoria do Patrimônio Histórico e Documentação da Marinha, histórico \"Amazonas, fragata\" (incorporação em 1852, baixa em 1884).",
+      "url": "https://www.marinha.mil.br/dphdm/sites/www.marinha.mil.br.dphdm/files/AmazonasFragata1852-1884.pdf"
+    },
+    {
+      "texto": "Liverpool Mercury, 26 de setembro de 1851, \"Launch of a steam frigate\", e Liverpool Albion, 29 de março de 1852, transcritos por Chris Michael em \"Mersey built steam ships, pre 1860\", Universidade de Liverpool.",
+      "url": "https://www.liverpool.ac.uk/~cmi/books/earlySS/merseySS.html"
+    },
+    {
+      "texto": "Pablo Palermo, \"La batalla de Riachuelo\", Revista de Historia Naval, nº 160, Madri, 2023, pp. 109-142.",
+      "url": "https://armada.defensa.gob.es/archivo/mardigitalrevistas/rhn/2023/160/4art.labatalladelriachuelo.pdf"
+    },
+    {
+      "texto": "Armando Amorim Ferreira Vidigal, \"A evolução tecnológica no setor naval na segunda metade do século XIX e as consequências para a Marinha do Brasil\", Revista Marítima Brasileira, v. 120, nº 1012, 2000, pp. 131-197.",
+      "url": "https://www.marinha.mil.br/dphdm/sites/www.marinha.mil.br.dphdm/files/RMB%2C%20v.120%20n.1012%2C%20%28out.-dez.%202000%29%2C%20p.%20131-197_0.pdf"
+    },
+    {
+      "texto": "Daniela Meireles, Agência Marinha de Notícias, texto sobre a fragata Amazonas no Riachuelo, republicado pelo Portal Amazônia.",
+      "url": "https://portalamazonia.com/cultura/fragata-amazonas-batalha-naval-riachuelo/"
+    },
+    {
+      "texto": "Louis Schneider, A guerra da Tríplice Aliança contra o governo da República do Paraguai, 1876; Carlos André Lopes da Silva, \"Armamentos e novas tecnologias empregadas pela Armada Imperial na guerra da Tríplice Aliança\", 2021 (por citação de Pablo Palermo).",
+      "url": null
+    },
+    {
+      "texto": "Lance Day e Ian McNeil, Biographical Dictionary of the History of Technology, 2013 (por citação da Wikipédia em inglês, verbete Marine steam engine).",
+      "url": "https://en.wikipedia.org/wiki/Marine_steam_engine"
+    },
+    {
+      "texto": "Amazonas (fragata) — Wikipédia em português.",
+      "url": "https://pt.wikipedia.org/wiki/Amazonas_(fragata)"
+    },
+    {
+      "texto": "Brazilian frigate Amazonas — Wikipédia em inglês.",
+      "url": "https://en.wikipedia.org/wiki/Brazilian_frigate_Amazonas"
+    }
+  ],
+  "imagens": []
+}

@@ -169,6 +169,10 @@
     "Classe": "Clase",
     "País": "País",
     "Em serviço": "En servicio",
+    "Método do {nome}: selos, fontes e correções": "Método de {nome}: sellos, fuentes y correcciones",
+    "Como o {nome} trata cada número: os quatro selos de confiança, a ordem das fontes, o que fazemos quando elas divergem e o registro das correções.": "Cómo trata {nome} cada número: los cuatro sellos de confianza, el orden de las fuentes, qué hacemos cuando divergen y el registro de correcciones.",
+    "O método completo, com exemplos e o registro das correções →": "El método completo, con ejemplos y el registro de correcciones →",
+    "A campanha": "La campaña",
     "ARSENAL  ·  {n} FICHAS": "ARSENAL  ·  {n} FICHAS"
   }
 }

@@ -1,0 +1,254 @@
+{
+  "slug": "tiger",
+  "nome": "Tiger I",
+  "nome_busca": "Tanque Tiger I",
+  "classe": "tanque",
+  "papel": "tanque pesado",
+  "pais": "Alemanha",
+  "periodo": "1942–1945",
+  "relacionados": ["panther", "t-34", "sherman"],
+  "pergunta": "Como um tanque que quase nada perfurava de frente passava metade do tempo fora de ação?",
+  "resumo": "Tiger I: ficha técnica do tanque pesado alemão de 57 t e canhão de 88 mm, pontos fracos, mitos e o papel em Kursk e Market Garden, com fonte em cada dado.",
+  "abertura": [
+    "O Panzerkampfwagen VI Tiger, versão E, apareceu em 1942 com 100 mm de blindagem na frente e um canhão de 88 mm derivado do antiaéreo. Para o Tank Museum, a blindagem, o canhão e o tamanho fizeram dele uma lenda ainda durante a guerra.",
+    "A mesma ficha do museu diz o resto: era pouco confiável e pegava fogo com facilidade. Foram cerca de 1.350 em dois anos de produção, numa guerra em que os adversários fabricavam tanques às dezenas de milhares. Esta ficha trata do Tiger I; o Tiger II, ou Königstiger, de 1944, é outro tanque."
+  ],
+  "numeros": [
+    {
+      "valor": "≈ 1.350",
+      "rotulo": "produzidos de 1942 a agosto de 1944: as fontes vão de 1.346 a 1.354",
+      "conf": "DIV"
+    },
+    {
+      "valor": "57 t",
+      "rotulo": "em ordem de combate, no Tank Museum e em J. Rickard",
+      "conf": "2+"
+    },
+    {
+      "valor": "100 mm",
+      "rotulo": "de blindagem na frente do casco e da torre, quase na vertical",
+      "conf": "2+"
+    },
+    {
+      "valor": "146–152",
+      "rotulo": "Tiger em toda a Operação Cidadela, em julho de 1943, conforme a fonte",
+      "conf": "DIV"
+    },
+    {
+      "valor": "< 50%",
+      "rotulo": "de disponibilidade média: raramente mais da metade dos Tiger estava em condições de combate",
+      "conf": "2+"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designação",
+      "valor": "Panzerkampfwagen VI Tiger Ausf. E, Sd.Kfz. 181",
+      "conf": "2+",
+      "nota": "Tank Museum e o manual americano TM-E 30-451, de março de 1945, que o chama de Pz.Kpfw. Tiger, Model E."
+    },
+    {
+      "item": "Fabricante",
+      "valor": "Henschel und Sohn, em Kassel, único fabricante",
+      "conf": "2+"
+    },
+    {
+      "item": "Produção total",
+      "valor": "1.354 no Tank Museum e na tabela de J. Rickard; 1.346 no texto de Rickard e na Tank Encyclopedia, que soma 4 protótipos; 1.347 em Philip Trewhitt, citado pela Wikipédia em inglês; 1.350 na Wikipédia em alemão. Os últimos saíram da fábrica em agosto de 1944",
+      "conf": "DIV",
+      "nota": "A Wikipédia em alemão divide por ano: 78 em 1942, 649 em 1943 e 623 em 1944. O pico, de 104 tanques, foi em abril de 1944."
+    },
+    {
+      "item": "Tripulação",
+      "valor": "5: comandante, atirador, municiador, motorista e operador de rádio",
+      "conf": "2+"
+    },
+    {
+      "item": "Peso",
+      "valor": "57 t em ordem de combate",
+      "conf": "2+",
+      "nota": "Tank Museum e J. Rickard. A Tank Encyclopedia dá 54 t nos primeiros e 57 t a partir de fevereiro de 1944. O manual americano de 1945 dá 62,75 toneladas curtas, cerca de 57 t."
+    },
+    {
+      "item": "Dimensões",
+      "valor": "8,45 m de comprimento com o canhão; largura de 3,70 m em J. Rickard ou 3,55 m na Tank Encyclopedia, com as lagartas de combate; altura de 3,00 m na Tank Encyclopedia ou 2,93 m em Rickard",
+      "conf": "DIV",
+      "nota": "O manual americano de 1945 dá 12 pés e 3 polegadas de largura com as lagartas largas e 10 pés e 4 polegadas com as de transporte."
+    },
+    {
+      "item": "Canhão",
+      "valor": "8,8 cm KwK 36 L/56, com 92 tiros",
+      "conf": "2+",
+      "nota": "O manual americano de 1945 o descreve como o antiaéreo Flak 36 de 88 mm adaptado para torre."
+    },
+    {
+      "item": "Metralhadoras",
+      "valor": "duas MG 34 de 7,92 mm, uma coaxial e uma no casco; de 4.500 a 4.800 tiros",
+      "conf": "2+",
+      "nota": "A quantidade de munição vem da Tank Encyclopedia e da Wikipédia em inglês."
+    },
+    {
+      "item": "Blindagem frontal",
+      "valor": "100 mm na frente do casco, na placa do motorista e na frente da torre",
+      "conf": "2+",
+      "nota": "J. Rickard e Tank Encyclopedia. O manual americano de 1945 mediu 102 mm, número que também aparece na tabela do Tank Museum."
+    },
+    {
+      "item": "Escudo do canhão",
+      "valor": "100 a 110 mm em J. Rickard; 120 mm na Tank Encyclopedia; de 110 mm nas bordas a 200 mm em volta do canhão em Jentz e Doyle, citados pela Wikipédia em inglês",
+      "conf": "DIV"
+    },
+    {
+      "item": "Laterais, traseira e teto",
+      "valor": "80 mm nas laterais superiores do casco, nas laterais e na traseira da torre e na traseira do casco; 60 mm nas laterais inferiores; 25 mm no teto e no fundo",
+      "conf": "2+",
+      "nota": "O manual americano de 1945 dá 82 mm e 62 mm. O teto da torre passou a 40 mm em março de 1944, segundo a Wikipédia em inglês."
+    },
+    {
+      "item": "Motor",
+      "valor": "Maybach HL 210 P45, V-12 a gasolina de 21 litros e 650 hp, nos primeiros 250; depois o HL 230 P45, de 23 litros e 700 PS",
+      "conf": "2+",
+      "nota": "O manual americano de 1945 dá 690 HP a 3.000 rpm para o HL 230."
+    },
+    {
+      "item": "Velocidade em estrada",
+      "valor": "45 km/h na Tank Encyclopedia e em Jentz e Doyle, citados pela Wikipédia em inglês; 40 km/h no Tank Museum; 38 km/h em J. Rickard. O manual americano de 1945 dá 25 milhas por hora",
+      "conf": "DIV",
+      "nota": "Segundo a Wikipédia em inglês, um limitador posto no motor em novembro de 1943 segurou a velocidade em cerca de 38 km/h."
+    },
+    {
+      "item": "Autonomia",
+      "valor": "em estrada e fora dela: 195 e 110 km em Jentz e em Spielberger, citados pelas Wikipédias; 100 e 60 km em Scheibert e outros, citados pela Wikipédia em alemão; 120 e 85 km na Tank Encyclopedia; 140 km em estrada em J. Rickard. O manual americano de 1945 dá 87 e 53 milhas",
+      "conf": "DIV",
+      "nota": "Tanque de combustível de 540 litros nas Wikipédias e 534 em Rickard, que registra consumo de 500 a 900 litros a cada 100 km."
+    },
+    {
+      "item": "Lagartas",
+      "valor": "dois jogos: 725 mm de largura para o combate e 520 mm para o transporte por ferrovia",
+      "conf": "2+",
+      "nota": "Wikipédia em inglês; a Wikipédia em alemão dá 72 e 52 cm e cerca de 30 minutos para a troca. O manual americano de 1945 registra as duas larguras do tanque."
+    },
+    {
+      "item": "Preço",
+      "valor": "250.800 marcos sem armas, óptica e rádio, na Tank Encyclopedia e na Wikipédia em alemão, que dá 300.000 para o tanque completo; 800.000 no Tigerfibel, o manual da tripulação",
+      "conf": "DIV",
+      "nota": "A Tank Encyclopedia compara: 117.100 marcos por um Panther e 103.462 por um Panzer IV."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Para que servia",
+      "paragrafos": [
+        "O Tiger não era o tanque das divisões blindadas. Ia para batalhões independentes de tanques pesados, que o comando emprestava a quem precisasse romper uma linha ou segurar um contra-ataque. J. Rickard conta dez batalhões do Exército, numerados de 501 a 510, e três das SS. A partir de março de 1943 cada companhia tinha 14 Tiger; pela Wikipédia em alemão, o batalhão completo somava 45.",
+        "A estreia foi ruim. Os quatro primeiros Tiger foram para a frente de Leningrado com o batalhão 502, em terreno de pântano e floresta. A data diverge: 29 de agosto de 1942, perto de Mga, na Wikipédia em alemão, com três dos quatro quebrados; 22 ou 23 de setembro em outras fontes, quando um atolou e foi capturado quase inteiro pelos soviéticos. Rickard registra as duas datas sem escolher.",
+        "Na Tunísia, o primeiro combate foi em 1º de dezembro de 1942, perto de Djedeida. Foi lá também que os aliados ocidentais pegaram o primeiro Tiger inteiro: o de número 131, posto fora de ação em 24 de abril de 1943, hoje no Tank Museum."
+      ]
+    },
+    {
+      "titulo": "Pontos fortes",
+      "paragrafos": [
+        "O canhão e a blindagem. Segundo o Tank Museum, um tiro do 88 perfurava 100 mm de blindagem a até 1.000 metros. Rickard escreve que o Tiger era mais do que capaz de vencer qualquer tanque aliado da época num duelo frente a frente, e que o canhão furava quase qualquer um deles na maior parte das distâncias de combate.",
+        "Do outro lado, a conta era pior. Na Wikipédia em inglês, o canhão de 75 mm do Sherman não perfurava o Tiger de frente a distância nenhuma, e o T-34 de 85 mm precisava chegar a algo entre 200 e 500 metros se a placa estivesse em ângulo. O manual americano de 1945 anota que, quando apareceu, o Tiger tinha a blindagem mais grossa já posta num tanque alemão.",
+        "Em Kursk, nos dois primeiros dias, o batalhão 505 destruiu 111 tanques soviéticos, segundo David Glantz, citado pela Wikipédia em alemão."
+      ]
+    },
+    {
+      "titulo": "Pontos fracos",
+      "paragrafos": [
+        "O peso. Para Rickard, o Tiger era pesado demais para o próprio motor e para o resto do equipamento do exército alemão. As rodas intercaladas juntavam lama e, no inverno russo, podiam congelar. Para viajar de trem era preciso trocar as lagartas largas pelas estreitas.",
+        "A mecânica. O manual americano de 1945 diz que o motor exigia direção e manutenção muito hábeis. A Wikipédia em inglês, com Jentz e Doyle, registra que os primeiros Tiger saíram com vedações que vazavam, freios pequenos e montagem apressada, e que o manual da tripulação mandava não passar de 2.600 rotações num motor feito para 3.000.",
+        "O resultado aparece na conta de quantos estavam prontos. Christopher Wilbeck, citado pela Wikipédia em alemão, dá disponibilidade média abaixo de 50%, e Rickard escreve que na frente oriental era muito raro mais da metade estar operacional. Segundo Wolfgang Fleischer, pela mesma Wikipédia, a maior parte dos Tiger não foi perdida para o inimigo: quebrou ou atolou, não pôde ser rebocada e foi destruída pela própria tripulação.",
+        "E o desenho já nascia velho. Rickard lembra que as placas eram quase verticais, sem a inclinação dos projetos mais novos."
+      ]
+    },
+    {
+      "titulo": "Quantos havia em Kursk",
+      "paragrafos": [
+        "A Operação Cidadela foi o primeiro emprego do Tiger em número. A Tank Encyclopedia conta 146. Thomas Jentz, citado pela Wikipédia em alemão, conta 152, com 19 que chegaram depois, e 113 em condições de combate. Para comparar: só os Panther eram 184 no primeiro dia.",
+        "Os batalhões 503 e 505 lutaram um em cada flanco, o 503 no sul e o 505 no norte. Rickard dá 31 Tiger ao 505 e 14 à companhia do regimento Grossdeutschland."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "slug": "kursk",
+      "texto": "Hitler adiou a Cidadela à espera dos tanques novos: o Panther, mais Tiger e o caça-tanques Ferdinand. Em Prokhorovka, em 12 de julho de 1943, o II Corpo Panzer SS tinha 294 tanques e canhões de assalto, 15 deles Tiger, e perdeu de vez 4 tanques, todos Panzer IV, segundo Roman Töppel com os arquivos alemães. As centenas de Tigers destruídos ali são mito."
+    },
+    {
+      "slug": "market-garden",
+      "texto": "Na noite de 20 de setembro de 1944, quando os tanques britânicos pararam depois de cruzar o Waal em Nijmegen, três tanques Tiger e duas companhias de infantaria já desciam de Arnhem para a aldeia de Lent. Eles entram na conta a favor da parada, ao lado do escuro, dos só cinco tanques do outro lado e dos canhões anticarro escondidos."
+    }
+  ],
+  "veredito": [
+    "No tabuleiro, o Tiger é a peça pesada que ganha quase todo duelo e quase nunca está na casa certa. De frente, em 1943, pouca coisa o furava, e o canhão dele furava quase tudo. Mas eram cerca de 1.350 em dois anos, espalhados em batalhões, e metade costumava estar na oficina.",
+    "Kursk mostra a medida. A ofensiva esperou dois meses pelas armas novas, o Tiger entre elas, e a defesa soviética usou esses dois meses. Em Prokhorovka havia 15. Uma peça assim decide o lance em que está; não decide a partida."
+  ],
+  "mitos": [
+    {
+      "circula": "O Tiger era invulnerável.",
+      "registro": "De frente, contra o canhão de 75 mm do Sherman, quase. Mas o primeiro Tiger perdido para um canhão aliado caiu em janeiro de 1943, na Tunísia, para canhões anticarro britânicos de 6 libras, segundo Wolfgang Schneider, citado pela Wikipédia em inglês. O Tiger 131 foi posto fora de ação por um tiro de 6 libras que travou a torre. E o canhão britânico de 17 libras furava a frente da torre a até 1.700 metros."
+    },
+    {
+      "circula": "Em Prokhorovka os soviéticos destruíram centenas de Tigers.",
+      "registro": "Em toda a Operação Cidadela havia 146 Tiger, na Tank Encyclopedia, ou 152, em Thomas Jentz. Em Prokhorovka, em 12 de julho de 1943, o II Corpo Panzer SS tinha 15, e os 4 tanques que perdeu de vez eram Panzer IV, segundo Roman Töppel."
+    },
+    {
+      "circula": "Cada Tiger custava 800.000 marcos.",
+      "registro": "Esse é o número do Tigerfibel, o manual da tripulação. O preço de fábrica era de 250.800 marcos sem armas, óptica e rádio, e de cerca de 300.000 com tudo, pela Wikipédia em alemão. Ainda assim, mais que o dobro de um Panzer IV."
+    },
+    {
+      "circula": "Todo tanque pesado alemão de 1944 era um Tiger I.",
+      "registro": "O manual americano de 1945 já separa dois tanques: o Tiger, modelo E, e o Tiger II, modelo B, com canhão de 88 mm mais longo e placa frontal de 150 mm inclinada. Nas Ardenas, o batalhão pesado da coluna de Peiper tinha Tiger II, segundo o Tank Museum; Thomas Jentz, citado pela Wikipédia em alemão, conta 35 Tiger I em toda a ofensiva."
+    }
+  ],
+  "perguntas": [
+    {"p": "Quantos Tiger I foram produzidos?", "r": "Cerca de 1.350, de 1942 a agosto de 1944. As fontes divergem: 1.354 no Tank Museum, 1.346 em J. Rickard e na Tank Encyclopedia, 1.347 em Philip Trewhitt e 1.350 na Wikipédia em alemão."},
+    {"p": "Qual era o canhão do Tiger I?", "r": "O 8,8 cm KwK 36 L/56, derivado do canhão antiaéreo de 88 mm, com 92 tiros. Segundo o Tank Museum, perfurava 100 mm de blindagem a até 1.000 metros."},
+    {"p": "Qual a diferença entre o Tiger I e o Tiger II?", "r": "São dois tanques. O Tiger I, de 1942, pesa 57 t e tem placas quase verticais. O Tiger II, ou Königstiger, de 1944, aparece no manual americano de 1945 com 75 toneladas, canhão de 88 mm mais longo, o KwK 43 L/71, e placa frontal de 150 mm inclinada. Esta ficha trata só do primeiro."},
+    {"p": "Quantos Tiger lutaram em Kursk?", "r": "Em toda a Operação Cidadela, 146 na Tank Encyclopedia ou 152 em Thomas Jentz, dos quais 113 em condições de combate. Em Prokhorovka, em 12 de julho de 1943, o II Corpo Panzer SS tinha 15."},
+    {"p": "Qual era o ponto fraco do Tiger I?", "r": "O peso e a mecânica. A disponibilidade média ficava abaixo de 50%, e a maior parte dos Tiger perdidos quebrou ou atolou e foi destruída pela própria tripulação, segundo Wolfgang Fleischer."}
+  ],
+  "fontes": [
+    {
+      "texto": "The Tank Museum, ficha do Tiger I do acervo (Tiger 131).",
+      "url": "https://tankmuseum.org/tank-nuts/tank-collection/tiger-i/"
+    },
+    {
+      "texto": "U.S. War Department, TM-E 30-451, Handbook on German Military Forces, março de 1945, capítulo VII, tanques pesados (transcrição do Lone Sentry).",
+      "url": "https://www.lonesentry.com/manuals/tme30/ch7sec6sub4.html"
+    },
+    {
+      "texto": "J. Rickard, \"Panzerkampfwagen VI Tiger I\", History of War, 2017.",
+      "url": "https://www.historyofwar.org/articles/weapons_tiger_I.html"
+    },
+    {
+      "texto": "Tank Encyclopedia, \"Panzerkampfwagen VI Tiger\".",
+      "url": "https://tanks-encyclopedia.com/ww2/nazi_germany/panzer-vi_tiger.php"
+    },
+    {
+      "texto": "Thomas L. Jentz e Hilary L. Doyle, Tiger 1 Heavy Tank 1942–45, 1993, e Germany's Tiger Tanks: D.W. to Tiger I, 2000; Wolfgang Schneider, Tigers in Combat I, 2004; Philip Trewhitt, Armored Fighting Vehicles, 1999 (por citação da Wikipédia em inglês).",
+      "url": null
+    },
+    {
+      "texto": "Thomas L. Jentz, Tiger I & II: Kampf und Taktik, 2000; Wolfgang Fleischer, Der Panzerkampfwagen VI „Tiger“ bei der Truppe, 1998; Christopher Wilbeck, Sledgehammers, 2004; David Glantz, The Battle of Kursk, 2004 (por citação da Wikipédia em alemão).",
+      "url": null
+    },
+    {
+      "texto": "Ian Hudson, \"Battle of the Bulge: German Panzer Forces\", The Tank Museum, 2024 (para o Tiger II nas Ardenas).",
+      "url": "https://tankmuseum.org/?p=50928"
+    },
+    {
+      "texto": "Tiger I — Wikipédia em inglês.",
+      "url": "https://en.wikipedia.org/wiki/Tiger_I"
+    },
+    {
+      "texto": "Panzerkampfwagen VI Tiger — Wikipédia em alemão.",
+      "url": "https://de.wikipedia.org/wiki/Panzerkampfwagen_VI_Tiger"
+    },
+    {
+      "texto": "Roman Töppel, \"Die Panzerschlacht bei Prochorowka: Fakten gegen Fabeln\", Portal Militärgeschichte, 2019 (para Kursk).",
+      "url": "https://portal-militaergeschichte.de/toeppel_prochorowka"
+    }
+  ],
+  "imagens": []
+}

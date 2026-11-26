@@ -1,0 +1,225 @@
+{
+  "_nota": "Faithful translation of ../t-34.json. Fixed fields come from the original.",
+  "nome": "T-34",
+  "nome_busca": "T-34 tank",
+  "papel": "medium tank",
+  "pais": "Soviet Union",
+  "periodo": "1940–1945",
+  "pergunta": "How did a cramped tank, with almost no radio and prone to breaking down on the march, become the piece the Red Army built by the thousands?",
+  "resumo": "T-34: the Soviet medium tank with sloped armor and wide tracks. T-34/76 specs from 1941 to 1943, flaws and myths, every figure sourced.",
+  "abertura": [
+    "The T-34 was accepted by the Red Army in December 1939 and began leaving the Kharkov factory in 1940. It combined three things that no medium tank of the time brought together: a 76 mm gun, a 45 mm front plate sloped at 60 degrees and tracks of 55 cm, driven by a 500 hp diesel engine.",
+    "It also combined flaws that the Soviet trials of 1940 themselves put on paper: a turret cramped for two men, poor vision, a fragile clutch and gearbox, a weak radio. This page deals with the T-34/76, the version of 1941 to 1943, with a line on the T-34-85 of 1944."
+  ],
+  "numeros": [
+    {
+      "valor": "≈ 35,000",
+      "rotulo": "T-34s with the 76 mm gun built from 1940 to 1944: the sources range from 34,780 to 35,467"
+    },
+    {
+      "valor": "967",
+      "rotulo": "T-34s in the Red Army at the German invasion of 22 June 1941, in J. Rickard and in the English Wikipedia; the Russian one counts 1,080 out of the factories"
+    },
+    {
+      "valor": "45 mm at 60°",
+      "rotulo": "the hull front plate: modest thickness, steep slope"
+    },
+    {
+      "valor": "55 cm",
+      "rotulo": "of track width on the first T-34s; 50 cm from the 1941 model on"
+    },
+    {
+      "valor": "343 km",
+      "rotulo": "covered by the T-34 tested at Aberdeen, in the United States, before the engine broke down, according to the Soviet summary of the test"
+    },
+    {
+      "valor": "47–55 km/h",
+      "rotulo": "top speed on road, depending on the source"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designation",
+      "valor": "T-34, accepted for service on 19 December 1939 by resolution No. 443 of the Defense Committee. T-34/76 is the name given later to the versions with the 76 mm gun, to set them apart from the T-34-85",
+      "nota": "J. Rickard cites resolution 443; the Russian Wikipedia gives the date. In the West the versions are called by year: model 1940, 1941, 1942 and 1943."
+    },
+    {
+      "item": "Design and factories",
+      "valor": "Design bureau of Factory No. 183, in Kharkov, headed by Mikhail Koshkin. Production in Kharkov and later in Nizhny Tagil (No. 183), at the Stalingrad Tractor Factory, at No. 112 in Gorky, in Chelyabinsk, Omsk and Sverdlovsk",
+      "nota": "No. 183 built 28,952 tanks and No. 112, 12,604, according to the English Wikipedia. Koshkin died on 26 September 1940, in the Russian Wikipedia; the English one says at the end of September, of pneumonia."
+    },
+    {
+      "item": "T-34/76 production",
+      "valor": "35,467 at the Tank Museum; 35,120 in Steven Zaloga and Jim Kinnear, as cited by the English Wikipedia; 35,330 in the Russian Wikipedia; 34,780 in another count in the English Wikipedia",
+      "nota": "In 1940, 115 tanks came out, of a plan for 500; in 1942, 12,521 (Russian Wikipedia). Rickard gives more than 15,500 in 1943."
+    },
+    {
+      "item": "Crew",
+      "valor": "4, two of them in the turret; the commander was also the gunner"
+    },
+    {
+      "item": "Weight",
+      "valor": "26.5 t at the Tank Museum and in the English Wikipedia (model 1941); 26 t for the model 1940 and 28 t for the 1941 on the OnWar site; from 26.5 to 30.9 t, depending on the year, in the Russian Wikipedia",
+      "nota": "Rickard gives 28 and 30 tons for the models 1940 and 1941, without saying which ton."
+    },
+    {
+      "item": "Dimensions (model 1941)",
+      "valor": "6.68 m long with the gun, 5.92 m for the hull alone; 3.00 m wide; 2.45 m high",
+      "nota": "OnWar and the English Wikipedia, which gives 2.46 m of height."
+    },
+    {
+      "item": "Gun",
+      "valor": "76.2 mm L-11, of 30.5 calibers, on the model 1940; 76.2 mm F-34, longer, from 1941 on",
+      "nota": "Rickard, on the F-34: muzzle velocity of 680 m/s and penetration of 92 mm of vertical steel at 500 meters or 60 mm at 1,000 meters."
+    },
+    {
+      "item": "Ammunition and machine guns",
+      "valor": "77 rounds for the gun; two DT machine guns of 7.62 mm, one coaxial and one in the hull",
+      "nota": "OnWar and the English Wikipedia, which gives 100 rounds for the model 1943."
+    },
+    {
+      "item": "Hull front armor",
+      "valor": "45 mm, sloped at 60 degrees from the vertical",
+      "nota": "Rickard, the English Wikipedia and the Russian one. Rickard compares: 15 mm more than the Panzer IV version D, before counting the slope."
+    },
+    {
+      "item": "Hull sides",
+      "valor": "40 mm on the model 1940 and 45 mm on the 1941, in J. Rickard; 40 mm in the English Wikipedia infobox; 45 mm in OnWar for both models"
+    },
+    {
+      "item": "Turret",
+      "valor": "45 mm on the model 1940; 52 mm on the model 1941, according to OnWar; from 45 to 52 mm in the Russian Wikipedia. Room for two men",
+      "nota": "The hexagonal turret, of mid-1942, was still a two-man turret. The commander's cupola came in the summer of 1943 and reached 5,740 tanks (Rickard)."
+    },
+    {
+      "item": "Engine",
+      "valor": "V-2-34, diesel V-12, of 38.8 liters, 500 hp at 1,800 rpm",
+      "nota": "Rickard: in practice it ran at 1,700–1,750 rpm, with 400 to 450 hp, and lasted about 100 hours, below the 150 of the factory guarantee."
+    },
+    {
+      "item": "Suspension and tracks",
+      "valor": "Christie suspension, with coil springs, inherited from the BT tanks; tracks of 55 cm, reduced to 50 cm on the 1941 model",
+      "nota": "OnWar and the Russian Wikipedia for the widths; Zaloga and Grandsen, as cited by the English Wikipedia, for the suspension."
+    },
+    {
+      "item": "Ground pressure",
+      "valor": "0.62 kg/cm² in the Russian Wikipedia; 0.64 in OnWar, for the model 1940; from 0.68 to 0.75 in OnWar, for the 1941, depending on the track; about 0.72 in the English Wikipedia"
+    },
+    {
+      "item": "Road speed",
+      "valor": "53 km/h at the Tank Museum and in the English Wikipedia; 54 km/h in the Russian Wikipedia; 55 km/h in OnWar; 47 to 48 km/h in J. Rickard",
+      "nota": "Rickard works out the speed from the power in use, not from the nominal 500 hp."
+    },
+    {
+      "item": "Road range",
+      "valor": "more than 300 km in OnWar; 188 miles on paved road, in J. Rickard, about 300 km; 330 km in the English Wikipedia; 380 km in the Russian Wikipedia",
+      "nota": "The conversion of Rickard's miles to kilometers is this page's own. Rickard gives 460 liters of diesel."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "What it was for",
+      "paragrafos": [
+        "The T-34 was born to replace the fast, thin-armored BT tanks. According to J. Rickard, the path begins with a resolution of August 1937 and runs through the A-20 and A-32 prototypes; the first T-34 prototype was ready in January 1940. In April and May of that year, two of them drove about 2,000 km from Kharkov to Moscow to be shown at the Kremlin, the English Wikipedia records.",
+        "The idea was a single tank for the role the Germans split in two: a gun able to take on other tanks and to hit positions, armor against the anti-tank guns of the time and speed to exploit the breakthrough. The Soviet report on the production trials, of December 1940, concludes that the T-34 should be the predominant tank in the Red Army's armament, provided the design was very thoroughly finished."
+      ]
+    },
+    {
+      "titulo": "Strengths",
+      "paragrafos": [
+        "The Tank Museum sums it up: in 1941 the 76.2 mm gun was more than a match for any other tank in service, and the thick, sloped armor withstood the anti-tank weapons of that moment. The English Wikipedia cites the case of a T-34 hit more than 30 times by German 37 and 50 mm anti-tank guns that carried on intact.",
+        "The wide track is the second point. At 55 cm, later 50 cm, it gave the T-34 better performance than contemporary tanks on dirt roads and off them, says the English Wikipedia, which also notes that there were T-34s bogged down in the mud.",
+        "The third is the factory. Rickard says the T-34 was half of all Soviet tanks produced in 1942, almost 80% in 1943 and 86% in 1944. The price of each one fell from 269,500 rubles in 1941 to 135,000 in 1943, according to Zaloga and Grandsen, as cited by the English Wikipedia."
+      ]
+    },
+    {
+      "titulo": "Weak points",
+      "paragrafos": [
+        "The two-man turret forced the commander to aim and fire the gun. Burkhart Müller-Hillebrand, a German officer who describes the experience of his armored regiment in Ukraine at the end of 1943, wrote after the war that, as soon as he began to fire, the Soviet commander lost sight of the whole and could not direct his own tank. The Soviet report of 1940 already said that the firepower was not realized because of the observation devices, the gun mounting and the cramped compartment.",
+        "The same report says that using the tank far from repair bases was impossible, because of the poor reliability of the main clutch and the running gear, and that the 71-TK-3 radio was not enough for a tank of that class. According to Zaloga and Grandsen, as cited by the English Wikipedia, only the company commanders' tanks carried a radio; the others communicated by flags. The same authors attribute at least half of the tank losses in the summer of 1941 to mechanical breakdowns.",
+        "Then the advantage ran out. Rickard writes that the T-34 was outclassed with the appearance of the Tiger, in 1942, and of the Panther, in 1943. The English Wikipedia records that, in the summer of 1943, the 76 mm gun could not defeat the frontal armor of the Tiger or of the Panther at normal combat ranges without tungsten ammunition. The answer was the T-34-85: production from January 1944, an 85 mm gun and a larger turret, for three men, with a crew of five and 32 tonnes on the Tank Museum's data sheet."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "In October 1941 the rains tied the German armor to the roads. Tied to the road, it could be met head-on, kilometer by kilometer, and the T-34, with its wider track, moved better in the mud. At the end of October the army group was practically at a standstill between Kalinin and the Oka River, about 60 km from Moscow."
+    },
+    {
+      "texto": "On the flanks of the 6th Army, the Romanians had 37 mm anti-tank guns, useless against the T-34, and their armored division used about 100 Czech tanks with a gun of the same caliber. The German reserve behind them, the XLVIII Panzer Corps, had fewer than 100 modern tanks in working order. It was on those flanks that Operation Uranus struck."
+    }
+  ],
+  "veredito": [
+    "On the board, the T-34 of 1941 is a strong piece badly played. It had a better gun, armor and track than the opponent, and was lost by the thousands all the same, because it broke down on the march, did not talk to its neighbors and had a commander busy firing.",
+    "What kept it in the game was quantity and simplicity. The Soviet Union chose not to stop the line to redo the tank, and paid for it in 1943, when the 76 mm gun was no longer enough. The T-34-85, of 1944, fixed the turret and the gun without changing the hull."
+  ],
+  "mitos": [
+    {
+      "circula": "In 1941 the T-34 was invulnerable and the Germans had no way of stopping it.",
+      "registro": "The armor did in fact withstand the 37 mm anti-tank guns, and the Tank Museum speaks of an unpleasant surprise for the Germans. But J. Rickard records that the T-34s of that year were no more reliable than the old T-26 and BT and that breakdowns account for about half of the tank's losses; Zaloga and Grandsen, as cited by the English Wikipedia, put at least 50% of the tank losses in the summer of 1941 down to mechanical breakdown."
+    },
+    {
+      "circula": "Kleist called the T-34 the best tank in the world; therefore, it was the best tank of the war.",
+      "registro": "General Ewald von Kleist's phrase appears at the Tank Museum and in the English Wikipedia and refers to the encounter of 1941. The Tank Museum itself adds that the tank's effectiveness was disputed later in the war, and Rickard writes that it was even more outclassed with the Tiger, in 1942, and the Panther, in 1943. The book the phrase comes from was not located."
+    },
+    {
+      "circula": "The T-34 was a crude tank and nothing more; the Americans failed it at Aberdeen.",
+      "registro": "The Soviet summary of the test, kept in the archive of the Russian Ministry of Defense and translated by the site Tank Archives, has both halves. The Americans criticized the air filter, the gearbox, the tracks and the cramped turret, and the engine broke down after 343 km. The same Americans found the F-34 gun very good and the sights the best in the world. The Soviet side answered that the filter was not cleaned during the test."
+    },
+    {
+      "circula": "The T-34 was the same tank from the beginning to the end of the war.",
+      "registro": "Factory No. 183 alone made more than 5,500 changes in 1940 and 1941 and at least another 10,000 by the end of the war, according to Rickard. The gun changed, and so did the turret, the wheels, which in 1942 came out in plain steel for lack of rubber, and the tracks. The T-34-85 of 1944 has a different turret, a different gun and one more crew member."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "How many T-34s were built?",
+      "r": "Of the T-34/76, about 35,000: the sources range from 34,780 to 35,467. Adding the T-34-85 and postwar production, Steven Zaloga and Jim Kinnear, as cited by the English Wikipedia, arrive at 84,070."
+    },
+    {
+      "p": "What gun did the T-34 carry?",
+      "r": "A 76.2 mm gun: the L-11 on the model 1940 and the F-34, longer, from 1941 on. The T-34-85, produced from January 1944, carried an 85 mm gun."
+    },
+    {
+      "p": "Why did the T-34 move better in mud?",
+      "r": "Because of the wide track, of 55 cm on the first tanks and 50 cm later, which gave a ground pressure between 0.62 and 0.75 kg/cm², depending on the source and the model. Even so, there are records of T-34s bogged down."
+    },
+    {
+      "p": "What was the T-34/76's biggest flaw?",
+      "r": "The two-man turret. The commander was also the gunner and, when he fired, he stopped commanding. Added to that were the poor vision, the lack of a radio in most tanks and the fragile transmission."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "The Tank Museum, collection entry for the T-34/76."
+    },
+    {
+      "texto": "The Tank Museum, collection entry for the T-34/85."
+    },
+    {
+      "texto": "Report on the production trials of the T-34, December 1940, Russian State Military Archive (RGVA), fond 31811, inventory 3, file 2116; translation by Tank Archives, 2019."
+    },
+    {
+      "texto": "Soviet summary of the test of the T-34 and the KV-1 at Aberdeen, Central Archive of the Ministry of Defense of Russia, fond 38, inventory 11355, file 1712; translation by Tank Archives, 2013."
+    },
+    {
+      "texto": "J. Rickard, \"T-34-76 Medium Tank – Introduction and Overview\" and \"Designations and Variants\", History of War, 2008."
+    },
+    {
+      "texto": "Burkhart Müller-Hillebrand, The Story of Soviet Armor: Commentary, MS D-396, Historical Division of the U.S. Army in Europe, 1950 (excerpts on the Panzerworld site)."
+    },
+    {
+      "texto": "OnWar, data sheets for the T-34-76 model 1940 and model 1941."
+    },
+    {
+      "texto": "Steven Zaloga and James Grandsen, T-34 in Action, 1983, and Soviet Tanks and Combat Vehicles of World War Two, 1984; Steven Zaloga and Jim Kinnear, T-34-85 Medium Tank 1944–94, 1996 (as cited by the English Wikipedia)."
+    },
+    {
+      "texto": "T-34 — English Wikipedia."
+    },
+    {
+      "texto": "Т-34 — Russian Wikipedia."
+    }
+  ],
+  "imagens": []
+}

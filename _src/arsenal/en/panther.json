@@ -1,0 +1,231 @@
+{
+  "_nota": "Faithful translation of ../panther.json. Fixed fields come from the original.",
+  "nome": "Panther",
+  "nome_busca": "Panther tank (Panzer V)",
+  "papel": "medium tank",
+  "pais": "Germany",
+  "periodo": "1943–1945",
+  "pergunta": "How did the German tank with the best gun and the best frontal armor debut by losing three quarters of its strength in two days?",
+  "resumo": "Panther, the Panzer V: specs for the 45-tonne German medium tank, its debut with breakdowns at Kursk, weak points and myths, every figure sourced.",
+  "abertura": [
+    "The Panther was the German answer to the T-34. Ordered after the shock of 1941, it came out with sloped armor, wide tracks and a long 75 mm gun, and ten tonnes heavier than the design called for.",
+    "The first were ready in January 1943 and went to Kursk in July, still breaking down. The factory fixed a good part of the defects over the course of 1944; the final drive, it did not. This page deals with the three production versions, D, A and G, in that order of manufacture."
+  ],
+  "numeros": [
+    {
+      "valor": "≈ 6,000",
+      "rotulo": "built from 1943 to 1945 by the count of Jentz and Doyle; the Tank Museum entry has 3,694"
+    },
+    {
+      "valor": "≈ 45 t",
+      "rotulo": "in combat order, for a design that called for about 35"
+    },
+    {
+      "valor": "80 mm at 55°",
+      "rotulo": "on the hull front plate, the equivalent of about 140 mm of vertical plate"
+    },
+    {
+      "valor": "184",
+      "rotulo": "combat-ready on 5 July 1943, at Kursk, out of 200 delivered; J. Rickard counts 177 out of 192"
+    },
+    {
+      "valor": "117,100 RM",
+      "rotulo": "per tank, without weapons, optics and radio, against 103,462 for the Panzer IV and 250,800 for the Tiger"
+    },
+    {
+      "valor": "46–55 km/h",
+      "rotulo": "top speed on road, depending on the version and the source"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designation",
+      "valor": "Panzerkampfwagen V Panther, Sd.Kfz. 171. Three production versions, identified by letter (Ausführung, abbreviated Ausf.): D, then A, then G",
+      "nota": "Tank Museum and the American manual TM-E 30-451, of March 1945."
+    },
+    {
+      "item": "Manufacturers",
+      "valor": "MAN, which designed it; Daimler-Benz; MNH, of Hanover; Henschel; and a few by Demag",
+      "nota": "The German Wikipedia gives 2,030 for MAN, citing the American strategic bombing survey, 1,929 for Daimler-Benz, 1,856 for MNH, 130 for Henschel and 50 for Demag."
+    },
+    {
+      "item": "Total production",
+      "valor": "about 6,000: 6,003 by chassis numbers and 5,984 by the factories' monthly deliveries, in Tank Encyclopedia, based on Jentz and Doyle; 3,694 in the Tank Museum entry",
+      "nota": "The English Wikipedia cites Thomas Jentz for about 6,000. The Tank Museum does not say what its number counts."
+    },
+    {
+      "item": "Production by version",
+      "valor": "Ausf. D: 842, from January to September 1943. Ausf. A: 2,200, from August 1943 to August 1944. Ausf. G: about 2,961, from March 1944 to April 1945",
+      "nota": "Jentz and Doyle, Panzer Tracts series, as cited by Tank Encyclopedia and by the English Wikipedia. The German Wikipedia gives 2,192 for the A and 2,953 for the G."
+    },
+    {
+      "item": "Crew",
+      "valor": "5"
+    },
+    {
+      "item": "Weight",
+      "valor": "44.8 t in the D version and 45.5 t in the A and G versions, in Tank Encyclopedia; 44 t in the Tank Museum entry",
+      "nota": "The American manual of 1945 gives about 50 short tons for the G version, close to 45 metric t by our conversion."
+    },
+    {
+      "item": "Dimensions",
+      "valor": "6.87 m of hull; with the gun, 8.66 m in Hilary Doyle, as cited by the English Wikipedia, or 8.86 m in Tank Encyclopedia and in the German Wikipedia. Width of 3.27 m, 3.42 m with the skirts; height of 2.99 m",
+      "nota": "The American manual of 1945 gives 10 feet 9.5 inches of width and 9 feet 4 inches of height."
+    },
+    {
+      "item": "Gun",
+      "valor": "7.5 cm KwK 42 L/70, long-barreled, on all production versions"
+    },
+    {
+      "item": "Ammunition and machine guns",
+      "valor": "79 rounds for the gun in the D and A versions and 82 in the G, in the German Wikipedia; Tank Encyclopedia gives 82 for the D as well. Two MG 34 machine guns of 7.92 mm, one coaxial and one in the hull",
+      "nota": "The machine guns are in the Tank Museum and in the American manual of 1945. The English Wikipedia gives 5,100 rounds for them, with no other source backing it up."
+    },
+    {
+      "item": "Hull front armor",
+      "valor": "80 mm at 55° on the upper plate; 60 mm at 35° on the lower plate",
+      "nota": "American manual of 1945, J. Rickard and Tank Encyclopedia for the 80 mm at 55°. The lower plate comes from the American manual alone."
+    },
+    {
+      "item": "Turret front",
+      "valor": "100 mm in Tank Encyclopedia and in the English and German Wikipedias; 110 mm at 10° in the American manual of 1945"
+    },
+    {
+      "item": "Sides, rear and roof",
+      "valor": "40 mm on the hull sides, 50 mm at 30° on the superstructure sides, 45 mm on the sides and rear of the turret, 40 mm on the hull rear; 16 mm on the roof and the belly",
+      "nota": "American manual of 1945; the English Wikipedia gives 40 to 50 mm for the sides and Tank Encyclopedia, 16 mm for roof and belly."
+    },
+    {
+      "item": "Engine",
+      "valor": "Maybach HL 230 P30, gasoline V-12, 23 liters, 700 PS at 3,000 rpm",
+      "nota": "The American manual of 1945 gives 690 HP at 3,000 rpm, the same output in another unit. According to Tank Encyclopedia, part of the D version left the factory with the HL 210, of 650 hp."
+    },
+    {
+      "item": "Road speed",
+      "valor": "55 km/h at the Tank Museum and, for the D and A versions, in Tank Encyclopedia; 46 km/h for the G in Tank Encyclopedia and for the late models in the English Wikipedia. The American manual of 1945 gives a maximum of 35 miles per hour"
+    },
+    {
+      "item": "Range",
+      "valor": "200 km on road in Tank Encyclopedia and in the German Wikipedia; 260 km on road and 100 km off it in the English Wikipedia, which cites the Panzer Tracts series",
+      "nota": "The American manual of 1945 gives 124 miles on road and 62 off, with a 193-gallon tank."
+    },
+    {
+      "item": "Cost",
+      "valor": "117,100 Reichsmark per tank, without weapons, optics and radio",
+      "nota": "J. Rickard, for August 1944, and Tank Encyclopedia. Werner Oswald, as cited by the German Wikipedia, rounds it to about 120,000."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "What it was for: the answer to the T-34",
+      "paragrafos": [
+        "The Tank Museum sums up the origin: the Germans were surprised by the quality of Soviet armor in the invasion of 1941 and ordered a new tank. Daimler-Benz and MAN were given the task of designing a vehicle of 30 to 35 tonnes. According to Thomas Jentz, as cited by the English Wikipedia, a commission chose the MAN design in May 1942.",
+        "The requirements, in J. Rickard, were 60 mm of armor at the front, 40 mm on the sides and a gun able to penetrate 140 mm at 1,000 meters. The frontal armor rose to 80 mm while still on the drawing board, and the production tank went past 44 tonnes.",
+        "The plan was for it to replace the Panzer IV as the standard medium tank. The American manual of March 1945 still describes the Panzer IV as a stopgap until there were enough Panthers."
+      ]
+    },
+    {
+      "titulo": "Strengths",
+      "paragrafos": [
+        "The first is the front. The 80 mm sloped at 55° were worth, by the count of Rickard and of Tank Encyclopedia, about 140 mm of vertical plate. In the American tests reported by the English Wikipedia, the Sherman's 75 mm gun could not penetrate the front of the Panther, only the sides.",
+        "The second is the gun, the KwK 42 of 75 mm and 70 calibers in length, used on all versions. The British, according to the same Wikipedia, considered it equivalent to their 17-pounder gun with conventional armor-piercing ammunition.",
+        "The third is the price for what it delivered. It cost 117,100 Reichsmark, a little more than the 103,462 of a late Panzer IV and less than half the 250,800 of a Tiger. The Tank Museum adds the wide tracks, good on soft ground."
+      ]
+    },
+    {
+      "titulo": "Weak points",
+      "paragrafos": [
+        "The final drive was the defect that never went away. The English Wikipedia calls it the Panther's main weakness; the German Wikipedia gives it a service life of 150 to 1,500 km. Rickard writes that the mechanical unreliability lasted until the end of the war. A French assessment of 1947 of Panthers captured in Normandy, cited by Walter Spielberger in the English Wikipedia, found an average life of 1,000 km for the engine.",
+        "The rate of combat-ready tanks tells the same story. At the end of July 1943 it was 16%. On the Eastern Front, it rose from 37% in February 1944 to 78% at the end of May. In March 1944, Guderian reported that almost all the defects had been solved, while units were still complaining about the final drive. The figures are in the English Wikipedia, which relies on the literature on the Panther, Jentz foremost.",
+        "The sides had 40 to 50 mm, far less than the front. The interleaved road wheels, according to Rickard, jammed with frozen mud, and replacing a damaged wheel could mean removing up to five good ones. And there were never enough: on 15 December 1944, the peak on the Western Front was 471 Panthers, 336 of them combat-ready, by Jentz's count as cited by the English Wikipedia."
+      ]
+    },
+    {
+      "titulo": "The debut, as seen in the reports",
+      "paragrafos": [
+        "The sources tell the debut at Kursk with different numbers. Jentz, as cited by the English Wikipedia, and the Russian researchers Andrei Ulyanov and Aleksandr Tomzov give 200 tanks and 184 combat-ready on the morning of 5 July. Rickard gives 192 tanks and 177 on the first day.",
+        "Christopher Lawrence, of the Dupuy Institute, working from the German reports, records 200 tanks on 4 July, 40 operational on the evening of 6 July and 10 facing the enemy on the evening of 10 July. The regiment's report to the inspector general of armored troops, cited by him, counts 25 total losses, 23 hit and burned out and 2 burned out on the march, and 100 tanks in the workshops, 56 from gunfire and mines and 44 from technical failure.",
+        "In other words: most of the Panthers that left the line at Kursk were not destroyed. They broke down, caught fire by themselves or were stopped by a mine, and went to the workshop."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "Waiting for the Panther, for more Tigers and for the Ferdinand was one of the reasons Hitler postponed the offensive from May to July 1943. Two hundred rebuilt Panthers were delivered to Lauchert's regiment between 23 and 29 June; on 5 July there were 184 operational and, two days later, about 40, between combat losses, breakdowns and engine fires. The wait gave the Soviet defense two months to prepare."
+    }
+  ],
+  "veredito": [
+    "On the board, the Panther is the strong piece that arrived before it was ready. From the front, the Sherman's 75 mm gun could not penetrate it. From the side, or after a few kilometers on the march, it was another matter.",
+    "Germany built about 6,000 in a little over two years. It was not enough to replace the Panzer IV, which stayed in production until April 1945. The Tank Museum closes the account this way: production was slow and there were never enough Panthers to make a serious difference."
+  ],
+  "mitos": [
+    {
+      "circula": "The Panther is a German copy of the T-34.",
+      "registro": "The order was born of the encounter with the T-34, and the Tank Museum records that Hitler asked for a copy. What was built is a different machine: the design chosen in May 1942 was MAN's, with a Rheinmetall turret, a gasoline engine, interleaved road wheels and almost 45 tonnes. What remained of the T-34 was above all the sloped armor."
+    },
+    {
+      "circula": "The Panther was a heavy tank.",
+      "registro": "In the German classification it was a medium tank, the intended successor to the Panzer IV. It is the weight that misleads: about 45 tonnes, closer to the foreign heavy tanks of the time than to the mediums, as the English Wikipedia observes. The design called for about 35."
+    },
+    {
+      "circula": "It was the best tank of the war.",
+      "registro": "The Tank Museum itself says it is often considered the best German tank of the war, and in the next sentence recalls that production was slow and that there were never enough. Gun and frontal armor sustain the reputation; the final drive, with a life of 150 to 1,500 km in the German Wikipedia, and the rate of 16% combat-ready at the end of July 1943 weigh on the other side."
+    },
+    {
+      "circula": "The Panthers at Kursk were destroyed by the Soviets in the first days.",
+      "registro": "They left the line, but most were not destroyed. In the regiment's report cited by Christopher Lawrence, around 10 July there were 25 total losses and 100 tanks in the workshops, 44 of them from technical failure. The German Wikipedia, citing Roman Töppel, records 56 destroyed by 20 July."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "How many Panthers were built?",
+      "r": "About 6,000, from January 1943 to April 1945, by the count of Jentz and Doyle: 842 of the D version, 2,200 of the A and about 2,961 of the G. The Tank Museum entry has 3,694, without saying what it counts."
+    },
+    {
+      "p": "What gun did the Panther carry?",
+      "r": "The 7.5 cm KwK 42 L/70, a long-barreled 75 mm gun, the same on the three production versions. It carried 79 or 82 rounds, depending on the version."
+    },
+    {
+      "p": "Was the Panther a medium or a heavy tank?",
+      "r": "Medium, in the German classification, although it weighed about 45 tonnes. It was meant to replace the Panzer IV, which weighed 25."
+    },
+    {
+      "p": "What happened to the Panther at Kursk?",
+      "r": "It debuted with 184 operational tanks on 5 July 1943 and had about 40 two days later, between combat losses, breakdowns and engine fires."
+    },
+    {
+      "p": "What was the Panther's main defect?",
+      "r": "The final drive, which the sources point to as the main weakness until the end of the war. The German Wikipedia gives it a service life of 150 to 1,500 km."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "The Tank Museum, collection entry for the Panther."
+    },
+    {
+      "texto": "U.S. War Department, TM-E 30-451, Handbook on German Military Forces, March 1945, chapter VII: Pz.Kpfw. Panther, model G (Lone Sentry transcription)."
+    },
+    {
+      "texto": "J. Rickard, \"Panzerkampfwagen V Panther - overview\", History of War, 2008."
+    },
+    {
+      "texto": "Tank Encyclopedia, \"Panzer V Panther\", with tables for the D, A and G versions."
+    },
+    {
+      "texto": "Christopher A. Lawrence, \"Appendix II: The 39th Panzer Regiment at Kursk\", The Dupuy Institute, 2021."
+    },
+    {
+      "texto": "Andrei Ulyanov and Aleksandr Tomzov, \"Panther's Failed Debut\", translation by Tank Archives, 2014."
+    },
+    {
+      "texto": "Thomas L. Jentz, Germany's Panther Tank: The Quest for Combat Supremacy, 1995; Thomas L. Jentz and Hilary L. Doyle, Panzer Tracts No. 5-1 to 5-4 and No. 23; Walter Spielberger, The Panther & Its Variants, 1993 (as cited by the English Wikipedia and by Tank Encyclopedia)."
+    },
+    {
+      "texto": "Panther tank — English Wikipedia."
+    },
+    {
+      "texto": "Panzerkampfwagen V Panther — German Wikipedia (cites Roman Töppel for Kursk and Werner Oswald for the cost)."
+    }
+  ],
+  "imagens": []
+}

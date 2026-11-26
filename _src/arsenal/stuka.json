@@ -1,0 +1,257 @@
+{
+  "slug": "stuka",
+  "nome": "Junkers Ju 87 Stuka",
+  "nome_busca": "Stuka (Ju 87)",
+  "classe": "aviao",
+  "papel": "bombardeiro de mergulho de dois lugares",
+  "pais": "Alemanha",
+  "periodo": "1937–1945",
+  "relacionados": ["bf-109", "hurricane", "spitfire"],
+  "pergunta": "Por que o avião que abriu a guerra na Polônia teve de ser retirado da Batalha da Inglaterra em agosto de 1940?",
+  "resumo": "Junkers Ju 87 Stuka: ficha técnica do Ju 87 B, o mergulho, a sirene e por que ele saiu da Batalha da Inglaterra em agosto de 1940. Fonte em cada dado.",
+  "abertura": [
+    "Stuka é abreviação de Sturzkampfflugzeug, avião de combate em mergulho. O Ju 87, projeto de Hermann Pohlmann para a Junkers, voou pela primeira vez em 17 de setembro de 1935 e lançou as primeiras bombas da Segunda Guerra, às 4h26 de 1º de setembro de 1939.",
+    "Era lento, de trem de pouso fixo, e acertava o alvo como poucos aviões da época. Enquanto a Luftwaffe mandou no céu, foi a artilharia que voava à frente dos tanques. Sobre a Inglaterra, em agosto de 1940, encontrou caças em número, e a conta mudou. Esta ficha trata sobretudo do Ju 87 B, a versão de 1939 e 1940."
+  ],
+  "numeros": [
+    {
+      "valor": "5.700–6.500",
+      "rotulo": "construídos de 1936 a 1944: o total muda conforme a fonte",
+      "conf": "DIV"
+    },
+    {
+      "valor": "500 kg",
+      "rotulo": "de bombas no Ju 87 B: no arranjo mais citado, uma de 250 kg sob a fuselagem e quatro de 50 kg sob as asas",
+      "conf": "2+"
+    },
+    {
+      "valor": "370–390 km/h",
+      "rotulo": "de velocidade máxima do Ju 87 B, conforme a fonte",
+      "conf": "DIV"
+    },
+    {
+      "valor": "6 g",
+      "rotulo": "na recuperação automática do mergulho, feito entre 60 e 90 graus, segundo Manfred Griehl, citado pela Wikipédia em inglês",
+      "conf": "1"
+    },
+    {
+      "valor": "109",
+      "rotulo": "Ju 87 enviados contra a Inglaterra em 18 de agosto de 1940; de 16 a 18 não voltaram ou não tiveram conserto, conforme a fonte",
+      "conf": "DIV"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designação",
+      "valor": "Junkers Ju 87, apelidado Stuka, de Sturzkampfflugzeug (avião de combate em mergulho). Projeto de Hermann Pohlmann",
+      "conf": "2+",
+      "nota": "A origem do apelido está na ficha do RAF Museum; o nome do projetista, na Wikipédia em inglês."
+    },
+    {
+      "item": "Fabricantes",
+      "valor": "Junkers e Weserflug. Até 30 de novembro de 1944, 559 aviões na Junkers e 5.193 na Weserflug",
+      "conf": "1",
+      "nota": "Tabela da Wikipédia em alemão. Manfred Griehl, citado pela Wikipédia em inglês, dá 5.930 para a Weserflug."
+    },
+    {
+      "item": "Primeiro voo",
+      "valor": "17 de setembro de 1935, com o protótipo V1",
+      "conf": "2+",
+      "nota": "Wikipédias em inglês e em alemão. O primeiro protótipo usava um motor britânico Rolls-Royce Kestrel, segundo P. Antill."
+    },
+    {
+      "item": "Entrada em serviço",
+      "valor": "1937 na ficha do museu de Chicago e na Wikipédia em alemão; 1936 no quadro da Wikipédia em inglês. Três Ju 87 A foram à Espanha com a Legião Condor em janeiro de 1938",
+      "conf": "DIV",
+      "nota": "A ida à Espanha é de John Weal, citado pela Wikipédia em inglês."
+    },
+    {
+      "item": "Produção total",
+      "valor": "mais de 5.700 em P. Antill e em Richard Rule; 5.752 até novembro de 1944 na Wikipédia em alemão; cerca de 6.000 na abertura da Wikipédia em inglês; cerca de 6.500 em Manfred Griehl, citado pela mesma Wikipédia, e no museu de Chicago",
+      "conf": "DIV"
+    },
+    {
+      "item": "Quantos Ju 87 B",
+      "valor": "697 B-1, de setembro de 1938 a maio de 1940, e 225 B-2, de fevereiro a outubro de 1940",
+      "conf": "1",
+      "nota": "Tabela da Wikipédia em alemão. Griehl, citado pela Wikipédia em inglês, dá os mesmos 697 B-1 e 129 B-2 até 30 de junho de 1940. No começo da guerra havia 336 B-1."
+    },
+    {
+      "item": "Tripulação",
+      "valor": "2: piloto e, de costas para ele, o operador de rádio e metralhador",
+      "conf": "2+"
+    },
+    {
+      "item": "Dimensões",
+      "valor": "13,80 m de envergadura; 11,00 m de comprimento e 3,77 m de altura na Wikipédia em alemão. O museu de Chicago mede o seu B-2 em 45 pés e 4 polegadas de envergadura, 35 pés e 6 polegadas de comprimento e 12 pés e 9 polegadas de altura",
+      "conf": "2+",
+      "nota": "As duas fontes batem na envergadura; no comprimento, as medidas do museu dão cerca de 10,8 m."
+    },
+    {
+      "item": "Peso",
+      "valor": "4.250 kg carregado e cerca de 2.750 kg vazio, no B-1, na Wikipédia em alemão; 9.300 libras, cerca de 4.200 kg, no B-2 do museu de Chicago",
+      "conf": "2+"
+    },
+    {
+      "item": "Motor",
+      "valor": "Junkers Jumo 211, de 12 cilindros em V invertido, refrigerado a líquido, com 1.200 PS no Ju 87 B",
+      "conf": "DIV",
+      "nota": "Griehl, citado pela Wikipédia em inglês, e P. Antill põem o Jumo 211 D de 1.200 PS já no B-1. A Wikipédia em alemão dá ao B-1 o Jumo 211 A, de 1.000 PS, e só ao B-2 o de 1.200."
+    },
+    {
+      "item": "Armamento",
+      "valor": "duas metralhadoras MG 17 de 7,92 mm nas asas, fixas para a frente, e uma MG 15 de 7,92 mm móvel, no posto traseiro",
+      "conf": "2+"
+    },
+    {
+      "item": "Bombas",
+      "valor": "até 500 kg. O arranjo mais citado é uma bomba de 250 kg sob a fuselagem e quatro de 50 kg sob as asas; a outra opção era uma só, de 500 kg, sob a fuselagem",
+      "conf": "2+",
+      "nota": "Wikipédia em alemão, que admite 1.000 kg em sobrecarga; site Battle of Britain 1940; Stephan Wilkinson fala em bomba principal de 1.100 libras."
+    },
+    {
+      "item": "Velocidade máxima",
+      "valor": "230 milhas por hora em John Correll, cerca de 370 km/h; 232 milhas por hora (374 km/h) a 13.500 pés no site Battle of Britain 1940; 242 milhas por hora em Richard Rule; 390 km/h na Wikipédia em alemão",
+      "conf": "DIV",
+      "nota": "Helmut Erfurth, citado pela Wikipédia em inglês, dá 340 km/h perto do solo."
+    },
+    {
+      "item": "Mergulho",
+      "valor": "ângulo de 60 a 90 graus, com velocidade mantida entre 500 e 600 km/h pelos freios de mergulho sob as asas; recuperação automática a 6 g",
+      "conf": "2+",
+      "nota": "Griehl, citado pela Wikipédia em inglês. Stephan Wilkinson dá 375 milhas por hora no mergulho e recuperação entre 5 e 6 g; o RAF Museum registra os freios e a recuperação automática."
+    },
+    {
+      "item": "Teto e alcance",
+      "valor": "8.000 m de teto de serviço e 550 km de alcance com a carga normal de bombas, no B-1",
+      "conf": "1",
+      "nota": "Wikipédia em alemão; não foi encontrada segunda fonte para os dois números."
+    },
+    {
+      "item": "Sirene",
+      "valor": "um aparelho de ruído movido por uma pequena hélice de 70 cm, em cada perna do trem de pouso; custava de 20 a 25 km/h de velocidade e saiu de muitas unidades",
+      "conf": "2+",
+      "nota": "A perda de velocidade é de Griehl, citado pela Wikipédia em inglês. A retirada está em Stephan Wilkinson, que registra uso ocasional até 1943."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Para que servia",
+      "paragrafos": [
+        "O Ju 87 era a peça de precisão da Luftwaffe: levava uma bomba até um alvo pequeno, uma ponte, uma bateria, um navio, uma casamata, e a punha em cima dele. Stephan Wilkinson escreve que um bom acerto caía no alvo ou a no máximo 15 pés, cerca de 4,5 metros, do centro. Bombardeiro horizontal nenhum de 1939 fazia isso.",
+        "Na Polônia, em 1939, e no Ocidente, em 1940, serviu de artilharia para as colunas blindadas, que andavam mais depressa que os canhões. Na travessia do Mosa em Sedan, segundo a Wikipédia em inglês, os Stukas fizeram 300 saídas contra as posições francesas.",
+        "John Correll resume a condição desse sucesso: o Stuka fez a sua fama na guerra-relâmpago sob supremacia aérea alemã."
+      ]
+    },
+    {
+      "titulo": "Pontos fortes",
+      "paragrafos": [
+        "O primeiro é o mergulho. Os freios sob as asas seguravam a velocidade, e o piloto tinha tempo de apontar o avião inteiro para o alvo. Segundo Manfred Griehl, citado pela Wikipédia em inglês, uma luz no altímetro avisava a altura de soltar a bomba, em geral 450 metros no mínimo; um garfo em U afastava a bomba do disco da hélice; e o avião saía do mergulho sozinho, a 6 g, mesmo que o piloto perdesse a visão por instantes. Para Wilkinson, o Ju 87 era um dos poucos bombardeiros de mergulho capazes de um mergulho de fato vertical.",
+        "O segundo é a robustez e a facilidade de pilotar. O trem fixo aguentava pista ruim, e os pilotos, registra Wilkinson, descreviam um avião fácil de voar e de pousar. P. Antill acrescenta que era muito difícil derrubá-lo com fogo antiaéreo.",
+        "O terceiro é o medo. O RAF Museum fala num grito característico e aterrorizante, e Correll, num efeito psicológico que se somava ao das bombas. Foi contra tropas e civis sem defesa aérea que a sirene fez a sua fama."
+      ]
+    },
+    {
+      "titulo": "Pontos fracos",
+      "paragrafos": [
+        "Era lento, e mais lento ainda carregado. As fontes dão de 370 a 390 km/h de velocidade máxima para o Ju 87 B, contra mais de 350 milhas por hora de um Spitfire, cerca de 560 km/h, na comparação de Correll. Uma página da Universidade de Chicago sobre a Luftwaffe o chama de avião operacional mais lento da Batalha da Inglaterra.",
+        "O pior momento vinha depois da bomba. Ao sair do mergulho, baixo e sem velocidade, o Stuka subia devagar, exposto ao fogo de terra e aos caças. A defesa era uma única metralhadora para trás.",
+        "E dependia dos outros. Antill o descreve como altamente vulnerável à interceptação por caças, a não ser onde a superioridade aérea estivesse garantida. Em 18 de agosto de 1940, segundo Alfred Price, citado pela Wikipédia em inglês, os caças alemães eram o dobro dos britânicos e ainda assim não conseguiram proteger os Stukas: a escolta se espalhou por uma frente de 30 milhas."
+      ]
+    },
+    {
+      "titulo": "Depois de 1940",
+      "paragrafos": [
+        "O Ju 87 não acabou na Inglaterra. Antill observa que a maior parte da produção é posterior a 1940: a versão D, com motor de cerca de 1.400 hp e mais blindagem, entrou em serviço em 1941, com 476 entregues naquele ano e 917 em 1942. Foi ela que voou no Mediterrâneo e na frente oriental.",
+        "Em 1943 surgiu o Ju 87 G, sem freios de mergulho, com um canhão de 37 mm sob cada asa, para caçar tanques. Segundo Griehl, citado pela Wikipédia em inglês, só um punhado deles chegou a tempo da batalha de Kursk; foram construídos 208 da versão G-2. Hans-Ulrich Rudel, o piloto mais conhecido do tipo, reivindicou 519 tanques soviéticos, no registro de Wilkinson.",
+        "De dia, o problema de 1940 voltou. Antill escreve que em 1943 os Ju 87 eram castigados pelo poder crescente da aviação soviética, e as versões finais foram para o ataque noturno."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "slug": "batalha-da-inglaterra",
+      "texto": "Em 18 de agosto de 1940, o dia mais duro, em que os dois lados tiveram o maior número de baixas da campanha, o bombardeiro de mergulho Ju 87 saiu da batalha."
+    }
+  ],
+  "veredito": [
+    "No tabuleiro, o Stuka é a peça que só joga bem quando outra lhe guarda as costas. Com o céu limpo de caças inimigos, era a arma mais precisa da Luftwaffe e valia por uma artilharia que acompanhava os tanques.",
+    "Sem essa guarda, virava alvo. A Inglaterra de agosto de 1940 mostrou isso em poucos dias, e a frente oriental repetiu a lição a partir de 1943. O avião não piorou de um ano para o outro; o que mudou foi quem mandava no céu em que ele voava."
+  ],
+  "mitos": [
+    {
+      "circula": "Todo Stuka mergulhava com a sirene ligada, a guerra inteira.",
+      "registro": "A sirene foi instalada no Ju 87 B e custava de 20 a 25 km/h de velocidade, segundo Manfred Griehl, citado pela Wikipédia em inglês. Muitas unidades a retiraram, registra Stephan Wilkinson, que encontra relatos de uso ocasional até 1943. Em seu lugar, usaram-se apitos nas aletas das bombas."
+    },
+    {
+      "circula": "Os alemães chamavam a sirene de Trombeta de Jericó.",
+      "registro": "As fontes divergem. Stephan Wilkinson e Richard Rule dão o apelido como de época. A Wikipédia em alemão, com base em Wolfgang Thamm, diz que o nome só passou a ser usado para a sirene, por engano, a partir dos anos 1950, e que os aparelhos de Jericó verdadeiros eram tubos de papelão presos às aletas das bombas."
+    },
+    {
+      "circula": "O Stuka era a arma invencível da guerra-relâmpago.",
+      "registro": "Funcionou onde a Luftwaffe tinha o céu. Na Polônia, segundo John Weal, citado pela Wikipédia em inglês, perderam-se 31 Ju 87 na campanha inteira. Sobre a Inglaterra, pelos registros da intendência da Luftwaffe citados pela mesma Wikipédia, foram 59 destruídos e 33 avariados em seis semanas."
+    },
+    {
+      "circula": "Depois da Batalha da Inglaterra, o Stuka saiu de cena.",
+      "registro": "Saiu dos ataques diurnos à Inglaterra. Göring o retirou em 19 de agosto de 1940, segundo John Correll, até que a caça inimiga fosse quebrada. A produção seguiu até 1944, a maior parte dela depois de 1940, e Wilkinson registra que um Ju 87 voou a última missão de ataque ao solo da Luftwaffe, em 4 de maio de 1945."
+    }
+  ],
+  "perguntas": [
+    {"p": "O que significa Stuka?", "r": "É abreviação de Sturzkampfflugzeug, avião de combate em mergulho em alemão. O nome valia para qualquer bombardeiro de mergulho, mas ficou colado ao Junkers Ju 87."},
+    {"p": "Quantos Stukas foram construídos?", "r": "As fontes divergem: mais de 5.700 em P. Antill, 5.752 até novembro de 1944 na Wikipédia em alemão, cerca de 6.500 em Manfred Griehl e no museu de Chicago."},
+    {"p": "Qual era a velocidade do Stuka?", "r": "O Ju 87 B chegava a algo entre 370 e 390 km/h, conforme a fonte. No mergulho, os freios seguravam o avião entre 500 e 600 km/h."},
+    {"p": "Por que o Stuka fazia aquele barulho ao mergulhar?", "r": "Por causa de uma sirene movida a vento em cada perna do trem de pouso, posta ali para assustar. Ela custava de 20 a 25 km/h de velocidade, e muitas unidades a retiraram."},
+    {"p": "Por que o Stuka saiu da Batalha da Inglaterra?", "r": "Porque era lento e dependia de escolta. Em 18 de agosto de 1940, de 109 Ju 87 enviados, entre 16 e 18 foram perdidos, conforme a fonte, e Göring retirou o tipo no dia seguinte, segundo John Correll."}
+  ],
+  "fontes": [
+    {
+      "texto": "RAF Museum, ficha de acervo do Junkers Ju 87 G-2.",
+      "url": "https://collections.rafmuseum.org.uk/collection/object/object-1810"
+    },
+    {
+      "texto": "Griffin Museum of Science and Industry, Chicago, ficha de acervo do Junkers Ju 87 B-2.",
+      "url": "https://collections.griffinmsi.org/collections/5738"
+    },
+    {
+      "texto": "John T. Correll, \"How the Luftwaffe Lost the Battle of Britain\", Air Force Magazine, agosto de 2008.",
+      "url": "https://www.airandspaceforces.com/article/0808battle/"
+    },
+    {
+      "texto": "Stephan Wilkinson, \"Screaming Bird of Prey\", Aviation History, setembro de 2013 (HistoryNet).",
+      "url": "https://historynet.com/screaming-bird-prey/"
+    },
+    {
+      "texto": "P. Antill, \"Junkers Ju87 Stuka\", History of War, 2007.",
+      "url": "https://www.historyofwar.org/articles/weapons_ju87.html"
+    },
+    {
+      "texto": "Richard Rule, \"The Stuka\", WWII History (Warfare History Network).",
+      "url": "https://warfarehistorynetwork.com/article/the-stuka/"
+    },
+    {
+      "texto": "Encyclopaedia Romana, Universidade de Chicago, página sobre o Ju 87 na Batalha da Inglaterra.",
+      "url": "https://penelope.uchicago.edu/encyclopaedia_romana/luftwaffe/aircraft/Ju-87/Ju-87.html"
+    },
+    {
+      "texto": "Battle of Britain 1940, \"Junkers Ju 87 Stuka\" (site sem lista de fontes).",
+      "url": "https://battleofbritain1940.com/junkers-ju-87-stuka/"
+    },
+    {
+      "texto": "Manfred Griehl (2001), John Weal (1997), Helmut Erfurth (2004), John Ward (2004) e Walter Boyne (1994), por citação da Wikipédia em inglês; Alfred Price, The Hardest Day, edição de 2010, por citação da Wikipédia em inglês; Wolfgang Thamm, Fliegerbomben, 2003, por citação da Wikipédia em alemão.",
+      "url": null
+    },
+    {
+      "texto": "Junkers Ju 87 — Wikipédia em inglês.",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Ju_87"
+    },
+    {
+      "texto": "Junkers Ju 87 — Wikipédia em alemão.",
+      "url": "https://de.wikipedia.org/wiki/Junkers_Ju_87"
+    },
+    {
+      "texto": "The Hardest Day — Wikipédia em inglês (para 18 de agosto de 1940).",
+      "url": "https://en.wikipedia.org/wiki/The_Hardest_Day"
+    }
+  ],
+  "imagens": []
+}

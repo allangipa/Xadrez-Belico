@@ -1,0 +1,219 @@
+{
+  "_nota": "Faithful translation of ../tiger.json. Fixed fields come from the original.",
+  "nome": "Tiger I",
+  "nome_busca": "Tiger I tank",
+  "papel": "heavy tank",
+  "pais": "Germany",
+  "periodo": "1942–1945",
+  "pergunta": "How did a tank that almost nothing could penetrate from the front spend half its time out of action?",
+  "resumo": "Tiger I: specs for the German heavy tank of 57 t with the 88 mm gun, weak points, myths and its part at Kursk and Market Garden, every figure sourced.",
+  "abertura": [
+    "The Panzerkampfwagen VI Tiger, version E, appeared in 1942 with 100 mm of armor at the front and an 88 mm gun derived from the anti-aircraft gun. For the Tank Museum, the armor, the gun and the size made it a legend while the war was still on.",
+    "The same museum entry says the rest: it was unreliable and caught fire easily. There were about 1,350 in two years of production, in a war in which the opponents built tanks by the tens of thousands. This page deals with the Tiger I; the Tiger II, or Königstiger, of 1944, is another tank."
+  ],
+  "numeros": [
+    {
+      "valor": "≈ 1,350",
+      "rotulo": "built from 1942 to August 1944: the sources range from 1,346 to 1,354"
+    },
+    {
+      "valor": "57 t",
+      "rotulo": "in combat order, at the Tank Museum and in J. Rickard"
+    },
+    {
+      "valor": "100 mm",
+      "rotulo": "of armor on the front of the hull and of the turret, almost vertical"
+    },
+    {
+      "valor": "146–152",
+      "rotulo": "Tigers in the whole of Operation Citadel, in July 1943, depending on the source"
+    },
+    {
+      "valor": "< 50%",
+      "rotulo": "average availability: rarely were more than half of the Tigers fit for combat"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designation",
+      "valor": "Panzerkampfwagen VI Tiger Ausf. E (Sd.Kfz. 181)",
+      "nota": "Tank Museum and the American manual TM-E 30-451, of March 1945, which calls it Pz.Kpfw. Tiger, Model E."
+    },
+    {
+      "item": "Manufacturer",
+      "valor": "Henschel und Sohn, in Kassel, the only manufacturer"
+    },
+    {
+      "item": "Total production",
+      "valor": "1,354 at the Tank Museum and in J. Rickard's table; 1,346 in Rickard's text and in Tank Encyclopedia, which adds 4 prototypes; 1,347 in Philip Trewhitt, as cited by the English Wikipedia; 1,350 in the German Wikipedia. The last ones left the factory in August 1944",
+      "nota": "The German Wikipedia breaks it down by year: 78 in 1942, 649 in 1943 and 623 in 1944. The peak, of 104 tanks, was in April 1944."
+    },
+    {
+      "item": "Crew",
+      "valor": "5: commander, gunner, loader, driver and radio operator"
+    },
+    {
+      "item": "Weight",
+      "valor": "57 t in combat order",
+      "nota": "Tank Museum and J. Rickard. Tank Encyclopedia gives 54 t for the early ones and 57 t from February 1944 on. The American manual of 1945 gives 62.75 short tons, about 57 t."
+    },
+    {
+      "item": "Dimensions",
+      "valor": "8.45 m long with the gun; width of 3.70 m in J. Rickard or 3.55 m in Tank Encyclopedia, with the combat tracks; height of 3.00 m in Tank Encyclopedia or 2.93 m in Rickard",
+      "nota": "The American manual of 1945 gives 12 feet 3 inches of width with the wide tracks and 10 feet 4 inches with the transport ones."
+    },
+    {
+      "item": "Gun",
+      "valor": "8.8 cm KwK 36 L/56, with 92 rounds",
+      "nota": "The American manual of 1945 describes it as the 88 mm Flak 36 anti-aircraft gun adapted for a turret."
+    },
+    {
+      "item": "Machine guns",
+      "valor": "two MG 34 of 7.92 mm, one coaxial and one in the hull; from 4,500 to 4,800 rounds",
+      "nota": "The amount of ammunition comes from Tank Encyclopedia and from the English Wikipedia."
+    },
+    {
+      "item": "Front armor",
+      "valor": "100 mm on the hull front, on the driver's plate and on the turret front",
+      "nota": "J. Rickard and Tank Encyclopedia. The American manual of 1945 measured 102 mm, a number that also appears in the Tank Museum table."
+    },
+    {
+      "item": "Gun mantlet",
+      "valor": "100 to 110 mm in J. Rickard; 120 mm in Tank Encyclopedia; from 110 mm at the edges to 200 mm around the gun in Jentz and Doyle, as cited by the English Wikipedia"
+    },
+    {
+      "item": "Sides, rear and roof",
+      "valor": "80 mm on the upper hull sides, on the sides and rear of the turret and on the hull rear; 60 mm on the lower sides; 25 mm on the roof and on the floor",
+      "nota": "The American manual of 1945 gives 82 mm and 62 mm. The turret roof went up to 40 mm in March 1944, according to the English Wikipedia."
+    },
+    {
+      "item": "Engine",
+      "valor": "Maybach HL 210 P45, gasoline V-12 of 21 liters and 650 hp, on the first 250; then the HL 230 P45, of 23 liters and 700 PS",
+      "nota": "The American manual of 1945 gives 690 HP at 3,000 rpm for the HL 230."
+    },
+    {
+      "item": "Road speed",
+      "valor": "45 km/h in Tank Encyclopedia and in Jentz and Doyle, as cited by the English Wikipedia; 40 km/h at the Tank Museum; 38 km/h in J. Rickard. The American manual of 1945 gives 25 miles per hour",
+      "nota": "According to the English Wikipedia, a governor fitted to the engine in November 1943 held the speed to about 38 km/h."
+    },
+    {
+      "item": "Range",
+      "valor": "on road and off it: 195 and 110 km in Jentz and in Spielberger, as cited by the Wikipedias; 100 and 60 km in Scheibert and others, as cited by the German Wikipedia; 120 and 85 km in Tank Encyclopedia; 140 km on road in J. Rickard. The American manual of 1945 gives 87 and 53 miles",
+      "nota": "Fuel tank of 540 liters in the Wikipedias and 534 in Rickard, who records consumption of 500 to 900 liters per 100 km."
+    },
+    {
+      "item": "Tracks",
+      "valor": "two sets: 725 mm wide for combat and 520 mm for transport by rail",
+      "nota": "English Wikipedia; the German Wikipedia gives 72 and 52 cm and about 30 minutes for the change. The American manual of 1945 records the two widths of the tank."
+    },
+    {
+      "item": "Price",
+      "valor": "250,800 marks without weapons, optics and radio, in Tank Encyclopedia and in the German Wikipedia, which gives 300,000 for the complete tank; 800,000 in the Tigerfibel, the crew manual",
+      "nota": "Tank Encyclopedia compares: 117,100 marks for a Panther and 103,462 for a Panzer IV."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "What it was for",
+      "paragrafos": [
+        "The Tiger was not the tank of the armored divisions. It went to independent heavy tank battalions, which the command lent to whoever needed to break a line or hold a counterattack. J. Rickard counts ten Army battalions, numbered from 501 to 510, and three of the SS. From March 1943 on each company had 14 Tigers; by the German Wikipedia, the full battalion added up to 45.",
+        "The debut was poor. The first four Tigers went to the Leningrad front with battalion 502, in swamp and forest terrain. The date differs: 29 August 1942, near Mga, in the German Wikipedia, with three of the four broken down; 22 or 23 September in other sources, when one bogged down and was captured almost intact by the Soviets. Rickard records the two dates without choosing.",
+        "In Tunisia, the first action was on 1 December 1942, near Djedeida. It was also there that the Western Allies got their first intact Tiger: number 131, put out of action on 24 April 1943, today at the Tank Museum."
+      ]
+    },
+    {
+      "titulo": "Strengths",
+      "paragrafos": [
+        "The gun and the armor. According to the Tank Museum, a shot from the 88 penetrated 100 mm of armor at up to 1,000 meters. Rickard writes that the Tiger was more than capable of beating any Allied tank of the time in a head-on duel, and that the gun went through almost any of them at most combat ranges.",
+        "On the other side, the sums were worse. In the English Wikipedia, the Sherman's 75 mm gun did not penetrate the Tiger from the front at any range, and the T-34 with the 85 mm had to get to somewhere between 200 and 500 meters if the plate was at an angle. The American manual of 1945 notes that, when it appeared, the Tiger had the thickest armor yet fitted to a German tank.",
+        "At Kursk, in the first two days, battalion 505 destroyed 111 Soviet tanks, according to David Glantz, as cited by the German Wikipedia."
+      ]
+    },
+    {
+      "titulo": "Weak points",
+      "paragrafos": [
+        "The weight. For Rickard, the Tiger was too heavy for its own engine and for the rest of the German army's equipment. The interleaved wheels collected mud and, in the Russian winter, could freeze. To travel by train the wide tracks had to be swapped for the narrow ones.",
+        "The mechanics. The American manual of 1945 says the engine required very skilled driving and maintenance. The English Wikipedia, with Jentz and Doyle, records that the first Tigers left the factory with leaking seals, undersized brakes and hurried assembly, and that the crew manual ordered not to exceed 2,600 revolutions in an engine made for 3,000.",
+        "The result shows in the count of how many were ready. Christopher Wilbeck, as cited by the German Wikipedia, gives average availability below 50%, and Rickard writes that on the Eastern Front it was very rare for more than half to be operational. According to Wolfgang Fleischer, by the same Wikipedia, most of the Tigers were not lost to the enemy: they broke down or bogged down, could not be towed and were destroyed by their own crews.",
+        "And the design was born old. Rickard recalls that the plates were almost vertical, without the slope of the newer designs."
+      ]
+    },
+    {
+      "titulo": "How many there were at Kursk",
+      "paragrafos": [
+        "Operation Citadel was the first use of the Tiger in numbers. Tank Encyclopedia counts 146. Thomas Jentz, as cited by the German Wikipedia, counts 152, with 19 that arrived later, and 113 fit for combat. For comparison: the Panthers alone were 184 on the first day.",
+        "Battalions 503 and 505 fought one on each flank, the 503 in the south and the 505 in the north. Rickard gives 31 Tigers to the 505 and 14 to the company of the Grossdeutschland regiment."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "texto": "Hitler postponed Citadel waiting for the new tanks: the Panther, more Tigers and the Ferdinand tank destroyer. At Prokhorovka, on 12 July 1943, II SS Panzer Corps had 294 tanks and assault guns, 15 of them Tigers, and lost 4 tanks for good, all Panzer IVs, according to Roman Töppel from the German archives. The hundreds of Tigers destroyed there are a myth."
+    },
+    {
+      "texto": "On the night of 20 September 1944, when the British tanks halted after crossing the Waal at Nijmegen, three Tiger tanks and two infantry companies were already coming down from Arnhem toward the village of Lent. They count in favor of the halt, alongside the darkness, the only five tanks on the other side and the hidden anti-tank guns."
+    }
+  ],
+  "veredito": [
+    "On the board, the Tiger is the heavy piece that wins almost every duel and is almost never on the right square. From the front, in 1943, little could go through it, and its gun went through almost everything. But there were about 1,350 in two years, scattered among battalions, and half were usually in the workshop.",
+    "Kursk shows the measure. The offensive waited two months for the new weapons, the Tiger among them, and the Soviet defense used those two months. At Prokhorovka there were 15. A piece like that decides the move it is in; it does not decide the game."
+  ],
+  "mitos": [
+    {
+      "circula": "The Tiger was invulnerable.",
+      "registro": "From the front, against the Sherman's 75 mm gun, almost. But the first Tiger lost to an Allied gun fell in January 1943, in Tunisia, to British 6-pounder anti-tank guns, according to Wolfgang Schneider, as cited by the English Wikipedia. Tiger 131 was put out of action by a 6-pounder shot that jammed the turret. And the British 17-pounder gun went through the turret front at up to 1,700 meters."
+    },
+    {
+      "circula": "At Prokhorovka the Soviets destroyed hundreds of Tigers.",
+      "registro": "In the whole of Operation Citadel there were 146 Tigers, in Tank Encyclopedia, or 152, in Thomas Jentz. At Prokhorovka, on 12 July 1943, II SS Panzer Corps had 15, and the 4 tanks it lost for good were Panzer IVs, according to Roman Töppel."
+    },
+    {
+      "circula": "Each Tiger cost 800,000 marks.",
+      "registro": "That is the number in the Tigerfibel, the crew manual. The factory price was 250,800 marks without weapons, optics and radio, and about 300,000 with everything, by the German Wikipedia. Even so, more than double a Panzer IV."
+    },
+    {
+      "circula": "Every German heavy tank of 1944 was a Tiger I.",
+      "registro": "The American manual of 1945 already separates two tanks: the Tiger, model E, and the Tiger II, model B, with a longer 88 mm gun and a sloped front plate of 150 mm. In the Ardennes, the heavy battalion of Peiper's column had Tiger IIs, according to the Tank Museum; Thomas Jentz, as cited by the German Wikipedia, counts 35 Tiger Is in the whole offensive."
+    }
+  ],
+  "perguntas": [
+    {"p": "How many Tiger Is were built?", "r": "About 1,350, from 1942 to August 1944. The sources differ: 1,354 at the Tank Museum, 1,346 in J. Rickard and in Tank Encyclopedia, 1,347 in Philip Trewhitt and 1,350 in the German Wikipedia."},
+    {"p": "What gun did the Tiger I carry?", "r": "The 8.8 cm KwK 36 L/56, derived from the 88 mm anti-aircraft gun, with 92 rounds. According to the Tank Museum, it penetrated 100 mm of armor at up to 1,000 meters."},
+    {"p": "What is the difference between the Tiger I and the Tiger II?", "r": "They are two tanks. The Tiger I, of 1942, weighs 57 t and has almost vertical plates. The Tiger II, or Königstiger, of 1944, appears in the American manual of 1945 with 75 tons, a longer 88 mm gun, the KwK 43 L/71, and a sloped front plate of 150 mm. This page deals only with the first."},
+    {"p": "How many Tigers fought at Kursk?", "r": "In the whole of Operation Citadel, 146 in Tank Encyclopedia or 152 in Thomas Jentz, of which 113 fit for combat. At Prokhorovka, on 12 July 1943, II SS Panzer Corps had 15."},
+    {"p": "What was the Tiger I's weak point?", "r": "The weight and the mechanics. Average availability stayed below 50%, and most of the Tigers lost broke down or bogged down and were destroyed by their own crews, according to Wolfgang Fleischer."}
+  ],
+  "fontes": [
+    {
+      "texto": "The Tank Museum, collection entry for the Tiger I (Tiger 131)."
+    },
+    {
+      "texto": "U.S. War Department, TM-E 30-451, Handbook on German Military Forces, March 1945, chapter VII, heavy tanks (Lone Sentry transcription)."
+    },
+    {
+      "texto": "J. Rickard, \"Panzerkampfwagen VI Tiger I\", History of War, 2017."
+    },
+    {
+      "texto": "Tank Encyclopedia, \"Panzerkampfwagen VI Tiger\"."
+    },
+    {
+      "texto": "Thomas L. Jentz and Hilary L. Doyle, Tiger 1 Heavy Tank 1942–45, 1993, and Germany's Tiger Tanks: D.W. to Tiger I, 2000; Wolfgang Schneider, Tigers in Combat I, 2004; Philip Trewhitt, Armored Fighting Vehicles, 1999 (as cited by the English Wikipedia)."
+    },
+    {
+      "texto": "Thomas L. Jentz, Tiger I & II: Kampf und Taktik, 2000; Wolfgang Fleischer, Der Panzerkampfwagen VI „Tiger“ bei der Truppe, 1998; Christopher Wilbeck, Sledgehammers, 2004; David Glantz, The Battle of Kursk, 2004 (as cited by the German Wikipedia)."
+    },
+    {
+      "texto": "Ian Hudson, \"Battle of the Bulge: German Panzer Forces\", The Tank Museum, 2024 (for the Tiger II in the Ardennes)."
+    },
+    {
+      "texto": "Tiger I — English Wikipedia."
+    },
+    {
+      "texto": "Panzerkampfwagen VI Tiger — German Wikipedia."
+    },
+    {
+      "texto": "Roman Töppel, \"Die Panzerschlacht bei Prochorowka: Fakten gegen Fabeln\", Portal Militärgeschichte, 2019 (for Kursk)."
+    }
+  ],
+  "imagens": []
+}

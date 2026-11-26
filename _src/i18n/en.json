@@ -169,6 +169,10 @@
     "Classe": "Class",
     "País": "Country",
     "Em serviço": "In service",
+    "Método do {nome}: selos, fontes e correções": "{nome} method: seals, sources and corrections",
+    "Como o {nome} trata cada número: os quatro selos de confiança, a ordem das fontes, o que fazemos quando elas divergem e o registro das correções.": "How {nome} handles every number: the four confidence seals, the order of sources, what we do when they disagree and the corrections log.",
+    "O método completo, com exemplos e o registro das correções →": "The full method, with examples and the corrections log →",
+    "A campanha": "The campaign",
     "ARSENAL  ·  {n} FICHAS": "ARSENAL  ·  {n} SHEETS"
   }
 }

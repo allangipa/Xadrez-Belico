@@ -575,6 +575,13 @@ def carregar_temas(itens):
         for s in m:
             if s not in slugs:
                 falha(f"tema {t['slug']}: '{s}' não existe")
+        # "secoes" é opcional: o texto longo do tema, a campanha lida inteira
+        if "secoes" in t:
+            if not 2 <= len(t["secoes"]) <= 6:
+                falha(f"tema {t['slug']}: 'secoes' tem de ter de 2 a 6 itens")
+            for s in t["secoes"]:
+                if not s.get("titulo") or not s.get("paragrafos"):
+                    falha(f"tema {t['slug']}: seção sem 'titulo' ou sem 'paragrafos'")
         texto = json.dumps(t, ensure_ascii=False)
         b = BASTIDOR.search(texto)
         if b:
@@ -787,6 +794,14 @@ def nav_arsenal(base, cur):
     return f'\n      <a href="{link(base, INDICE_ARSENAL)}"{cur("arsenal")}>{e(tr("Arsenal"))}</a>'
 
 
+def link_metodo(base):
+    """A abertura do <a> do método: a página própria, onde ela existe no idioma;
+    senão, a seção #metodo da home."""
+    if "metodo.html" in EXISTE[L]:
+        return f'<a href="{link(base, "metodo.html")}"{hreflang_de("metodo.html")}>'
+    return f'<a href="{link(base, "index.html", "#metodo")}">'
+
+
 def topo(base, atual=""):
     cur = lambda k: ' aria-current="page"' if k == atual else ""
     sub = f'<small class="marca-sub" lang="{cfg("hreflang")}">{e(cfg("marca_sub"))}</small>' if cfg("marca_sub") else ""
@@ -795,7 +810,7 @@ def topo(base, atual=""):
     <a class="marca" href="{link(base, 'index.html')}"{'' if L == BASE_IDIOMA else ' lang="pt-BR"'}><img src="{base}assets/marca/cavalo-128.png" width="40" height="40" alt=""><span>Xadrez Bélico{sub}</span></a>
     <nav class="nav" aria-label="{e(tr('Principal'))}">
       <a href="{link(base, 'index.html', '#batalhas')}"{cur('batalhas')}>{e(tr('Batalhas'))}</a>{nav_arsenal(base, cur)}
-      <a href="{link(base, 'index.html', '#metodo')}"{cur('metodo')}>{e(tr('Método'))}</a>
+      {link_metodo(base)[:-1]}{cur('metodo')}>{e(tr('Método'))}</a>
       <a href="{link(base, 'sobre.html')}"{hreflang_de('sobre.html')}{cur('sobre')}>{e(tr('Sobre'))}</a>
       {link_canal('yt', 'YouTube', 'YouTube em breve')}{seletor_idioma(base)}
     </nav>
@@ -827,7 +842,7 @@ def rodape(base):
     <div>
       <h2>{e(tr("Este site"))}</h2>
       <ul>
-        <li>{arsenal}<a href="{link(base, 'sobre.html')}"{hreflang_de('sobre.html')}>{e(tr("Sobre"))}</a> ·<a href="{link(base, 'contato.html')}"{hreflang_de('contato.html')}>{e(tr("Contato"))}</a></li>
+        <li>{arsenal}<a href="{link(base, 'sobre.html')}"{hreflang_de('sobre.html')}>{e(tr("Sobre"))}</a> · {link_metodo(base)}{e(tr("Método"))}</a> ·<a href="{link(base, 'contato.html')}"{hreflang_de('contato.html')}>{e(tr("Contato"))}</a></li>
         <li>{e(tr("Exibe anúncios do Google AdSense."))} {priv}.{rever}</li>
         <li>{e(tr("Só material de época ou foto real, com crédito. Nenhuma imagem gerada por IA."))}</li>
       </ul>
@@ -1040,6 +1055,9 @@ def seo_fixas():
         "sobre.html": (tr("Sobre o {nome}: como cada página é apurada", nome=NOME),
                        tr("O que é o {nome}, projeto independente de história militar: como cada página é apurada, "
                           "o selo de confiança dos números, as imagens e quem faz.", nome=NOME)),
+        "metodo.html": (tr("Método do {nome}: selos, fontes e correções", nome=NOME),
+                        tr("Como o {nome} trata cada número: os quatro selos de confiança, a ordem das fontes, "
+                           "o que fazemos quando elas divergem e o registro das correções.", nome=NOME)),
         "contato.html": (tr("Contato · {nome}", nome=NOME),
                          tr("Como falar com o {nome} por e-mail: correções com fonte, créditos e retirada de imagens, "
                             "pedidos sobre seus dados (LGPD), pautas e imprensa.", nome=NOME)),
@@ -1053,7 +1071,7 @@ def seo_fixas():
 # outros idiomas, em _src/paginas/<id>/<pagina>.html (só o <main>, com os
 # marcadores {{…}} de corpo_fixo()). Sem o arquivo, a página não existe naquele
 # idioma e os links para ela caem no português.
-PAGINAS_FIXAS = ("sobre.html", "contato.html", "privacidade.html")
+PAGINAS_FIXAS = ("sobre.html", "metodo.html", "contato.html", "privacidade.html")
 
 
 def fixa_traduzida(lg, chave):
@@ -1180,6 +1198,7 @@ def home(bs, og, total=None, banner=(0, 0)):
       <h2>{tr('O que estava à vista, <span class="destaque">lido de novo</span>')}</h2>
       <p>{e(tr('Público de história militar corrige data, unidade e calibre — e com razão. Cada número aqui leva um selo dizendo quanto se pode confiar nele.'))}</p>
       <p>{e(tr('Quando as fontes divergem, mostramos as versões e não escolhemos. Nome de unidade e horário só entram depois de conferidos. E nenhuma imagem deste site foi gerada por IA: é material de época, carta militar ou foto do lugar, com o ano na tela.'))}</p>
+      {('<p>' + link_metodo(base) + e(tr('O método completo, com exemplos e o registro das correções →')) + '</a></p>') if 'metodo.html' in EXISTE[L] else ''}
     </div>
     <ul class="graus">{graus}</ul>
   </div>
@@ -1224,6 +1243,11 @@ def pagina_tema(t, bs, og):
             for i, b in enumerate(membros, start=1)]},
     }, migalhas((NOME, inicio), (tr("Temas"), inicio + "#temas"), (t["nome"], url))]
     intro = "".join(f"<p>{para(p)}</p>" for p in t["intro"])
+    longo = ""
+    if t.get("secoes"):
+        corpo = "".join(f'<h2 id="c{i+1}"><span class="n">{e(tr("A campanha"))} {i+1}</span>{e(s["titulo"])}</h2>'
+                        + "".join(f"<p>{para(p)}</p>" for p in s["paragrafos"]) for i, s in enumerate(t["secoes"]))
+        longo = f'<section class="tema-texto">\n  <div class="casca"><article class="texto">{corpo}</article></div>\n</section>\n'
     return (cabeca(titulo_tema(t), t["resumo"], url, f"{DOMINIO}/assets/img/{og}", base, jsonld)
             + topo(base, "temas") + f"""<main id="conteudo">
 <section class="tema-abre">
@@ -1234,7 +1258,7 @@ def pagina_tema(t, bs, og):
     <div class="intro">{intro}</div>
   </div>
 </section>
-<section class="secao" id="batalhas">
+{longo}<section class="secao" id="batalhas">
   <div class="casca">
     <header><div><span class="rotulo">{e(tr('Tabuleiro'))}</span><h2>{e(tr('As batalhas deste tema'))}</h2></div></header>
     <ul class="batalhas">
@@ -1844,7 +1868,7 @@ def pagina_sobre():
   <h1>Sobre o {NOME}</h1>
 
   <h2>1. O que é</h2>
-  <p>O <strong>Xadrez Bélico</strong> é um projeto editorial independente, feito no Brasil, de história militar. Cada página deste site acompanha um episódio do canal {canal}, e vai além dele: traz a ficha da batalha, a partida lance a lance, as fontes, as imagens com crédito e as divergências que não cabem num vídeo.</p>
+  <p>O <strong>Xadrez Bélico</strong> é um projeto editorial independente, feito no Brasil, de história militar. O site reúne três coisas: as batalhas, cada uma com a ficha, a partida lance a lance, os mitos e as fontes; o <a href="arsenal/">Arsenal</a>, com a ficha técnica dos tanques, aviões e navios que jogaram nelas; e os temas, que leem cada campanha inteira. As batalhas também viram episódios do canal {canal}, e a página traz o que não cabe num vídeo: as fontes, as imagens com crédito e as divergências.</p>
   <p>A pergunta é sempre a mesma: <em>por que este ataque deu certo, ou não deu, do ponto de vista do tabuleiro</em> — o terreno, as peças de cada lado, a ordem dos lances e o erro de planejamento. Não é um projeto de heroísmo nem de efeméride: é de causa.</p>
 
   <h2>2. Como uma página é feita</h2>
@@ -1854,6 +1878,7 @@ def pagina_sobre():
     <li><strong>Onde o texto corrige um mito, usa o número cheio.</strong> Arredondar sempre a favor do argumento não é fala coloquial, é tese.</li>
     <li><strong>Texto integralmente autoral.</strong> As fontes ficam listadas no fim de cada página.</li>
   </ul>
+  <p>O <a href="metodo.html">método completo</a> tem página própria, com a ordem das fontes, exemplos de divergência e o registro das correções já feitas.</p>
 
   <h2>3. Imagens</h2>
   <p>Só entram fotografias e documentos de época, cartas militares e fotos do lugar como ele é hoje — essas com o ano escrito na própria imagem. Tudo de acervos em domínio público ou sob licença Creative Commons que permite uso comercial, com autor e licença creditados. Imagem gerada por IA não entra neste site, e símbolos de regime não aparecem como assunto de imagem.</p>
@@ -1875,6 +1900,84 @@ def pagina_sobre():
                      "url": u, "inLanguage": cfg("hreflang")},
                     migalhas((NOME, url_de(L, "index.html")), (tr("Sobre"), u))])
             + topo(base, "sobre") + corpo + rodape(base) + consentimento(base) + fim())
+
+
+def pagina_metodo():
+    """O método por extenso: selos, ordem das fontes, divergências, imagens,
+    traduções e o registro das correções. Em português o texto mora aqui; nos
+    outros idiomas, em _src/paginas/<id>/metodo.html. Correção nova entra no
+    fim da lista "Registro de correções", nos três idiomas."""
+    base = "" if L == BASE_IDIOMA else "../"
+    corpo = """<main id="conteudo"><div class="casca privacidade">
+  <span class="rotulo">Método</span>
+  <h1>Como o {{NOME}} trata cada número</h1>
+  <p class="lead">História militar tem leitor que sabe a data, a unidade e o calibre. Esta página explica o que cada selo quer dizer, de onde os números vêm, o que fazemos quando as fontes não concordam e o que já foi corrigido.</p>
+
+  <h2>1. A pergunta de cada página</h2>
+  <p>Toda página deste site responde a uma pergunta só, escrita no alto: por que este ataque deu certo, ou não deu, visto do tabuleiro. O terreno, as peças de cada lado, a ordem dos lances e o erro de planejamento. O texto não mede coragem nem celebra data. Procura a causa.</p>
+  <p>As páginas de batalha têm sempre as mesmas partes, na mesma ordem: o placar com os números principais, a ficha, a partida contada lance a lance, o veredito, os mitos postos ao lado do registro, as perguntas mais comuns e as fontes. As fichas do <a href="arsenal/">Arsenal</a> seguem o mesmo desenho, com a ficha técnica no lugar da ficha da batalha.</p>
+
+  <h2>2. Os quatro selos</h2>
+  <p>Cada número do placar e cada linha de ficha leva um selo. Ele não diz se o número é grande ou pequeno, e sim quanto se pode confiar nele.</p>
+  <ul>
+    <li><strong>2+ fontes.</strong> O dado aparece em duas ou mais fontes independentes. Duas páginas que copiam a mesma origem contam como uma.</li>
+    <li><strong>Fonte única.</strong> Só uma fonte traz o dado. A página diz qual é, no próprio valor, na nota da linha ou na lista do fim.</li>
+    <li><strong>Diverge.</strong> As fontes dão números diferentes. A página mostra as versões, com o dono de cada uma, e não escolhe.</li>
+    <li><strong>Sem registro.</strong> O que se costuma repetir sem que nenhuma fonte consultada sustente. Fica escrito que não há registro, em vez de um número inventado.</li>
+  </ul>
+  <p>Um exemplo de cada caso difícil. Na ficha da <a href="arsenal/amazonas.html">fragata Amazonas</a>, o deslocamento aparece como 370 toneladas no histórico da Marinha, 1.050 em Pablo Palermo e 1.800 na Wikipédia: a linha leva o selo de divergência e traz as três. Na ficha do <a href="arsenal/tiger.html">Tiger I</a>, a produção total vai de 1.346 a 1.354 conforme a fonte, e o placar diz "cerca de 1.350" com o mesmo selo.</p>
+
+  <h2>3. De onde vêm os números</h2>
+  <p>A ordem de preferência é esta:</p>
+  <ul>
+    <li><strong>Fonte primária:</strong> relatório de combate, manual técnico, relatório de ensaio, registro naval, debate parlamentar.</li>
+    <li><strong>Museus e instituições:</strong> Tank Museum, RAF Museum, Smithsonian, Naval History and Heritage Command, Exército e Marinha do Brasil, entre outros.</li>
+    <li><strong>Historiografia:</strong> o livro do autor que trabalhou com os arquivos.</li>
+    <li><strong>Wikipédia:</strong> ponto de partida para chegar às fontes, e dita como tal quando é ela que sustenta a linha.</li>
+  </ul>
+  <p>Quando um número vem de um livro que não foi aberto diretamente, a página escreve "citado por" e diz por quem. É uma diferença pequena no texto e grande na prática: o leitor fica sabendo que a leitura foi de segunda mão.</p>
+  <p>Nome de unidade e horário só entram depois de verificados. Onde o texto corrige um mito, usa o número cheio: arredondar sempre a favor do argumento é uma forma de torcer a conta.</p>
+
+  <h2>4. Quando as fontes divergem</h2>
+  <p>Divergência não é defeito da página, é informação. Em <a href="batalhas/montese.html">Montese</a>, a Wikipédia em inglês dá os tanques Sherman como da própria divisão brasileira; a revista do Centro de Instrução de Blindados do Exército e um trabalho da Academia Militar das Agulhas Negras registram que os blindados brasileiros eram os carros M8 e que os tanques médios eram americanos. A página mostra as duas versões e diz de quem é cada uma.</p>
+  <p>Na <a href="batalhas/batalha-da-inglaterra.html">Batalha da Inglaterra</a>, a parte do Hurricane nas vitórias reivindicadas é de 55% nas contas do Fighter Command citadas pela BAE Systems e de mais de 60% segundo o RAF Museum. O texto escreve "mais da metade" e dá os dois percentuais, com a ressalva de que são reivindicações, que os dois lados inflavam.</p>
+  <p>Há também o que nenhuma fonte fecha. Nesses casos a página diz que não fecha.</p>
+
+  <h2>5. Mitos e registro</h2>
+  <p>Cada página separa o que circula do que o registro mostra. O mito entra como ele costuma ser contado; a resposta vem com a fonte. Em <a href="batalhas/kursk.html">Kursk</a>, por exemplo, as centenas de tanques Tiger destruídos em Prokhorovka: o II Corpo Panzer SS tinha 15 Tiger naquele dia e perdeu de vez 4 tanques, todos Panzer IV, segundo Roman Töppel com os arquivos alemães.</p>
+
+  <h2>6. Imagens</h2>
+  <p>Entram só três tipos de imagem: fotografia ou documento de época, carta militar e foto do lugar como ele é hoje, esta com o ano escrito na própria imagem. Tudo vem de acervos em domínio público ou sob licença Creative Commons que permite uso comercial, com autor e licença no crédito de cada figura.</p>
+  <p>Nenhuma imagem deste site foi gerada por IA. Não há reconstituição nem foto de outra guerra, de outro lugar ou de outra década ilustrando o assunto. Símbolos de regime não aparecem como assunto de imagem.</p>
+
+  <h2>7. Inglês e espanhol</h2>
+  <p>As versões em inglês e em espanhol são traduções da página em português, com as mesmas seções na mesma ordem. Antes de publicar, um programa compara os números campo a campo entre a tradução e o original, e a página não sai se um deles não bater. Nenhuma unidade é convertida na tradução, e número escrito por extenso continua por extenso.</p>
+
+  <h2>8. Correções</h2>
+  <p>Erro confirmado é corrigido na página e anotado aqui, com a data. Para apontar um, escreva pela página de <a href="contato.html">contato</a>, de preferência com a fonte.</p>
+  <h3>Registro de correções</h3>
+  <ul>
+    <li><strong>16 de novembro de 2026, Montese.</strong> A página dava os tanques Sherman como da divisão brasileira. Passou a mostrar as duas versões das fontes, e a linha "Blindados" da ficha recebeu o selo de divergência.</li>
+    <li><strong>16 de novembro de 2026, Batalha da Inglaterra.</strong> A parte do Hurricane nas vitórias passou de "mais de 60%" para "mais da metade", com os dois percentuais e suas fontes. O número de esquadrões de Hurricane em julho de 1940 ganhou a segunda contagem, de Richard Overy. As perdas de 753 Hurricanes e 467 Spitfires passaram a dizer o período que as tabelas cobrem, de maio a novembro de 1940. A linha do Bf 109 ganhou a medida de cerca de 20 minutos sobre o sudeste da Inglaterra, ao lado dos 10 minutos sobre Londres.</li>
+  </ul>
+
+  <h2>9. O que este site não faz</h2>
+  <ul>
+    <li>Não usa superlativo sem fonte: "o maior", "o primeiro" e "o único" só entram quando alguém os sustenta.</li>
+    <li>Não escolhe um número quando as fontes divergem.</li>
+    <li>Não publica imagem gerada por IA nem reconstituição.</li>
+    <li>Não deixa anúncio interferir no que é escrito. O site se mantém com anúncios do Google AdSense, descritos na <a href="privacidade.html">política de privacidade</a>.</li>
+  </ul>
+</div></main>
+"""
+    corpo = corpo_fixo(corpo, "metodo.html", {"NOME": NOME})
+    u = url_de(L, "metodo.html")
+    TITULO_METODO, DESC_METODO = seo_fixas()["metodo.html"]
+    return (cabeca(TITULO_METODO, DESC_METODO, u, f"{DOMINIO}/assets/img/og-home.jpg", base,
+                   [{"@context": "https://schema.org", "@type": "WebPage", "name": TITULO_METODO, "description": DESC_METODO,
+                     "url": u, "inLanguage": cfg("hreflang")},
+                    migalhas((NOME, url_de(L, "index.html")), (tr("Método"), u))])
+            + topo(base, "metodo") + corpo + rodape(base) + consentimento(base) + fim())
 
 
 def pagina_contato():
@@ -1948,7 +2051,7 @@ def main():
             print(f"idioma '{lg}': dicionário pronto, nenhuma batalha traduzida — fica fora do ar")
 
     # o que existe em cada idioma (decide links, hreflang e seletor)
-    EXISTE[BASE_IDIOMA] = ({"index.html", "sobre.html", "contato.html", "privacidade.html"}
+    EXISTE[BASE_IDIOMA] = ({"index.html", "sobre.html", "metodo.html", "contato.html", "privacidade.html"}
                            | {f"batalhas/{b['slug']}.html" for b in bs} | {f"temas/{t['slug']}.html" for t in temas_pt}
                            | set(chaves_arsenal(BASE_IDIOMA)))
     for lg in ATIVOS[1:]:
@@ -2025,7 +2128,7 @@ def main():
         PAGINA = "index.html"
         saida[pre + PAGINA] = home(delas, og_casa, total=len(bs), banner=(ban.width, ban.height))
         for chave, fn in (("privacidade.html", pagina_privacidade), ("sobre.html", pagina_sobre),
-                          ("contato.html", pagina_contato)):
+                          ("metodo.html", pagina_metodo), ("contato.html", pagina_contato)):
             if chave in EXISTE[lg]:
                 PAGINA = chave
                 saida[pre + chave] = fn()

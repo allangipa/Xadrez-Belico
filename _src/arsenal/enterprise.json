@@ -1,0 +1,261 @@
+{
+  "slug": "enterprise",
+  "nome": "USS Enterprise (CV-6)",
+  "nome_busca": "Porta-aviões USS Enterprise",
+  "classe": "navio",
+  "papel": "porta-aviões de esquadra, classe Yorktown",
+  "pais": "Estados Unidos",
+  "periodo": "1938–1947",
+  "relacionados": ["amazonas"],
+  "pergunta": "Como um porta-aviões de 1938, atingido em seis ocasiões, atravessou a guerra inteira no Pacífico?",
+  "resumo": "USS Enterprise (CV-6): ficha técnica do porta-aviões americano que escapou de Pearl Harbor e lutou em Midway. Com fonte e selo em cada dado.",
+  "abertura": [
+    "O Enterprise foi o segundo porta-aviões da classe Yorktown, lançado ao mar em 1936 e incorporado à Marinha dos Estados Unidos em maio de 1938. Na viagem de experiência, cruzou o Equador e visitou o Rio de Janeiro, de 25 de agosto a 3 de setembro daquele ano.",
+    "O relatório que a Marinha americana escreveu sobre ele em 1947 chama a sua história de guerra de única em tempo de serviço ativo, em destruição causada ao inimigo e em número de avarias a que sobreviveu. Estava no mar na manhã de Pearl Harbor, lançou os bombardeiros que acertaram três porta-aviões japoneses em Midway e só saiu de linha em maio de 1945, com um avião suicida no convoo. Esta ficha separa o que o registro naval americano diz do que a fama acrescentou."
+  ],
+  "numeros": [
+    {
+      "valor": "20",
+      "rotulo": "estrelas de batalha na conta da Marinha americana de hoje; o relatório do Bureau of Ships de 1947 fala em 18 de 22 possíveis",
+      "conf": "DIV"
+    },
+    {
+      "valor": "6 vezes",
+      "rotulo": "avariado pelo inimigo, com 13 acertos ou quase-acertos de bombas e aviões suicidas, segundo o relatório de avarias de 1947",
+      "conf": "1"
+    },
+    {
+      "valor": "71",
+      "rotulo": "navios inimigos afundados por seus aviões, sozinhos ou em conjunto, e 192 avariados, no mesmo relatório",
+      "conf": "1"
+    },
+    {
+      "valor": "32,5–33 nós",
+      "rotulo": "de velocidade máxima, cerca de 60 km/h: 32,5 no projeto, 33 no dicionário de navios da Marinha",
+      "conf": "DIV"
+    },
+    {
+      "valor": "≈ 80",
+      "rotulo": "aviões embarcados: 81 a bordo em 30 de junho de 1938, em quatro esquadrões de 18 a 20 aparelhos",
+      "conf": "1"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Designação",
+      "valor": "USS Enterprise (CV-6), segundo navio da classe Yorktown e sétimo da Marinha americana com esse nome. Reclassificado CVA-6 em 1952 e CVS-6 em 1953, já na reserva",
+      "conf": "2+",
+      "nota": "Dicionário de navios da Marinha americana (DANFS) e relatório de avarias nº 59 do Bureau of Ships, de 1947."
+    },
+    {
+      "item": "Estaleiro e construção",
+      "valor": "Newport News Shipbuilding & Dry Dock Co., em Newport News, Virgínia. Encomendado em 3 de agosto de 1933; quilha batida em 16 de julho de 1934; lançado em 3 de outubro de 1936; comissionado em 12 de maio de 1938",
+      "conf": "2+",
+      "nota": "As quatro datas estão no relatório de 1947; as três últimas, também na DANFS."
+    },
+    {
+      "item": "Baixa",
+      "valor": "descomissionado em 17 de fevereiro de 1947, em Bayonne, Nova Jersey; riscado da lista de navios em 2 de outubro de 1956; vendido como sucata em 1º de julho de 1958, por 561.333 dólares; desmontado em Kearny até fevereiro de 1960",
+      "conf": "1",
+      "nota": "DANFS. A Wikipédia em inglês dá maio de 1960 para o fim do desmonte."
+    },
+    {
+      "item": "Deslocamento padrão",
+      "valor": "19.800 toneladas na DANFS; 19.900 toneladas, antes dos bojos laterais, no relatório do Bureau of Ships",
+      "conf": "DIV",
+      "nota": "Toneladas longas, a unidade naval americana da época."
+    },
+    {
+      "item": "Deslocamento carregado",
+      "valor": "cerca de 25.500 toneladas como construído; 32.060 toneladas depois da reforma de 1943",
+      "conf": "1",
+      "nota": "Nenhuma fonte primária aberta traz esses números. O primeiro está na Wikipédia em inglês e, como 25.484, na Naval Encyclopedia; o segundo, só na Wikipédia, sem nota."
+    },
+    {
+      "item": "Comprimento",
+      "valor": "809 pés e 6 polegadas (246,7 m) de comprimento total como construído; 827 pés e 4 polegadas (252,2 m) depois de 1943; 770 pés (234,7 m) entre perpendiculares",
+      "conf": "2+",
+      "nota": "O primeiro número é da DANFS; os outros dois, do relatório de 1947. Conversões para metros feitas aqui."
+    },
+    {
+      "item": "Boca e calado",
+      "valor": "boca de 83 pés e 1 polegada (25,3 m) no casco e de 95 pés e 4,5 polegadas (29,1 m) com os bojos de 1943; largura extrema de 114 pés (34,7 m); calado de 28 pés (8,5 m)",
+      "conf": "2+",
+      "nota": "DANFS e relatório de 1947. O calado e a largura extrema vêm só da DANFS."
+    },
+    {
+      "item": "Propulsão e potência",
+      "valor": "nove caldeiras Babcock & Wilcox, turbinas a vapor com engrenagens redutoras e quatro eixos, com 120.000 shp. As turbinas são Parsons na Wikipédia em inglês e Westinghouse na Naval Encyclopedia",
+      "conf": "DIV",
+      "nota": "Nenhuma fonte primária aberta dá a potência. O relatório de 1947 confirma os quatro eixos e as turbinas de alta pressão numeradas de 1 a 4."
+    },
+    {
+      "item": "Velocidade",
+      "valor": "32,5 nós no projeto, segundo o relatório de 1947; 33 nós na DANFS",
+      "conf": "DIV",
+      "nota": "Cerca de 60 a 61 km/h, em conversão feita aqui."
+    },
+    {
+      "item": "Autonomia",
+      "valor": "12.500 milhas náuticas a 15 nós na Wikipédia em inglês; 12.000 milhas náuticas a 15 nós na Naval Encyclopedia",
+      "conf": "DIV",
+      "nota": "Nenhuma fonte primária aberta. Em quilômetros, de 22 mil a 23 mil, em conversão feita aqui."
+    },
+    {
+      "item": "Grupo aéreo embarcado",
+      "valor": "80 aviões na DANFS. Em 30 de junho de 1938 havia 81 a bordo. Em 30 de novembro de 1941, 19 caças Wildcat, 38 bombardeiros de mergulho Dauntless e 18 torpedeiros Devastator, além de quatro aviões utilitários",
+      "conf": "1",
+      "nota": "A Wikipédia em inglês dá 96 como máximo e de 80 a 90 como média."
+    },
+    {
+      "item": "Elevadores e catapultas",
+      "valor": "três elevadores; duas catapultas hidráulicas no convoo e uma atravessada no convés do hangar",
+      "conf": "1",
+      "nota": "DANFS. Depois de Midway, ela registra a retirada do elevador auxiliar de vante e de catapultas, sem deixar claro quais; o relatório de 1947 registra a troca das duas do convoo por um modelo mais novo em 1943."
+    },
+    {
+      "item": "Armamento como construído",
+      "valor": "oito canhões de 5 polegadas (127 mm) e 38 calibres, de duplo emprego; quatro reparos quádruplos de 1,1 polegada (28 mm); 24 metralhadoras de .50 polegada",
+      "conf": "2+",
+      "nota": "Os canhões de 5 polegadas estão na DANFS; o resto, na Wikipédia em inglês e na Naval Encyclopedia."
+    },
+    {
+      "item": "Armamento antiaéreo na guerra",
+      "valor": "março de 1942: saem quase todas as metralhadoras .50 e entram 30 canhões de 20 mm. Setembro e outubro de 1942: mais 12 de 20 mm, e quatro reparos quádruplos de 40 mm no lugar de quatro de 1,1 polegada. Reforma de 1943: mais oito reparos duplos de 40 mm e vários de 20 mm",
+      "conf": "2+",
+      "nota": "DANFS e relatório de 1947. A Wikipédia em inglês dá 54 canos de 40 mm e 32 de 20 mm em setembro de 1945."
+    },
+    {
+      "item": "Blindagem",
+      "valor": "cinta de 2,5 a 4 polegadas (64 a 102 mm) na linha d'água; convés protetor de aço especial de 1,5 polegada (38 mm); anteparas de 4 polegadas. O convoo era de madeira, sem blindagem",
+      "conf": "1",
+      "nota": "Espessuras da Wikipédia em inglês e da Naval Encyclopedia, que cita Friedman e o anuário Conway's. O relatório de 1947 menciona a cinta e as chapas de aço especial, sem dar a espessura da cinta."
+    },
+    {
+      "item": "Tripulação",
+      "valor": "2.919 na DANFS; 2.217 em 1941 na Wikipédia em inglês; 2.175 em 1942 na Naval Encyclopedia",
+      "conf": "DIV",
+      "nota": "A DANFS não diz a que data se refere o seu número."
+    }
+  ],
+  "secoes": [
+    {
+      "titulo": "Para que servia",
+      "paragrafos": [
+        "Um porta-aviões de esquadra é um aeródromo que anda a mais de 30 nós. O armamento que conta não são os canhões: são os aviões. O relatório de avarias que o Bureau of Ships escreveu sobre o Enterprise em 1947 chama os aviões de \"os canhões grossos\" do navio.",
+        "A classe Yorktown nasceu dos limites do Tratado de Washington. Segundo o mesmo relatório, o projeto começou em 1931, com as lições do Ranger, e subiu o deslocamento de 14.500 para 19.900 toneladas e a velocidade de 29,5 para 32,5 nós. O grupo aéreo tinha quatro esquadrões: um de caças, um de bombardeiros de mergulho, um de esclarecimento, também com bombardeiros de mergulho, e um de torpedeiros.",
+        "No fim da guerra o papel mudou. A partir de dezembro de 1944 o Enterprise embarcou um grupo aéreo treinado para voar à noite. Em Iwo Jima, segundo a DANFS, manteve aviões no ar sem interrupção por 174 horas, de 23 de fevereiro a 2 de março de 1945."
+      ]
+    },
+    {
+      "titulo": "Pontos fortes",
+      "paragrafos": [
+        "O primeiro é o controle de avarias. O relatório de 1947 conta seis ocasiões de dano por ação inimiga, com 13 acertos ou quase-acertos, e mais um incêndio provocado por um projétil americano de 5 polegadas. Conclui que, em todos os casos menos um, a organização de controle de avarias evitou consequências graves e manteve o navio em ação.",
+        "O segundo é o radar. Segundo a DANFS, o Enterprise foi um dos seis navios que receberam o radar CXAM-1, do primeiro contrato de radares da Marinha americana, e já o operava em Midway.",
+        "O terceiro é a capacidade de receber armas novas. O navio saiu do estaleiro com metralhadoras e canhões de 1,1 polegada e terminou a guerra coberto de canhões de 20 e de 40 mm. O peso extra obrigou a instalar bojos laterais em 1943, que alargaram o casco em 3,7 metros, em conta feita aqui, e devolveram a estabilidade."
+      ]
+    },
+    {
+      "titulo": "Pontos fracos",
+      "paragrafos": [
+        "A defesa antiaérea original era fraca. Depois do primeiro ataque que o navio sofreu, em 1º de fevereiro de 1942, o próprio grupo aéreo pediu que as baterias antiaéreas fossem melhoradas e aumentadas \"o quanto antes\", registra a DANFS.",
+        "O convoo não era blindado, e as bombas o atravessavam. Em 24 de agosto de 1942, nas Salomão Orientais, três bombas mataram 74 homens e feriram 95, e a água do combate ao fogo desceu por um duto e travou o leme todo a boreste por 38 minutos. Em Santa Cruz, em 26 de outubro, foram 44 mortos e 75 feridos.",
+        "Havia defeitos de material. Os pedestais de ferro fundido das turbinas racharam com o choque de explosões submarinas em 1942 e de novo em 1945, e o relatório de 1947 nota que as costuras rebitadas do casco original abriam onde a chapa soldada dos bojos aguentava.",
+        "O último golpe foi em 14 de maio de 1945: um caça Zero suicida entrou no convoo logo atrás do elevador de vante. Morreram 14 homens; os feridos são 68 na versão atual da DANFS e 34 na edição antiga. Foi o único dano que tirou o navio de combate. Depois da guerra, a carta que Truman aprovou sobre o destino do navio dizia que os aviões modernos já não podiam operar em combate daquele convoo."
+      ]
+    }
+  ],
+  "batalhas": [
+    {
+      "slug": "pearl-harbor",
+      "texto": "Não estava no porto. Voltava de levar caças a Wake e devia ter chegado em 6 de dezembro, mas atrasou pelo mau tempo. O Utah, ex-encouraçado convertido em navio-alvo, afundado naquela manhã, ocupava a vaga prevista para o Enterprise. Os outros dois porta-aviões da Frota do Pacífico também estavam fora."
+    },
+    {
+      "slug": "midway",
+      "texto": "Com o Hornet, formava a Força-Tarefa 16, de Spruance. Seu esquadrão de torpedeiros, o VT-6, perdeu 9 de 14 aviões sem acertar um torpedo. Os bombardeiros de mergulho de Wade McClusky, perdidos e no limite do combustível, seguiram o contratorpedeiro Arashi até a força japonesa: acertaram pelo menos quatro bombas no Kaga, e Richard Best pôs uma no Akagi. À tarde, bombardeiros do Enterprise, com aviões do Yorktown que tinham pousado nele, acertaram quatro bombas no Hiryū."
+    }
+  ],
+  "veredito": [
+    "No tabuleiro, o Enterprise não era uma peça sem defeito. O próprio relatório de avarias mostra um casco de 1934 com ferro fundido nas máquinas, costuras rebitadas e um convoo que as bombas atravessavam.",
+    "O que ele valia era estar lá. O relatório de 1947 registra que serviu com a esquadra a guerra inteira, navegou mais de 275 mil milhas e só perdeu a Batalha do Mar de Coral e três operações no Sudoeste do Pacífico. Uma peça que nunca sai do tabuleiro acaba jogando mais lances que as outras."
+  ],
+  "mitos": [
+    {
+      "circula": "Os porta-aviões foram tirados de Pearl Harbor porque Washington sabia do ataque.",
+      "registro": "O Enterprise devia ter atracado em 6 de dezembro. O relatório do Bureau of Ships de 1947 diz que ele se atrasou um dia pelo mau tempo, e a DANFS acrescenta que a missão a Wake e o mar grosso de 5 e 6 de dezembro empurraram a chegada para a manhã seguinte."
+    },
+    {
+      "circula": "O Enterprise passou pelo dia 7 de dezembro sem perdas.",
+      "registro": "O navio não foi atacado, mas seus aviões foram. Os bombardeiros Dauntless enviados à frente chegaram a Oahu no meio do ataque, e vários foram abatidos, um deles ao colidir com um bombardeiro japonês. À noite, a artilharia antiaérea americana derrubou quatro de seus seis caças Wildcat que tentavam pousar. Tudo isso está na DANFS."
+    },
+    {
+      "circula": "No fim de 1942 era o único porta-aviões americano no Pacífico.",
+      "registro": "A DANFS é mais estreita: depois de Santa Cruz, era o único porta-aviões de esquadra americano em operação no Pacífico Sul. O Saratoga estava em reparo, e havia um porta-aviões de escolta, o Nassau, na mesma área."
+    },
+    {
+      "circula": "As 20 estrelas de batalha são um número fora de discussão.",
+      "registro": "É o número que a Marinha americana usa hoje, e ela acrescenta que são três a mais que as de qualquer outro navio. O relatório do Bureau of Ships, escrito em 1947, conta 18 de 22 estrelas possíveis para porta-aviões no Pacífico. Nenhuma das duas fontes explica a diferença."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "O USS Enterprise estava em Pearl Harbor no dia do ataque?",
+      "r": "Não. Voltava de entregar caças dos fuzileiros navais na ilha de Wake e estava a cerca de 200 milhas a oeste de Oahu. Devia ter chegado em 6 de dezembro e atrasou pelo mau tempo."
+    },
+    {
+      "p": "Quantos aviões o Enterprise levava?",
+      "r": "Cerca de 80. O dicionário de navios da Marinha americana dá 80, e havia 81 a bordo em 30 de junho de 1938."
+    },
+    {
+      "p": "Quantas vezes o Enterprise foi atingido?",
+      "r": "O relatório de avarias do Bureau of Ships, de 1947, conta seis ocasiões de dano por ação inimiga, com 13 acertos ou quase-acertos de bombas e aviões suicidas, além de um incêndio causado por um projétil americano."
+    },
+    {
+      "p": "O que aconteceu com o Enterprise depois da guerra?",
+      "r": "Foi descomissionado em 1947. Uma associação de veteranos tentou transformá-lo em memorial em Washington, mas não reuniu o dinheiro. O navio foi vendido como sucata em 1958 e desmontado até 1960."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships (DANFS), \"Enterprise VII (CV-6), 1938–1956\", por Mark L. Evans, 2017.",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-cv-6-vii.html"
+    },
+    {
+      "texto": "U.S. Navy, Bureau of Ships, War Damage Report No. 59, \"U.S.S. Enterprise (CV6) War History, 7 December 1941 to 15 August 1945\", 1947 (Naval History and Heritage Command).",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/w/war-damage-reports/uss-enterprise-cv6-war-history-1941-1945.html"
+    },
+    {
+      "texto": "Naval History and Heritage Command, \"Enterprise (CV-6): The Big E\".",
+      "url": "https://www.history.navy.mil/browse-by-topic/ships/aircraft-carriers/big-e.html"
+    },
+    {
+      "texto": "Dictionary of American Naval Fighting Ships, verbete \"Enterprise\" na edição antiga, transcrito em HyperWar.",
+      "url": "https://www.ibiblio.org/hyperwar/USN/ships/dafs/CV/cv6.html"
+    },
+    {
+      "texto": "Naval Encyclopedia, \"Yorktown class aircraft carriers\".",
+      "url": "https://naval-encyclopedia.com/ww2/us/yorktown-class-aircraft-carriers.php"
+    },
+    {
+      "texto": "Norman Friedman, U.S. Aircraft Carriers: An Illustrated Design History, 1983; Conway's All the World's Fighting Ships 1922–1946 (por citação da Wikipédia em inglês e da Naval Encyclopedia).",
+      "url": null
+    },
+    {
+      "texto": "USS Enterprise (CV-6) e Yorktown-class aircraft carrier — Wikipédia em inglês.",
+      "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CV-6)"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "10-midway-vt6.jpg",
+      "alt": "Torpedeiros monomotores de asas abertas agrupados na popa do convoo de um porta-aviões, com tripulantes andando à frente e navios de escolta ao fundo",
+      "legenda": "O convoo do Enterprise na manhã de 4 de junho de 1942, em Midway, com os torpedeiros TBD Devastator do esquadrão VT-6 prontos para decolar. O piso é de madeira, como em todos os porta-aviões americanos da época.",
+      "autor": "Fotógrafo não identificado · U.S. Navy, NARA 80-G-41686",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Douglas_TBD-1_Devastators_of_VT-6_are_spotted_for_launch_aboard_USS_Enterprise_(CV-6)_on_4_June_1942_(80-G-41686).jpg",
+      "tipo": "epoca",
+      "ano": "1942"
+    }
+  ]
+}
