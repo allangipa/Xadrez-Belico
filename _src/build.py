@@ -187,6 +187,11 @@ def tr(s, **kw):
     return s.format(**kw) if kw else s
 
 
+def rot_ep(x):
+    """Rótulo antes do número: "Especial" para a série E1, E2…; "Episódio" para o resto."""
+    return tr("Especial") if str(x["num"]).startswith("E") else tr("Episódio")
+
+
 def cfg(k):
     return I18N[L]["_idioma"][k]
 
@@ -472,7 +477,7 @@ ROTULO_LEIA = "Mais"
 
 def ITEM_LEIA(y, base="../"):
     ch = f"batalhas/{y['slug']}.html"
-    return (f'<li><a href="{link(base, ch)}"{hreflang_de(ch)}><span class="rotulo">{e(tr("Episódio"))} <b>{e(y["num"])}</b> · {e(y["campanha"])}</span>'
+    return (f'<li><a href="{link(base, ch)}"{hreflang_de(ch)}><span class="rotulo">{e(rot_ep(y))} <b>{e(y["num"])}</b> · {e(y["campanha"])}</span>'
             f'<strong>{e(y["batalha"])}</strong><span class="onde">{e(y["data"])}</span></a></li>')
 
 
@@ -1112,7 +1117,7 @@ def card(b, base, texto=None):
     <h3><a href="{link(base, ch)}"{hreflang_de(ch)}>{e(b['batalha'])}</a></h3>
     <div class="quando">{e(b['data'])} · {e(b['lugar'])}</div>
     <p class="perg">{para(texto or b['pergunta'])}</p>
-    <div class="pe"><span>{e(tr('Episódio'))} {e(b['num'])}</span><span>{e(tr('Ler a partida →'))}</span></div>
+    <div class="pe"><span>{e(rot_ep(b))} {e(b['num'])}</span><span>{e(tr('Ler a partida →'))}</span></div>
   </div>
 </li>"""
 
@@ -1124,7 +1129,7 @@ def card_producao(a):
     <h3>{e(a['batalha'])}</h3>
     <div class="quando">{e(a['data'])} · {e(a['lugar'])}</div>
     <p class="perg">{para(a['pergunta'])}</p>
-    <div class="pe"><span>{e(tr('Episódio'))} {e(a['num'])}</span><span>{(e(tr('Estreia')) + ' ' + e(data_br(a['estreia']))) if a.get('estreia') else ''}</span></div>
+    <div class="pe"><span>{e(rot_ep(a))} {e(a['num'])}</span><span>{(e(tr('Estreia')) + ' ' + e(data_br(a['estreia']))) if a.get('estreia') else ''}</span></div>
   </div>
 </li>"""
 
@@ -1315,8 +1320,8 @@ def pagina(b, bs, og):
     prox = next((x for x in bs if x["slug"] == b["proximo"]), None) if b["proximo"] else None
     bt = lambda x: f"batalhas/{x['slug']}.html"
     nav = f'<nav class="seguinte" aria-label="{e(tr("Outras batalhas"))}">'
-    nav += (f'<a href="{link(base, bt(ant))}"{hreflang_de(bt(ant))}><span class="rotulo">← {e(tr("Episódio"))} {ant["num"]}</span><strong>{e(ant["batalha"])}</strong></a>' if ant else "<span></span>")
-    nav += (f'<a href="{link(base, bt(prox))}"{hreflang_de(bt(prox))}><span class="rotulo">{e(tr("Episódio"))} {prox["num"]} →</span><strong>{e(prox["batalha"])}</strong></a>' if prox
+    nav += (f'<a href="{link(base, bt(ant))}"{hreflang_de(bt(ant))}><span class="rotulo">← {e(rot_ep(ant))} {ant["num"]}</span><strong>{e(ant["batalha"])}</strong></a>' if ant else "<span></span>")
+    nav += (f'<a href="{link(base, bt(prox))}"{hreflang_de(bt(prox))}><span class="rotulo">{e(rot_ep(prox))} {prox["num"]} →</span><strong>{e(prox["batalha"])}</strong></a>' if prox
             else f'<a href="{link(base, "index.html", "#batalhas")}"><span class="rotulo">{e(tr("Todas as batalhas →"))}</span><strong>{e(tr("O tabuleiro"))}</strong></a>')
     nav += "</nav>"
 
@@ -1342,7 +1347,7 @@ def pagina(b, bs, og):
   {tarja(capa)}
   <span class="credito-capa">{e(capa['legenda'])} — {credito(capa)}</span>
   <div class="casca">
-    <span class="rotulo">{e(tr('Episódio'))} <b>{e(b['num'])}</b> · {e(b['campanha'])}</span>
+    <span class="rotulo">{e(rot_ep(b))} <b>{e(b['num'])}</b> · {e(b['campanha'])}</span>
     <h1>{e(b['batalha'])}</h1>
     <div class="sub">{e(b['data'])} · {e(b['lugar'])}</div>
     <p class="perg">{para(b['pergunta'])}</p>
@@ -1371,7 +1376,7 @@ def pagina(b, bs, og):
 
     <section class="video">
       <div>
-        <span class="rotulo">{e(tr('Episódio'))} {e(b['num'])}{estreia}</span>
+        <span class="rotulo">{e(rot_ep(b))} {e(b['num'])}{estreia}</span>
         <h3>{e(b['titulo_video']) if b['titulo_video'] else e(tr('Episódio em produção'))}</h3>
       </div>
       {link_canal('botao cheio', 'Ver no YouTube')}
@@ -1390,7 +1395,7 @@ def pagina(b, bs, og):
       <dl>
         <div><dt>{e(tr('Onde'))}</dt><dd>{e(b['lugar'])}</dd></div>
         <div><dt>{e(tr('Quando'))}</dt><dd>{e(b['data'])}</dd></div>
-        <div><dt>{e(tr('Episódio'))}</dt><dd>{e(b['num'])} · {e(data_br(b['estreia'])) if b['estreia'] else e(b['campanha'])}</dd></div>
+        <div><dt>{e(rot_ep(b))}</dt><dd>{e(b['num'])} · {e(data_br(b['estreia'])) if b['estreia'] else e(b['campanha'])}</dd></div>
       </dl>
     </div>
     <span class="rotulo">{e(tr('Nesta página'))}</span>
@@ -1661,7 +1666,7 @@ def pagina_arma(a, bs, og):
     for x in a["batalhas"]:
         b = por_slug[x["slug"]]
         cb = f"batalhas/{b['slug']}.html"
-        jogou += (f'<li><a href="{link(base, cb)}"{hreflang_de(cb)}><span class="rotulo">{e(tr("Episódio"))} <b>{e(b["num"])}</b> · {e(b["data"])}</span>'
+        jogou += (f'<li><a href="{link(base, cb)}"{hreflang_de(cb)}><span class="rotulo">{e(rot_ep(b))} <b>{e(b["num"])}</b> · {e(b["data"])}</span>'
                   f'<strong>{e(b["batalha"])}</strong><p>{para(x["texto"])}</p><span class="ir">{e(tr("Ler a partida →"))}</span></a></li>')
     mitos = "".join(f'<li><div><span class="rotulo">{e(tr("O que se conta"))}</span><p>{para(m["circula"])}</p></div><div><span class="rotulo"><b>{e(tr("O que o registro mostra"))}</b></span><p>{para(m["registro"])}</p></div></li>' for m in a["mitos"])
     fontes = "".join(
