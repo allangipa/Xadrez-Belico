@@ -1,0 +1,364 @@
+{
+  "num": "E1",
+  "slug": "barbarigo",
+  "batalha": "El Barbarigo y el B-25",
+  "nome_busca": "Bautismo de fuego de la FAB",
+  "relacionados": ["1a-elo", "senta-a-pua", "monte-castello"],
+  "titulo_video": "FAB 1942: el bautismo de fuego y el submarino que no se hundió",
+  "lugar": "Entre el Atolón de las Rocas y Fernando de Noronha, Atlántico Sur",
+  "data": "18 al 22 de mayo de 1942",
+  "campanha": "La FAB en la Segunda Guerra Mundial",
+  "estreia": null,
+  "pergunta": "¿Por qué, el 22 de mayo de 1942, dos gobiernos anunciaron un hundimiento en el mismo pedazo de mar, y ninguno de los dos ocurrió?",
+  "resumo": "El 22 de mayo de 1942, un B-25 de la FAB atacó al submarino italiano Barbarigo. Se anunció un hundimiento; el submarino volvió a Burdeos.",
+  "abertura": [
+    "El 22 de mayo de 1942, un comunicado especial italiano anunció que el submarino Barbarigo había hundido un acorazado estadounidense frente a Fernando de Noronha. El mismo día, en la misma región, un bombardero B-25 de la Fuerza Aérea Brasileña atacó a un submarino en la superficie, y en Brasil la noticia que corrió fue que se había ido a pique.",
+    "Ninguno de los dos hundimientos ocurrió. El acorazado era un crucero ligero que ni siquiera advirtió el ataque. El submarino atacado por el B-25 era el propio Barbarigo, que escapó y volvió a Francia. El ataque brasileño existió, se hizo bajo fuego y es el bautismo de fuego de la FAB. Lo que no existió fue el resultado anunciado, y la pregunta de esta página es cómo se lee mal lo que se vio con los propios ojos."
+  ],
+  "numeros": [
+    {
+      "valor": "3",
+      "rotulo": "barcos atacados en cinco días en aquel pedazo de mar: un carguero, un crucero y un submarino. Ninguno se hundió",
+      "conf": "2+"
+    },
+    {
+      "valor": "10",
+      "rotulo": "cargas de unos 45 kg lanzadas por el B-25 sobre el submarino; cayeron cerca, y este escapó",
+      "conf": "2+"
+    },
+    {
+      "valor": "2",
+      "rotulo": "torpedos disparados por el Barbarigo contra el \"acorazado\" del 20 de mayo, que era el crucero ligero USS Milwaukee",
+      "conf": "2+"
+    },
+    {
+      "valor": "2",
+      "rotulo": "muertos en el carguero Comandante Lyra, atacado el 18 de mayo: un fogonero y un mozo de cubierta",
+      "conf": "2+"
+    },
+    {
+      "valor": "13:47, 13:57 o 14:00",
+      "rotulo": "la hora del ataque del B-25 el 22 de mayo, según la fuente; todas coinciden en el día y en el comienzo de la tarde",
+      "conf": "DIV"
+    },
+    {
+      "valor": "62",
+      "rotulo": "prisioneros alemanes recogidos por el mismo Milwaukee en noviembre de 1942; creían en el acorazado hundido",
+      "conf": "2+"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Fecha",
+      "valor": "18 de mayo de 1942, ataque al Comandante Lyra; 20 de mayo, torpedos contra el USS Milwaukee; 22 de mayo, comunicado italiano y ataque del B-25",
+      "conf": "2+"
+    },
+    {
+      "item": "Lugar",
+      "valor": "Atlántico Sur, en la región de Fernando de Noronha. El B-25 halló al submarino entre el Atolón de las Rocas y la isla",
+      "conf": "1",
+      "nota": "El comunicado italiano, citado por la inteligencia naval estadounidense, habla de \"frente a la isla de Fernando de Noronha\"; el punto entre el atolón y la isla viene de un único relato del ataque brasileño"
+    },
+    {
+      "item": "Situación de Brasil",
+      "valor": "Neutral. Rompió relaciones con el Eje a comienzos de 1942 y solo declaró la guerra el 22 de agosto de 1942",
+      "conf": "2+"
+    },
+    {
+      "item": "El submarino",
+      "valor": "Barbarigo, de la Marina italiana, clase Marcello, que operaba desde Burdeos, la base italiana del Atlántico (BETASOM)",
+      "conf": "2+",
+      "nota": "941 toneladas, según el informe de la inteligencia naval estadounidense (ONI). Zarpó de Burdeos el 30 de abril de 1942 rumbo a aguas brasileñas, según la Wikipedia en inglés, que cita a João Barone"
+    },
+    {
+      "item": "Comandante italiano",
+      "valor": "Capitán de corbeta Enzo Grossi, nacido en São Paulo el 20 de abril de 1908",
+      "conf": "2+"
+    },
+    {
+      "item": "El avión",
+      "valor": "B-25B Mitchell de la Agrupación de Aviones de Adaptación, de Fortaleza, unidad de instrucción administrada por instructores estadounidenses",
+      "conf": "2+",
+      "nota": "Las fuentes divergen sobre el trayecto del vuelo: escala en Natal o partida desde Recife"
+    },
+    {
+      "item": "Tripulación",
+      "valor": "Capitanes aviadores Affonso Celso Parreiras Horta (al mando) y Oswaldo Pamplona Pinto; de la fuerza aérea del Ejército estadounidense, el primer teniente Henry Schwane, instructor, y los sargentos John Yates y Morris Robinson",
+      "conf": "2+",
+      "nota": "Una fuente añade a un sargento Tyler"
+    },
+    {
+      "item": "Hora del ataque",
+      "valor": "13:47, 13:57 o 14:00 del 22 de mayo, según la fuente",
+      "conf": "DIV"
+    },
+    {
+      "item": "Lo que lanzó el B-25",
+      "valor": "Diez artefactos de unos 45 kg (100 libras): \"bombas\" para la FAB y la Wikipedia; \"cargas de profundidad\" para uboat.net y el sitio História da FAB",
+      "conf": "DIV",
+      "nota": "Las fuentes coinciden en el número y en el peso; divergen en el tipo"
+    },
+    {
+      "item": "Orden de combate",
+      "valor": "Según el sitio História da FAB, las tripulaciones de un país neutral solo podían entablar combate si eran atacadas primero. Según el mayor brigadier Ivo Gastaldoni, piloto de la patrulla, los aviones de Fortaleza fueron armados por orden del comandante de la 2.ª Zona Aérea para buscar y atacar submarinos",
+      "conf": "DIV"
+    },
+    {
+      "item": "Reacción del submarino",
+      "valor": "Estaba en la superficie y abrió fuego antiaéreo contra el avión. La tripulación del B-25 lo identificó como submarino alemán; era italiano",
+      "conf": "2+"
+    },
+    {
+      "item": "Comandante Lyra",
+      "valor": "Carguero del Lloyd Brasileiro, de Recife a Nueva Orleans con café. Atacado hacia las 18:50 del 18 de mayo, al noroeste de Fernando de Noronha; dos muertos. No se hundió: fue remolcado a Fortaleza y volvió al servicio",
+      "conf": "2+",
+      "nota": "La distancia a la isla diverge (180 o 200 millas náuticas), y la llegada a Fortaleza también: 24 de mayo en el diccionario histórico de la Marina estadounidense, 25 en la Wikipedia"
+    },
+    {
+      "item": "Anuncio italiano",
+      "valor": "Comunicado especial del 22 de mayo de 1942: el Barbarigo, de Grossi, habría hundido un acorazado estadounidense de la clase Maryland frente a Fernando de Noronha",
+      "conf": "1",
+      "nota": "El comunicado se cita en el informe O.N.I. 251-G n.º 1, de la inteligencia naval estadounidense (1943)"
+    },
+    {
+      "item": "Anuncio brasileño",
+      "valor": "El gobierno, por medio del Departamento de Prensa y Propaganda y de la Marina, anunció que un submarino había sido hundido",
+      "conf": "1",
+      "nota": "Según la Wikipedia en portugués, que cita a Roberto Sander y a Ricardo Bonalume Neto. El texto original del anuncio no fue localizado"
+    },
+    {
+      "item": "Resultado",
+      "valor": "El Barbarigo escapó del B-25 y volvió a Burdeos. El USS Milwaukee no fue alcanzado, y la tripulación estadounidense no advirtió el ataque",
+      "conf": "2+"
+    },
+    {
+      "item": "Fin del Barbarigo",
+      "valor": "Convertido en submarino de transporte, zarpó de Burdeos el 16 o el 17 de junio de 1943 y desapareció con toda la tripulación. Causa presunta: ataque aéreo aliado en el golfo de Vizcaya, entre el 17 y el 19 de junio, según la Wikipedia; pérdida probable el 20 de junio, frente al cabo Ortegal, según uboat.net",
+      "conf": "DIV"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "La posición en el tablero: un país neutral y un submarino de Burdeos",
+      "paragrafos": [
+        "En mayo de 1942 Brasil no estaba en guerra. Había roto relaciones con el Eje a comienzos del año, pero la declaración solo llegaría el 22 de agosto. En el papel, era un país neutral con barcos mercantes que cruzaban un océano en el que otros países ya combatían.",
+        "Del otro lado del tablero estaba Burdeos, en la Francia ocupada, desde donde operaban los submarinos italianos del Atlántico. Uno de ellos, el Barbarigo, de la clase Marcello, zarpó de allí el 30 de abril de 1942 rumbo a aguas brasileñas, según la Wikipedia en inglés, que cita a João Barone. El comandante era el capitán de corbeta Enzo Grossi, y su biografía tiene un dato que parece inventado: nació en São Paulo, el 20 de abril de 1908.",
+        "La pieza brasileña en aquel tramo de mar todavía ni siquiera era de combate. En Fortaleza funcionaba la Agrupación de Aviones de Adaptación, una unidad en la que aviadores brasileños aprendían a volar aviones estadounidenses con instructores estadounidenses. De esa unidad de instrucción sale el B-25 de esta historia."
+      ]
+    },
+    {
+      "titulo": "18 de mayo: el barco que no se hundió",
+      "paragrafos": [
+        "El Comandante Lyra, carguero del Lloyd Brasileiro, salió de Recife con café para Nueva Orleans. Hacia las 18:50 del 18 de mayo, al noroeste de Fernando de Noronha, fue atacado por el Barbarigo: un torpedo y, después, el cañón. Dos tripulantes murieron, un fogonero y un mozo de cubierta. El primer radiotelegrafista, José Henrique da Silva, envió el pedido de auxilio. Fue el primer ataque del Eje a un barco mercante brasileño en la costa de Brasil.",
+        "Quien acudió fue el crucero ligero estadounidense USS Milwaukee, que venía de la isla Ascensión. El diccionario histórico de la Marina estadounidense registra que recibió el pedido de auxilio el 19 de mayo y encontró el carguero abandonado, ardiendo en la proa y en la popa y escorado. El destructor Moffett recogió a 16 sobrevivientes; el Milwaukee, a 25, entre ellos el comandante. El crucero Omaha y el McDougal llegaron después.",
+        "El Comandante Lyra no se hundió. Fue remolcado a Fortaleza, adonde llegó el 24 o el 25 de mayo, según la fuente, y más tarde volvió al servicio. Y aquí aparece el primer error de lectura de la historia: el mismo registro estadounidense que narra el rescate dice que el carguero fue torpedeado por un submarino alemán. Era italiano."
+      ]
+    },
+    {
+      "titulo": "20 de mayo: el acorazado que era un crucero",
+      "paragrafos": [
+        "El Barbarigo siguió en la zona. El 20 de mayo, Grossi disparó dos torpedos contra un buque de guerra escoltado por un destructor y lo identificó como un acorazado estadounidense de la clase Maryland. Por lo que se registró del lado italiano, la tripulación creyó haber visto y sentido que el buque era alcanzado y se hundía.",
+        "El buque era el Milwaukee, escoltado por el Moffett: el mismo crucero que había recogido a la tripulación del Comandante Lyra la víspera. Un crucero de la clase Omaha desplaza entre 7.050 y 7.500 toneladas; un acorazado de la clase Maryland, entre 31.500 y 32.600. El blanco tenía menos de un cuarto del tamaño del buque anunciado.",
+        "Y no fue alcanzado. Los estadounidenses ni siquiera advirtieron que habían sido atacados. Ninguna fuente dice en qué condiciones de luz y a qué distancia disparó Grossi, de modo que la diferencia de tamaño no explica, por sí sola, el error. Lo que se puede afirmar es el resultado: dos torpedos, ningún impacto, y un comandante convencido de haber hundido un acorazado."
+      ]
+    },
+    {
+      "titulo": "22 de mayo, Roma: el comunicado",
+      "paragrafos": [
+        "Dos días después, un comunicado especial italiano dio la noticia al mundo: el submarino Barbarigo, al mando de Enzo Grossi, había hundido un acorazado estadounidense de la clase Maryland frente a la isla de Fernando de Noronha. El texto se cita en el informe de la inteligencia naval estadounidense de 1943. Según la Wikipedia en inglés, la prensa italiana y la alemana difundieron ampliamente la hazaña.",
+        "Grossi recibió la Medalla de Oro al Valor Militar y fue ascendido a capitán de fragata. El comandante de la base de Burdeos, Romolo Polacchini, dudó. La duda del superior directo no cambió el anuncio.",
+        "Cinco meses después de Pearl Harbor, un acorazado estadounidense hundido era una noticia que le convenía a Roma. Ese es el punto del tablero que importa aquí: la afirmación vino de un único observador, el propio atacante, y quien la recibió tenía interés en que fuera verdadera."
+      ]
+    },
+    {
+      "titulo": "22 de mayo, Atlántico Sur: el B-25",
+      "paragrafos": [
+        "Los aviones de instrucción de Fortaleza salieron al mar. El mayor brigadier Ivo Gastaldoni, que fue piloto de la patrulla, escribió que fueron armados por orden del comandante de la 2.ª Zona Aérea y que los vuelos pasaron a tener como uno de sus objetivos principales la búsqueda y el ataque a submarinos. El sitio História da FAB registra otra regla: mientras el país fuera neutral, las tripulaciones solo podrían entablar combate si eran atacadas primero. Las dos versiones no cuadran.",
+        "Al comienzo de la tarde del 22 de mayo, el mismo día del comunicado de Roma, un B-25B Mitchell encontró a un submarino en la superficie, entre el Atolón de las Rocas y Fernando de Noronha. La tripulación era mixta: los capitanes aviadores Affonso Celso Parreiras Horta, al mando, y Oswaldo Pamplona Pinto; el primer teniente estadounidense Henry Schwane, instructor; y los sargentos estadounidenses John Yates y Morris Robinson. La hora varía según la fuente: 13:47, 13:57 o 14:00.",
+        "El submarino abrió fuego antiaéreo. El B-25 lanzó diez cargas de unos 45 kg, que cayeron cerca del casco. La tripulación identificó el blanco como un submarino alemán. Era el Barbarigo, y escapó."
+      ]
+    },
+    {
+      "titulo": "Lo que ve el atacante, y lo que se anunció",
+      "paragrafos": [
+        "En Brasil, según la Wikipedia en portugués, que cita a Roberto Sander y a Ricardo Bonalume Neto, el gobierno anunció por medio del Departamento de Prensa y Propaganda y de la Marina que un submarino había sido hundido. Gastaldoni confirma que hubo propaganda después del ataque, sin decir cuál fue su contenido, y arriesga una opinión: Hitler, \"probablemente irritado\" por esa propaganda, habría ordenado un ataque de diez submarinos a los puertos brasileños, del que Dönitz lo disuadió. Es su lectura, y queda registrada como tal.",
+        "No hace falta suponer una mentira para explicar ninguno de los dos anuncios. Desde el aire, un submarino que se sumerge y un submarino que se hunde desaparecen de la superficie de la misma manera. Desde el submarino, un buque que se aleja y un buque que se hunde también desaparecen de la vista. Un ataque que salió bien y un ataque que falló pueden parecer iguales para quien atacó.",
+        "La prueba de un hundimiento es otra: el resto del naufragio, el sobreviviente o el registro del adversario. En mayo de 1942, ninguno de los dos bandos tenía acceso al registro del otro. En el lugar de la prueba entró la conveniencia. Brasil, neutral, había visto cuatro días antes el primer barco atacado en su propia costa; Italia quería un acorazado estadounidense. Los dos anuncios les convenían a quienes los hicieron, y es en esa situación cuando una afirmación pide más prueba, no menos."
+      ]
+    },
+    {
+      "titulo": "El final de la partida: quién desmintió a los dos",
+      "paragrafos": [
+        "De regreso a Francia, el Barbarigo hundió de verdad un barco, el carguero británico Charlbury: el único hundimiento real de aquella patrulla. El 6 de octubre de 1942, a 330 millas de Freetown, Grossi disparó cuatro torpedos contra lo que el comunicado italiano del día siguiente llamó acorazado del tipo Mississippi. Era la corbeta británica HMS Petunia, de unas 925 toneladas, que escapó ilesa. El Barbarigo volvió a Burdeos a fines de octubre con dos gallardetes de victoria y fue recibido por el embajador Dino Alfieri. Grossi obtuvo la segunda Medalla de Oro, el ascenso a capitán de navío y, el 29 de diciembre, el mando de la base en lugar de Polacchini.",
+        "El 21 de noviembre de 1942, el Milwaukee, con el Cincinnati y el Somers, interceptó al carguero alemán Anneliese Essberger, que burlaba el bloqueo y fue hundido por su propia tripulación. Los 62 prisioneros, sin ninguna muerte, fueron desembarcados en Recife. En el interrogatorio, contaron que habían fotografiado al Barbarigo entrando en Burdeos con los gallardetes y que, el 27 de octubre, le pidieron un autógrafo a Grossi. El informe de la inteligencia naval estadounidense anota que todos creían firmemente en él y escribe, sobre los dos acorazados, que las afirmaciones eran \"utterly without foundation\", enteramente sin fundamento. Los hombres que habían festejado el acorazado hundido fueron recogidos por el buque que había sido el blanco.",
+        "El Barbarigo, convertido en transporte hacia Japón, sin torpedos ni cañones, zarpó de Burdeos en junio de 1943 con unas 130 toneladas de carga y desapareció con toda la tripulación. Después de la guerra, dos comisiones italianas, en 1949 y en 1962, examinaron los acorazados de Grossi: por lo que la Wikipedia resume del libro de Giorgio Giorgerini, la primera concluyó que él y la tripulación lo habían imaginado todo, y la segunda admitió buena fe, pero criticó su certeza. Grossi perdió los ascensos y las medallas. Del lado brasileño, la corrección vino de la propia Fuerza Aérea: el texto de la FAB sobre los 73 años del bautismo de fuego, de 2015, dice que la embarcación enemiga no se hundió."
+      ]
+    }
+  ],
+  "veredito": [
+    "En cinco días de mayo de 1942, en aquel pedazo de mar, tres barcos fueron atacados: un carguero brasileño, un crucero estadounidense y un submarino italiano. Dos fueron dados por hundidos por el bando que los atacó. Ninguno de los tres se hundió. El carguero llegó remolcado a Fortaleza, el acorazado era un crucero que no advirtió el ataque, y el submarino volvió a casa.",
+    "Las dos jugadas fallaron por el mismo motivo, y no está en la puntería. Está en la lectura del resultado. Quien ataca ve el estruendo, el agua revuelta y el blanco que desaparece, y eso es igual en el acierto y en el error. Lo que confirma un hundimiento es el barco que no vuelve, el resto del naufragio, el sobreviviente o el registro del otro lado. Sin nada de eso, los dos gobiernos llenaron el vacío con lo que les convenía, y la versión italiana duró hasta las comisiones de la posguerra.",
+    "Nada de eso disminuye a la tripulación del B-25. Despegó de un país que todavía no estaba en guerra, en una unidad de instrucción, fue recibida a tiros y atacó. El bautismo de fuego ocurrió, y es el ataque que conmemora el 22 de mayo, Día de la Aviación de Patrulla. Lo que no ocurrió fue el hundimiento. Una afirmación fuerte que favorece a quien la hace pide el doble de prueba."
+  ],
+  "mitos": [
+    {
+      "circula": "El B-25 de la FAB hundió el submarino: se fue a pique de inmediato.",
+      "registro": "El submarino era el Barbarigo, que escapó, volvió a Burdeos y solo se perdió en junio de 1943. El anuncio del hundimiento se atribuye al gobierno brasileño de 1942 en la Wikipedia en portugués, que cita a Sander y a Bonalume. El texto de la propia FAB de 2015 sobre el bautismo de fuego dice que la embarcación enemiga no se hundió."
+    },
+    {
+      "circula": "El Comandante Lyra fue hundido por el submarino.",
+      "registro": "Fue alcanzado por un torpedo y cañoneado el 18 de mayo de 1942, con dos muertos, pero no se hundió. El USS Milwaukee lo encontró abandonado y en llamas; el barco fue remolcado a Fortaleza y volvió al servicio."
+    },
+    {
+      "circula": "El Barbarigo hundió un acorazado estadounidense cerca de Fernando de Noronha.",
+      "registro": "Fue lo que anunció el comunicado italiano del 22 de mayo de 1942. El blanco de los dos torpedos era el crucero ligero USS Milwaukee, que no fue alcanzado ni advirtió el ataque. La inteligencia naval estadounidense registró en 1943 que la afirmación no tenía fundamento, y Grossi perdió las medallas y los ascensos después de la guerra."
+    },
+    {
+      "circula": "El submarino atacado por el avión brasileño era alemán.",
+      "registro": "Así lo identificó la tripulación del B-25. Era italiano. El error tiene pareja del otro lado: el registro de la Marina estadounidense sobre el rescate del Comandante Lyra también atribuye el ataque a un submarino alemán."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "¿Cuál fue el bautismo de fuego de la FAB?",
+      "r": "El ataque de un B-25B Mitchell a un submarino en la superficie, el 22 de mayo de 1942, entre el Atolón de las Rocas y Fernando de Noronha. El submarino era el italiano Barbarigo, que abrió fuego contra el avión. La fecha es hoy el Día de la Aviación de Patrulla."
+    },
+    {
+      "p": "¿El B-25 de la FAB hundió el submarino Barbarigo?",
+      "r": "No. Las diez cargas cayeron cerca del casco y el submarino escapó y volvió a Burdeos. El anuncio del hundimiento no se confirmó, y el texto de la FAB de 2015 sobre el bautismo de fuego dice que la embarcación enemiga no se hundió."
+    },
+    {
+      "p": "¿Quién pilotaba el B-25 que atacó al Barbarigo?",
+      "r": "El mando era del capitán aviador Affonso Celso Parreiras Horta, con el capitán aviador Oswaldo Pamplona Pinto. Con ellos iban tres estadounidenses: el primer teniente Henry Schwane, instructor, y los sargentos John Yates y Morris Robinson."
+    },
+    {
+      "p": "¿Se hundió el Comandante Lyra?",
+      "r": "No. El carguero fue atacado por el Barbarigo el 18 de mayo de 1942 y tuvo dos muertos, pero fue remolcado a Fortaleza y volvió al servicio."
+    },
+    {
+      "p": "¿Qué pasó con el submarino Barbarigo?",
+      "r": "Convertido en submarino de transporte, zarpó de Burdeos en junio de 1943 y desapareció con toda la tripulación. La causa presunta es un ataque aéreo aliado, pero las fuentes divergen en la fecha y en el lugar: golfo de Vizcaya, entre el 17 y el 19 de junio, o frente al cabo Ortegal, el 20 de junio."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Office of Naval Intelligence, O.N.I. 251-G, Serial No. 1: Final Report on the Interrogation of Survivors from German Blockade Runner Anneliese Essberger, Washington, 1943, capítulo X, \"Italian Submarine Barbarigo\" — Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/post-mortems-on-enemy-ships.html"
+    },
+    {
+      "texto": "Dictionary of American Naval Fighting Ships, \"Milwaukee III (CL-5)\" — Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/m/milwaukee-iii.html"
+    },
+    {
+      "texto": "Ivo Gastaldoni, \"A Segunda Guerra Mundial e a Aviação de Patrulha no Brasil\", Air & Space Power Journal en portugués, 2.º trimestre de 2000 (copia archivada)",
+      "url": "https://web.archive.org/web/20170104235825/http://www.au.af.mil/au/afri/aspj/apjinternational/apj-p/2000/2tri00/gastaldoni.htm"
+    },
+    {
+      "texto": "\"O batismo de fogo da FAB completa 73 anos\", texto de la Fuerza Aérea Brasileña reproducido por Defesa Aérea & Naval, 25 de mayo de 2015",
+      "url": "https://www.defesaaereanaval.com.br/aviacao/batismo-de-fogo-da-fab-completou-73-anos"
+    },
+    {
+      "texto": "Italian submarine Barbarigo — Wikipedia en inglés (cita a João Barone, 1942: O Brasil e sua guerra quase desconhecida, 2013, y a Giorgio Giorgerini, Uomini sul fondo, 2002)",
+      "url": "https://en.wikipedia.org/wiki/Italian_submarine_Barbarigo"
+    },
+    {
+      "texto": "Enzo Grossi — Wikipedia en inglés",
+      "url": "https://en.wikipedia.org/wiki/Enzo_Grossi"
+    },
+    {
+      "texto": "Comandante Lira — Wikipedia en portugués (cita a Roberto Sander, O Brasil na mira de Hitler, 2007, y a Ricardo Bonalume Neto, A Nossa Segunda Guerra, 1995)",
+      "url": "https://pt.wikipedia.org/wiki/Comandante_Lira"
+    },
+    {
+      "texto": "\"O Barbarigo e o Comandante Lyra\" — Memorial da FEB, 27 de mayo de 2022",
+      "url": "https://memorialdafeb.com/2022/05/27/mitos-e-negligencias/"
+    },
+    {
+      "texto": "\"A Aviação de Patrulha\" — História da FAB",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2021/01/04/a-aviacao-de-patrulha/"
+    },
+    {
+      "texto": "The Brazilian Air Force — uboat.net",
+      "url": "https://uboat.net/allies/aircraft/brazil.htm"
+    },
+    {
+      "texto": "Durval Lourenço Pereira, Operação Brasil, Contexto, 2015 — entrevista en el blog de la editorial",
+      "url": "https://blog.editoracontexto.com.br/operacao-brasil-guerra-submarina-no-litoral-brasileiro/"
+    },
+    {
+      "texto": "Linha do tempo de 1942 — Museu Virtual da FEB",
+      "url": "https://museuvirtualdafeb.eb.mil.br/linha-do-tempo-1942/"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E1-barbarigo-capa.jpg",
+      "alt": "Crucero de cuatro chimeneas visto de costado, con pintura de camuflaje en el casco y humo que sale de una chimenea, en mar picado bajo cielo claro; una lancha pequeña pasa a la derecha",
+      "legenda": "El USS Milwaukee frente al astillero naval de Nueva York, el 7 de enero de 1942. Cuatro meses después, fue el crucero que socorrió al Comandante Lyra y el blanco que Grossi tomó por acorazado.",
+      "autor": "U.S. Navy",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:USS_Milwaukee_(CL-5)_off_the_New_York_Naval_Shipyard_on_7_January_1942_(19-N-27088).jpg",
+      "tipo": "epoca",
+      "ano": "1942",
+      "foco": "50% 72%"
+    },
+    {
+      "arquivo": "E1-barbarigo-submarino.jpg",
+      "alt": "Submarino atracado visto desde la proa, con tripulantes de pie en la cubierta y banderines tendidos de la proa a la torre; al fondo, una chimenea de fábrica",
+      "legenda": "El submarino italiano Barbarigo en el muelle, empavesado, con la tripulación en cubierta.",
+      "autor": "Regia Marina",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Barbarigo_1.jpg",
+      "tipo": "epoca"
+    },
+    {
+      "arquivo": "E1-barbarigo-grossi.jpg",
+      "alt": "Retrato de un oficial de marina con gorra blanca con emblema de ancla, chaqueta oscura y corbata, que mira hacia lo alto a la derecha, con distintivos en el pecho",
+      "legenda": "Enzo Grossi, comandante del Barbarigo, en un retrato de 1942. Nació en São Paulo.",
+      "autor": "Autor desconocido",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Enzo_Grossi,_comandante_Barbarigo.jpg",
+      "tipo": "epoca",
+      "ano": "1942",
+      "foco": "50% 25%"
+    },
+    {
+      "arquivo": "E1-barbarigo-colorado.jpg",
+      "alt": "Acorazado de casco claro visto de costado en el mar, con dos mástiles de celosía, torres de cañones grandes a proa y a popa e hidroaviones sobre la popa",
+      "legenda": "El USS Colorado, acorazado de la misma clase que el Maryland: el tipo de buque que el comunicado italiano dio por hundido. El buque que estaba allí era el crucero Milwaukee.",
+      "autor": "U.S. Navy",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:USS_Colorado_(BB-45)_-_NH_55275.jpg",
+      "tipo": "epoca",
+      "foco": "50% 62%"
+    },
+    {
+      "arquivo": "E1-barbarigo-moffett.jpg",
+      "alt": "Destructor de casco claro con el número 362 pintado en la proa, navegando en mar oscuro, con dos mástiles y una chimenea",
+      "legenda": "El destructor USS Moffett, hacia 1937. En mayo de 1942, recogió a 16 sobrevivientes del Comandante Lyra y escoltaba al Milwaukee cuando el Barbarigo disparó.",
+      "autor": "U.S. Navy",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:USS_Moffett_(DD-362)_at_sea,_circa_in_1937_(NH_67602).jpg",
+      "tipo": "epoca",
+      "ano": "1937"
+    },
+    {
+      "arquivo": "E1-barbarigo-cargas-u128.jpg",
+      "alt": "Fotografía tomada desde un avión: una columna blanca de agua estalla junto a un submarino en la superficie, en mar abierto, con parte del ala del avión en la esquina inferior derecha",
+      "legenda": "No es el Barbarigo: es el submarino alemán U-128 bajo ataque aéreo en el Atlántico Sur, el 17 de mayo de 1943, en una foto de la Marina estadounidense. La imagen muestra lo que se ve desde el avión: la explosión y el agua, no lo que pasa con el casco.",
+      "autor": "U.S. Navy",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:80-G-42064_(34333012573).jpg",
+      "tipo": "epoca",
+      "ano": "1943",
+      "foco": "42% 50%"
+    }
+  ],
+  "proximo": "u-199"
+}

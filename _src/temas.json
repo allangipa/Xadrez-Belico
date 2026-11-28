@@ -346,5 +346,64 @@
       "tuiuti",
       "humaita"
     ]
+  },
+  {
+    "slug": "fab-na-segunda-guerra",
+    "nome": "A FAB na Segunda Guerra",
+    "titulo": "A FAB na Segunda Guerra: do Barbarigo ao Senta a Pua",
+    "resumo": "A FAB na Segunda Guerra em quatro usos do avião: o ataque ao Barbarigo, o afundamento do U-199, os Piper da 1ª ELO e o Senta a Pua na Itália.",
+    "intro": [
+      "A Força Aérea Brasileira entrou na Segunda Guerra pelo mar. Em 22 de maio de 1942, com o Brasil ainda neutro, um B-25 saído de uma unidade de instrução de Fortaleza atacou o submarino italiano Barbarigo perto de Fernando de Noronha: é o batismo de fogo da FAB, e o submarino escapou. Em 31 de julho de 1943, já com o país em guerra, um Catalina brasileiro deu o golpe final no submarino alemão U-199, ao largo do Rio de Janeiro, depois que um Mariner americano lhe tirou o mergulho.",
+      "Na Itália, a FAB teve duas unidades. A 1ª Esquadrilha de Ligação e Observação, a 1ª ELO, voou dez Piper L-4H desarmados para a artilharia da FEB, de novembro de 1944 a abril de 1945, e fez 400 regulações de tiro sem ter um avião abatido. O 1º Grupo de Aviação de Caça, o Senta a Pua, voou 445 missões em caças P-47, num céu quase sem caça inimigo; quem derrubou 16 dos seus pilotos foi a antiaérea.",
+      "São quatro usos diferentes do avião, e as quatro páginas fazem a mesma pergunta por caminhos diferentes: o que essa peça faz, o que ela não faz, e quanto do que se anunciou sobre ela resiste ao registro."
+    ],
+    "secoes": [
+      {
+        "titulo": "Quatro usos da mesma peça",
+        "paragrafos": [
+          "Em três anos, o Brasil usou o avião de quatro maneiras. Em maio de 1942, um bombardeiro de uma unidade de instrução foi para o mar procurar submarino. Em julho de 1943, hidroaviões e bombardeiros de patrulha dividiam o céu do Rio de Janeiro com um esquadrão da Marinha americana. A partir de novembro de 1944, nos Apeninos, um avião de tela sem arma nenhuma olhava por cima das cristas para a artilharia da FEB. E, no mesmo inverno, um caça de sete toneladas atacava pontes, vagões e depósitos atrás da linha alemã.",
+          "A ordem não é só cronológica. De um caso para o outro, o que muda é a ligação do avião com as outras peças. O B-25 de 1942 atacou sozinho e voltou sem ter como saber o que tinha acontecido com o alvo. Em 1943, três aviões de duas forças, ligados por rádio, fecharam juntos uma conta que nenhum fecharia sozinho. Na Itália, o Piper só existia em função dos obuses, e o P-47 voava como quarto esquadrão de um grupo de caça americano.",
+          "Há um homem que atravessa dois desses casos. Alberto Martins Torres estava, como aspirante, no Catalina que lançou as últimas cargas sobre o U-199; na Itália, foi o piloto do grupo de caça que mais voou, com 99 ou 100 missões, conforme a fonte."
+        ]
+      },
+      {
+        "titulo": "No mar: achar, atacar e saber o resultado",
+        "paragrafos": [
+          "A patrulha do litoral mostra a diferença entre atacar um submarino e afundá-lo. Em 22 de maio de 1942, o B-25 achou o Barbarigo na superfície, entre o Atol das Rocas e Fernando de Noronha, foi recebido a tiros e lançou dez cargas de cerca de 45 kg, que caíram perto do casco. O submarino voltou para Bordeaux. Do ar, um submarino que mergulha e um que afunda somem do mesmo jeito, e quem atacou pode tomar um pelo outro.",
+          "No ano seguinte, a mesma tarefa tinha outras peças. Às 7h18 de 31 de julho de 1943, um Mariner americano fez contato de radar com o U-199 a 19 milhas e lançou oito cargas em duas passagens; o submarino tentou mergulhar e não pôde mais navegar submerso. Sem cargas, o Mariner ficou em cima do alvo e chamou pelo rádio. Um Hudson da FAB chegou às 8h40, e um Catalina da FAB lançou as quatro cargas finais; às 9h02 o submarino afundou pela popa.",
+          "O que o avião fez em 1943 e não tinha feito em 1942 não foi só acertar. Foi tirar do submarino a defesa dele, que é desaparecer, manter o alvo à vista e trazer outras peças. E desta vez houve prova: doze sobreviventes recolhidos pelo tênder Barnegat, o comandante entre eles, e um interrogatório que concorda nas horas com o relatório do esquadrão."
+        ]
+      },
+      {
+        "titulo": "Na Itália: a peça que vê e a peça que tira o dia",
+        "paragrafos": [
+          "Nos Apeninos, a FAB pôs dois aviões opostos no mesmo céu. O Piper L-4H da 1ª ELO tinha motor de 65 cv, dois lugares, um rádio e nenhuma arma; o P-47D do grupo de caça tinha 2.000 cv, oito metralhadoras .50 e bombas de 500 libras. O avião de observação não capturava nada. O caça, feito para combater outro caça, quase não o encontrou: depois de novembro de 1944 não houve oposição aérea significativa, segundo a revista da força aérea americana.",
+          "O efeito dos dois se mede no comportamento do adversário. O comandante da FEB, Mascarenhas de Moraes, escreveu que o voo dos Piper obrigou o inimigo a ficar \"em silêncio e imóvel\", com receio do tiro da artilharia: a bateria que atirasse mostrava o clarão e recebia a resposta. O comandante alemão na Itália, Heinrich von Vietinghoff, declarou em 10 de maio de 1945 que os caças-bombardeiros paralisaram todo o movimento durante o dia, e que até os tanques só se deslocavam à noite. Uma peça congelava a linha de frente; a outra, a retaguarda.",
+          "As duas tinham limite, e as páginas o registram. Na tomada de Montese, em abril de 1945, o nevoeiro e as correntes de ar impediram os Piper de cobrir o ataque, e a cidade foi tomada do mesmo jeito; nenhuma fonte liga a ausência deles às 426 baixas da FEB. A frase de Vietinghoff fala de todos os caças-bombardeiros aliados, que eram centenas, e não de um esquadrão. E nenhuma fonte diz que a divisão alemã de Fornovo di Taro se rendeu por causa da aviação."
+        ]
+      },
+      {
+        "titulo": "O que o comunicado disse e o que o registro mostra",
+        "paragrafos": [
+          "Em 22 de maio de 1942, dois governos anunciaram afundamentos no mesmo pedaço de mar. Roma deu como afundado um encouraçado americano da classe Maryland, que era o cruzador leve USS Milwaukee e nem percebeu o ataque. No Brasil, segundo a Wikipédia em português, que cita Roberto Sander e Ricardo Bonalume Neto, o governo anunciou o afundamento de um submarino. A correção brasileira veio da própria Força Aérea: o texto de 2015 sobre o batismo de fogo diz que a embarcação inimiga não afundou.",
+          "No caso do U-199, o papel do dia é mais preciso do que os resumos feitos depois. O relatório do esquadrão americano diz que o Mariner deixou o submarino sem poder mergulhar e dá ao Catalina brasileiro o crédito completo pelo golpe final. A versão brasileira costuma cortar o radar e as oito cargas americanas; a americana resumida fala em \"dois aviões brasileiros\", sem dizer quem lançou a última carga.",
+          "Na Itália, o número mais repetido é o dos \"5% e 85%\". Na forma que circula, o grupo de caça teria feito 5% das missões aliadas e destruído 85% dos depósitos de munição alemães. As versões mais próximas do documento falam de 6 a 29 de abril de 1945, de 5% das surtidas táticas de um comando, o XXII Tactical Air Command, e de 85% dos depósitos de munição que esse comando registrou como danificados. Sobre a 1ª ELO, a afirmação de que a esquadrilha superou unidades americanas, inglesas e alemãs vem de um único autor, sem confirmação independente. A regra que as páginas tiram do mar vale também aqui: afirmação que favorece quem a faz pede mais prova."
+        ]
+      },
+      {
+        "titulo": "Os números lado a lado, e o que não fecha",
+        "paragrafos": [
+          "Os números das quatro páginas têm escalas diferentes. No mar, a conta é de um dia: dez cargas e nenhum afundamento em 1942; três aviões, 1h44 entre o contato de radar e o afundamento, e 49 mortos entre os 61 a bordo do U-199 em 1943. Na Itália, a conta é de meses: 684 ou 682 missões de guerra e 400 regulações de tiro para a 1ª ELO, com onze pilotos e dez aviões; 445 missões, 2.546 surtidas ofensivas e 5.465 horas de voo para o grupo de caça.",
+          "O custo também se distribui de modo desigual. A esquadrilha desarmada não teve nenhum avião abatido, só dois casos de parada total do motor por gelo no carburador, sem feridos. O grupo de caça teve 16 pilotos abatidos em missão de combate, todos pela antiaérea, cinco deles mortos, e quase não recebia reposição: em abril de 1945 restavam 22 pilotos, metade do efetivo original, segundo o site História da FAB. Em 22 de abril, 22 pilotos voaram 11 missões e 44 surtidas.",
+          "E há o que as fontes não fecham. A hora do ataque ao Barbarigo aparece como 13h47, 13h57 ou 14h00, e o que o B-25 lançou é bomba para umas fontes e carga de profundidade para outras. No U-199, diverge quem estava nos comandos do Catalina: Torres, pelo relato dele próprio, ou o comandante Coutinho Marques na primeira passagem, segundo outra fonte. Na 1ª ELO, as horas de voo vão de 2.388h15, pelo instituto histórico da Aeronáutica, a 1.654, pelo Museu Aeroespacial, e nenhuma fonte explica a diferença. No grupo de caça, os pilotos que fizeram missão de guerra são 48, 43 no embarque ou 49, conforme a fonte. As quatro páginas guardam as versões lado a lado, com o nome de quem sustenta cada uma."
+        ]
+      }
+    ],
+    "batalhas": [
+      "barbarigo",
+      "u-199",
+      "1a-elo",
+      "senta-a-pua"
+    ]
   }
 ]

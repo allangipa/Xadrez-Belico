@@ -396,7 +396,7 @@ def fundir_traducao(orig, trad, lg, onde="", excecoes=(), erros=None):
     return orig
 
 
-def carregar_traducoes(itens, campos_obrigatorios, nome_item, pasta=None, padrao="[0-9][0-9]-*.json",
+def carregar_traducoes(itens, campos_obrigatorios, nome_item, pasta=None, padrao="[0-9E][0-9]-*.json",
                        nome_de=lambda x: f"{x['num']}-{x['slug']}.json"):
     """{idioma: {slug: item traduzido}} a partir de _src/<pasta>/<id>/NN-slug.json
     (batalhas) ou _src/arsenal/<id>/<slug>.json (`pasta`, `padrao` e `nome_de`)."""
@@ -618,7 +618,8 @@ def conferir_imagem(nome, im):
 
 def carregar():
     bs = []
-    for f in sorted((SRC / "batalhas").glob("[0-9][0-9]-*.json")):
+    # NN-slug.json (episódios) e EN-slug.json (especiais: E1, E2…)
+    for f in sorted((SRC / "batalhas").glob("[0-9E][0-9]-*.json")):
         try:
             b = json.loads(f.read_text(encoding="utf-8"))
         except json.JSONDecodeError as ex:

@@ -4,6 +4,10 @@ Cada batalha do site é um arquivo `_src/batalhas/NN-slug.json`. O `build.py`
 lê todos e gera `batalhas/<slug>.html` e o quadro da home. **Nenhum texto de
 batalha mora em template.**
 
+Os especiais (a série da FAB) usam `"num": "E1"`, `"E2"`… e o arquivo
+`E1-slug.json`. O build lê `NN-*.json` e `EN-*.json`; os especiais ficam
+depois do 20 na ordem e têm a sua própria cadeia de `proximo`.
+
 Fonte única do conteúdo: a apuração do episódio
 (`Canais do YouTube\Xadrez Bélico\Roteiros\...` — `VERIFICACAO.md` na pasta do
 episódio, ou `APURACAO NN - Tema.md` na pasta `Roteiros`, e as NOTAS DE

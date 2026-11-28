@@ -1,0 +1,368 @@
+{
+  "num": "E4",
+  "slug": "senta-a-pua",
+  "batalha": "Senta a Pua",
+  "nome_busca": "Senta a Pua Fighter Group",
+  "relacionados": [
+    "monte-castello",
+    "montese",
+    "fornovo-di-taro"
+  ],
+  "titulo_video": "Senta a Pua: what is a fighter for in a sky with no enemy?",
+  "lugar": "Tarquinia and Pisa (bases); northern Italy and the Po Valley",
+  "data": "October 1944 to May 1945",
+  "campanha": "The Brazilian Air Force in World War II",
+  "estreia": null,
+  "pergunta": "What is a fighter for in a sky where the enemy no longer flies?",
+  "resumo": "Senta a Pua: Brazil's 1st Fighter Aviation Group flew 445 missions in Italy in P-47s, in a sky almost empty of enemy fighters. Flak shot it down.",
+  "abertura": [
+    "In October 1944, the 1st Fighter Aviation Group of the Brazilian Air Force landed in Italy with P-47 Thunderbolt fighters and pilots who had begun their training on air defense missions. It arrived at the moment the contest for the Italian sky was ending: after November of that year, according to the American air force's magazine, there was no significant air opposition.",
+    "The group flew 445 missions by the end of the war, and none of the Brazilian losses is attributed to an enemy fighter. What shot down 16 pilots was anti-aircraft fire. This page is about what a fighter does when the sky already belongs to it, about how much that cost a unit that received almost no replacements, and about what the most repeated number of the Brazilian Air Force in the war, the \"5% and 85%\", actually says."
+  ],
+  "numeros": [
+    {
+      "valor": "445",
+      "rotulo": "combat missions, in 2,546 offensive sorties and 5,465 flying hours",
+      "conf": "2+"
+    },
+    {
+      "valor": "16",
+      "rotulo": "pilots shot down on combat missions, all by anti-aircraft fire; 5 were killed",
+      "conf": "2+"
+    },
+    {
+      "valor": "22",
+      "rotulo": "pilots were left in April 1945, half the original strength, according to the website História da FAB",
+      "conf": "1"
+    },
+    {
+      "valor": "44",
+      "rotulo": "sorties in 11 missions on 22 April 1945, flown by 22 pilots",
+      "conf": "2+"
+    },
+    {
+      "valor": "5% and 85%",
+      "rotulo": "of the command's sorties and of the credit for ammunition dumps, from 6 to 29 April 1945: \"damaged\" in the version closest to the document, \"destroyed\" in the one that circulates",
+      "conf": "DIV"
+    },
+    {
+      "valor": "99 or 100",
+      "rotulo": "missions flown by Alberto Martins Torres, the pilot who flew the most: 99 per the website História da FAB, 100 per Agência Senado",
+      "conf": "DIV"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Period",
+      "valor": "Landing at Livorno on 6 October 1944; first combat flights on 31 October, in mixed flights with Americans; missions of its own from 11 November 1944; in operation until the end of the war in Italy, in May 1945",
+      "conf": "2+"
+    },
+    {
+      "item": "Unit and command",
+      "valor": "1st Fighter Aviation Group of the Brazilian Air Force, created by Decree 6,123, of 18 December 1943. Commander: Lieutenant Colonel (Aviator) Nero Moura. All volunteers",
+      "conf": "2+"
+    },
+    {
+      "item": "Chain of command",
+      "valor": "Fourth squadron of the American 350th Fighter Group, of the 12th Air Force, under the XXII Tactical Air Command. Radio call sign: Jambock",
+      "conf": "2+",
+      "nota": "In the American organization, the Brazilian \"Group\" was a squadron: the American archives call it the 1st Brazilian Fighter Squadron"
+    },
+    {
+      "item": "Bases",
+      "valor": "Tarquinia, the first; then Pisa, from where the group flew in the winter and in the April 1945 offensive",
+      "conf": "2+"
+    },
+    {
+      "item": "Aircraft",
+      "valor": "Republic P-47D Thunderbolt: eight .50-caliber machine guns, a Pratt & Whitney R-2800 radial engine of 2,000 hp, maximum weight of 7,938 kg, up to 2,500 pounds of bombs and up to ten 5-inch rockets",
+      "conf": "2+"
+    },
+    {
+      "item": "Pilots",
+      "valor": "48 flew combat missions, per the American air force museum; 43 at embarkation, out of a strength of 350 men, per Colonel Sandro Bernardon and the website História da FAB; the synopsis of a 1999 documentary speaks of 49",
+      "conf": "DIV"
+    },
+    {
+      "item": "Mission",
+      "valor": "Interdiction and armed reconnaissance in support of the U.S. Fifth Army, to which the Brazilian Expeditionary Force was subordinated",
+      "conf": "1",
+      "nota": "According to Colonel Sandro Bernardon, of the Brazilian Air Force, in a text published by the American 12th Air Force in 2020"
+    },
+    {
+      "item": "Air opposition",
+      "valor": "None of significance after November 1944; the vital targets were defended by unusual concentrations of anti-aircraft guns",
+      "conf": "1",
+      "nota": "John L. Frisbee, in Air Force Magazine, 1987. The air force of the Italian fascist republic was still intercepting until 19 April 1945, according to the English Wikipedia"
+    },
+    {
+      "item": "Effort",
+      "valor": "445 missions, 2,546 offensive sorties and 5,465 flying hours in combat operations",
+      "conf": "2+",
+      "nota": "Table in the book by Brigadier Lavenère-Wanderley (2002, p. 35); some sources round the sorties to 2,550"
+    },
+    {
+      "item": "Ordnance expended",
+      "valor": "4,442 bombs, about 1,010 tons, of which 4,180 were 500-pounders; 850 rockets; 1,180,200 rounds of .50-caliber machine-gun ammunition",
+      "conf": "1",
+      "nota": "Lavenère-Wanderley's table, cited by the English Wikipedia"
+    },
+    {
+      "item": "Results credited",
+      "valor": "1,304 vehicles destroyed and 686 damaged; 250 rail cars and 25 bridges destroyed; 13 locomotives destroyed and 92 damaged",
+      "conf": "1",
+      "nota": "Lavenère-Wanderley's table. The American air force museum repeats \"more than 1,300 vehicles, 250 rail cars and 25 bridges\", but the origin is the same table"
+    },
+    {
+      "item": "Combat losses",
+      "valor": "16 pilots shot down on combat missions, all by anti-aircraft fire; 5 killed",
+      "conf": "2+",
+      "nota": "The website História da FAB details the other eleven: 5 captured and 6 evaders. The English Wikipedia, in the P-47 article, speaks of 15 aircraft lost to anti-aircraft fire"
+    },
+    {
+      "item": "Non-combat deaths",
+      "valor": "4 in training, per the website História da FAB; 3 in accidents, per Wikipedia",
+      "conf": "DIV"
+    },
+    {
+      "item": "Replacements",
+      "valor": "The group received practically no new pilots; in April 1945 there were 22 left, and two arrived that month",
+      "conf": "1",
+      "nota": "Website História da FAB (2025). The bulletin of the history of the 350th Fighter Group, cited by Bernardon, records that the Brazilians had few replacements compared with the American squadrons"
+    },
+    {
+      "item": "22 April 1945",
+      "valor": "22 pilots, 11 missions, 44 sorties. It is Fighter Aviation Day in Brazil",
+      "conf": "2+",
+      "nota": "The targets, according to Bernardon: bridges, barges and vehicles in the San Benedetto Po area"
+    },
+    {
+      "item": "Recognition",
+      "valor": "Presidential Unit Citation of the United States, in 1986, for 22 April 1945. The day of the presentation varies with the source: 22 April, 26 April or 22 May 1986",
+      "conf": "DIV",
+      "nota": "Only three foreign units have received it: the Brazilian group and Nos. 2 and 13 Squadrons of the Australian air force"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "The board: a sky already won",
+      "paragrafos": [
+        "At the end of 1944, the Italian front came to a halt in the mountains: the Apennines, the Gothic Line, the winter. Behind the German line, to the north, lies the Po Valley, flat and cut by a wide river. That was where everything the German army in Italy consumed passed through, by train and by truck, crossing bridges.",
+        "In the air, the contest was over. John L. Frisbee, in Air Force Magazine, summed it up years later: there was no significant air opposition after November 1944. The first Brazilian mission dates from 31 October, and the group's own missions from 11 November. The piece reaches the board exactly when the piece that matches it leaves the game.",
+        "The opponent did not give up the sky; he changed weapons. The same Frisbee records that the Germans defended all the vital targets with unusual concentrations of anti-aircraft guns. The question of this page is born there: a fighter is made to fight another fighter, and on this board the other fighter hardly ever appears."
+      ]
+    },
+    {
+      "titulo": "The piece: a seven-ton fighter",
+      "paragrafos": [
+        "The aircraft was the Republic P-47D Thunderbolt, which the Americans called the Jug. For a fighter, it is enormous: 7,938 kg of maximum weight, an 18-cylinder Pratt & Whitney R-2800 radial engine of 2,000 hp, eight .50-caliber machine guns in the wings, with 425 rounds each.",
+        "It was conceived as a high-altitude escort fighter. Two characteristics took it to another job. The radial engine is air-cooled and stands up to damage better than a liquid-cooled engine; and the airframe, a big one, absorbs hits and brings the pilot back. By the end of the war, the P-47 had become a fighter-bomber.",
+        "The use the Brazilian group made of it is in the ordnance tally: of the 4,442 bombs dropped, 4,180 were 500-pounders, about 227 kg each, according to the table by Brigadier Lavenère-Wanderley. Add to that 850 rockets and more than 1.1 million machine-gun rounds. It is the tally of an aircraft that spent the war shooting downward."
+      ]
+    },
+    {
+      "titulo": "The group: trained for another war",
+      "paragrafos": [
+        "The 1st Fighter Aviation Group was created by decree on 18 December 1943, with Lieutenant Colonel (Aviator) Nero Moura in command and only volunteers in the ranks. Training took place in the United States and in Panama. In Panama, the Brazilians flew P-40s on air defense missions over the Canal, that is, interception missions. Only in June 1944 did they move on to the P-47.",
+        "On 6 October 1944 the group landed at Livorno and went to Tarquinia, its first base; later it would operate from Pisa. In the American organization, it became the fourth squadron of the 350th Fighter Group, of the 12th Air Force, under the XXII Tactical Air Command, with the radio call sign Jambock. The missions were interdiction and armed reconnaissance in support of the U.S. Fifth Army, the same one to which the Brazilian Expeditionary Force was subordinated, according to Colonel Sandro Bernardon.",
+        "The emblem is an ostrich, drawn by one of the pilots. The motto, \"Senta a Pua!\", is attributed to Lieutenant Rui Moreira Lima, who is said to have taken it from a popular expression; on the radio, whoever sighted the target heard the phrase as the order to attack. The origin of the expression has more than one version: the American air force museum translates it with an image from cockfighting."
+      ]
+    },
+    {
+      "titulo": "What anti-aircraft fire charges",
+      "paragrafos": [
+        "The first lesson came between the mixed missions and the group's own missions. On 6 November 1944, Lieutenant John Richardson Cordeiro e Silva was shot down by anti-aircraft fire near Livergnano, in the Apennines. He was the first Brazilian pilot killed in combat; the town of Pianoro has honored him. What brought down the group's first pilot was not a fighter, it was the ground, and it would be that way to the end.",
+        "The winter took a heavy toll. The group was divided into four flights named after colors: red, yellow, blue and green. In February 1945 the yellow flight was disbanded, with six of its eleven pilots killed or wounded, according to the English Wikipedia. On 4 February, two aircraft went down on the same mission. Captain Joel Miranda was shot down near Castelfranco Veneto. Lieutenant Danilo Moura, brought down behind the German line, walked 386 km in 24 days, with the help of Italian partisans, to the Allied lines, and arrived 19 kg lighter.",
+        "In the end, the tally was 16 pilots shot down on combat missions, five of them killed. The website História da FAB details the other eleven: five captured and six who escaped. None of the sources consulted attributes a single Brazilian loss to an enemy fighter. One of the five killed was Lieutenant Luiz Lopes Dornelles, hit by anti-aircraft fire on 26 April 1945 while strafing the rail yard at Alessandria. It was six days before the German surrender in Italy took effect."
+      ]
+    },
+    {
+      "titulo": "The answer from the other side: living by night",
+      "paragrafos": [
+        "The answer to the question of this page was written by the German commander in Italy. On 10 May 1945, after the surrender, General Heinrich von Vietinghoff gave a statement to the intelligence section of the Mediterranean Allied Air Forces. In it, he says that the incessant use of fighter-bombers succeeded in paralyzing all movement by day, and that even the tanks could move only at night.",
+        "That is what a fighter does in a sky without enemy fighters: it stops contesting the sky and starts taking the day away from the opponent. Whatever moves in daylight becomes a target, and an entire army starts living in the dark. The only possible answer comes from the ground, in guns placed beside every bridge, station and depot. It is the other half of Frisbee's sentence, and it is what explains the Brazilian losses.",
+        "Two caveats. Vietinghoff speaks of all the Allied fighter-bombers, which numbered in the hundreds; the Brazilians were one squadron of an American group, and the sentence describes the effect of the piece, not the merit of one unit. And the sky was not empty. The air force of the Italian fascist republic flew Bf 109 fighters until April 1945, with the last interception on 19 April, according to the English Wikipedia; on 2 April, over Ghedi, it faced the P-47s of another squadron of the same 350th Fighter Group, with a result that changes with the side telling it: 14 Bf 109s lost, in the Italian version, or 6 shot down, in that of an American veteran. And on 24 and 25 April the American Lieutenant Raymond Knight, of the same group, destroyed German aircraft on the ground at Ghedi and Bergamo. The enemy air force existed, small and hidden on its airfields."
+      ]
+    },
+    {
+      "titulo": "The piece with no reserve, and 22 April",
+      "paragrafos": [
+        "The Brazilian group had a problem that the American squadrons alongside it did not: it received almost no new pilots. The bulletin of the history of the 350th Fighter Group, cited by Bernardon, records that the Brazilians had few replacements compared with the American squadrons and that, despite the disadvantage, they never complained of fatigue. According to the website História da FAB, in April 1945 there were 22 pilots left, half the original strength, and two arrived that month.",
+        "Those who remained flew more. By the same source, 28 pilots passed 35 missions and there were pilots flying two or more times a day. The one who flew the most was Alberto Martins Torres: 99 missions per História da FAB, 100 per Agência Senado. He is the same man who, as an officer cadet, was aboard the Brazilian Air Force Catalina that dropped the last charges on the German submarine U-199, off Rio de Janeiro, on 31 July 1943.",
+        "In April 1945 the final offensive in Italy began: the British 8th Army attacked from the 9th, and the U.S. Fifth Army in the middle of the month (14 April per the English Wikipedia, 16 in Bernardon's text). The front gave way and the German army fell back toward the Po. An army in retreat cannot wait for night. On 22 April, according to Bernardon, the Brazilian flights took off five minutes apart from 8:30 onward, against bridges, barges and vehicles in the San Benedetto Po area. There were 11 missions and 44 sorties, flown by 22 pilots: the same number that, per História da FAB, was the group's strength that month, which gives an average of two takeoffs per pilot. Two P-47s came back damaged by anti-aircraft fire, and one pilot was shot down and captured. It is for that day that Brazil celebrates Fighter Aviation Day."
+      ]
+    },
+    {
+      "titulo": "The river and the tally",
+      "paragrafos": [
+        "The Po is too wide to cross without a bridge or a ferry, and the bridges had been a target of medium bombers and fighter-bombers since January, according to the history of the American air force. Vietinghoff wrote about the result: the destruction of almost all the ferries and bridges made an orderly retreat across the Po impossible, and the crossings of the Reno and the Po were decisively influenced by the employment of the Allied air forces. It was south of that river that, on 29 April, at Fornovo di Taro, an entire German division surrendered to the Brazilian Expeditionary Force. No source says it surrendered because of air power; what can be said is that the bridges of that river were a target of the group, and of all the others.",
+        "The tally for the whole group, by Lavenère-Wanderley's table: 445 missions, 2,546 offensive sorties, 5,465 combat flying hours, 1,304 vehicles, 250 rail cars and 25 bridges destroyed. The American air force museum repeats the last three numbers, but taken from the same table.",
+        "And then there is the famous number. In the form that circulates, the group is said to have flown 5% of the Allied missions and destroyed 85% of the German ammunition dumps. The versions closest to the document say something else. Between 6 and 29 April 1945, the group flew 5% of the tactical sorties of the XXII Tactical Air Command, and it was credited with 85% of the ammunition dumps and 36% of the fuel dumps that the command recorded as damaged, as well as 28% of the bridges destroyed. It is a tally of credit, covering 24 days, within one command and not all the Allies, and it appears tied to the recommendation of 17 May 1945 in which Colonel Ariel W. Nielsen, commander of the 350th Fighter Group, requested a decoration for the group. None of the sources that repeat it gives the archive number of the original document."
+      ]
+    }
+  ],
+  "veredito": [
+    "A sky that has been won is not the end of the game: it is an open square, and the piece that occupies an open square attacks what lies behind it. The Brazilian fighter began its training learning to intercept, and that combat hardly ever happened. In its place, the P-47 did the work the German commander described after the surrender: it took from the opponent the day, the bridges and the orderly retreat. It worked because the piece was suited to that, with an engine and an airframe that could take hits, and because there was no one left in the air to stop it.",
+    "The price came from the place where the opponent could still collect. All the Brazilian combat losses came from anti-aircraft fire, and they fell on a unit with no reserve: in April, the month of greatest effort, the group was flying with half the pilots it had started with. 22 April is less the story of a lucky day than that of a piece used to the limit.",
+    "The famous number holds up better in its narrow form than in its broad one. \"It destroyed 85% of the German ammunition dumps\" is more than the sources support. What they do support is that, in 24 days of April, by the tally of those who commanded it, the Brazilian squadron weighed far more than its size. And there is an echo between two Brazilian pieces in the same sky: the commander of the Brazilian Expeditionary Force wrote that the unarmed observation plane forced the enemy artillery to stay silent and motionless; the German commander wrote that the fighter-bombers paralyzed all movement by day. One froze the front line; the other, the rear."
+  ],
+  "mitos": [
+    {
+      "circula": "Senta a Pua flew 5% of the Allied missions and destroyed 85% of the German ammunition dumps.",
+      "registro": "The period is short, from 6 to 29 April 1945, and the base is one command, the XXII Tactical Air Command, not all the Allies. The group flew 5% of that command's tactical sorties and received credit for 85% of the ammunition dumps it recorded as damaged, the word the Brazilian Air Force itself uses. \"Destroyed\" is rounding in the group's favor, and none of the sources cites the original document with an archive number."
+    },
+    {
+      "circula": "The Brazilian pilots went to Italy to fight the Luftwaffe in the air.",
+      "registro": "None of the sources consulted records a Brazilian victory in air combat, nor a Brazilian loss to an enemy fighter. Lavenère-Wanderley's table lists \"aircraft: 2 destroyed, 9 damaged\", without saying whether in the air or on the ground. The job was ground attack, and the 16 pilots shot down in combat were brought down by anti-aircraft fire."
+    },
+    {
+      "circula": "In 1945 there was not a single enemy aircraft left in Italy.",
+      "registro": "There was no significant air opposition after November 1944, but the air force of the Italian fascist republic flew Bf 109s until April 1945 and even faced P-47s of the same 350th Fighter Group on 2 April. On 24 and 25 April, there were still German aircraft on the airfields of Ghedi and Bergamo, destroyed on the ground. No good source was found for how many aircraft the Axis had in Italy in 1945."
+    },
+    {
+      "circula": "On 22 April 1945 the group flew 44 missions.",
+      "registro": "There were 44 sorties in 11 missions, each mission with one flight of four aircraft, flown by 22 pilots."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "What was Senta a Pua?",
+      "r": "It is the name by which the 1st Fighter Aviation Group of the Brazilian Air Force became known. It fought in Italy from October 1944 to May 1945 with P-47 Thunderbolt fighters, as the fourth squadron of the American 350th Fighter Group. \"Senta a Pua!\" is the group's motto, used on the radio as the order to attack."
+    },
+    {
+      "p": "How many missions did Senta a Pua fly in Italy?",
+      "r": "445 missions, in 2,546 offensive sorties and 5,465 combat flying hours, by the table in the book by Brigadier Lavenère-Wanderley."
+    },
+    {
+      "p": "How many Brazilian pilots of Senta a Pua died in the war?",
+      "r": "Five were killed in combat, among 16 shot down by anti-aircraft fire. Outside combat, the sources disagree: four killed in training, per the website História da FAB, or three in accidents, per Wikipedia."
+    },
+    {
+      "p": "Why is 22 April Fighter Aviation Day in Brazil?",
+      "r": "Because on 22 April 1945 the group made its greatest effort in a single day: 11 missions and 44 sorties, flown by 22 pilots, against targets in the Po river area. The American Presidential Unit Citation, of 1986, was awarded for that day."
+    },
+    {
+      "p": "Did Senta a Pua destroy 85% of the German ammunition dumps?",
+      "r": "Not in that form. Between 6 and 29 April 1945, the group flew 5% of the sorties of the XXII Tactical Air Command and received credit for 85% of the ammunition dumps that this command recorded as damaged. It is a tally of credit, covering 24 days, within one command."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Nelson Freire Lavenère-Wanderley, A Força Aérea Brasileira na Segunda Guerra Mundial, 2nd ed., CECOMSAER, 2002, p. 35 (the table of results, cited by the English Wikipedia).",
+      "url": null
+    },
+    {
+      "texto": "Mediterranean Allied Air Forces — Air Surrender Documents, HQ MAAF Intelligence Section, May 1945, Tab A: statement by General von Vietinghoff, 10 May 1945 (reproduced at allworldwars.com).",
+      "url": "https://allworldwars.com/Mediterranean-Allied-Air-Forces.html"
+    },
+    {
+      "texto": "John L. Frisbee, \"Valor: The Path of Duty\", Air Force Magazine, 1 April 1987.",
+      "url": "https://www.airandspaceforces.com/article/valor-the-path-of-duty/"
+    },
+    {
+      "texto": "Col. Sandro Bernardon (Brazilian Air Force), \"Senta a Pua! (Hit 'em hard!)\", American 12th Air Force, 21 April 2020 — with the quotation from the bulletin of the 350th Fighter Group.",
+      "url": "https://www.afsouth.af.mil/News/Article-Display/Article/2158918/senta-a-pua-hit-em-hard/"
+    },
+    {
+      "texto": "National Museum of the U.S. Air Force, \"WWII Brazilian Air Force Aircrews\".",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196882/wwii-brazilian-air-force-aircrews/"
+    },
+    {
+      "texto": "Rudnei Cunha, \"O 1º Grupo de Aviação de Caça e a U.S. Presidential Unit Citation\", História da FAB, 7 August 2025.",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2025/08/07/o-1o-grupo-de-aviacao-de-caca-e-a-u-s-presidential-unit-citation/"
+    },
+    {
+      "texto": "Força Aérea Brasileira, \"75 anos — Primeiro Grupo de Aviação de Caça combateu forças nazistas na Itália\".",
+      "url": "https://www.fab.mil.br/noticias/mostra/24331/75%20ANOS%20-%20Primeiro%20Grupo%20de%20Avia%C3%A7%C3%A3o%20de%20Ca%C3%A7a%20combateu%20for%C3%A7as%20nazistas%20na%20It%C3%A1lia"
+    },
+    {
+      "texto": "Borges and Mello, article on the 1st Fighter Aviation Group, InternetModeler, February 2001 (Wayback Machine copy).",
+      "url": "https://web.archive.org/web/20081215111820/http://www.internetmodeler.com/2001/february/aviation/brazil1.htm"
+    },
+    {
+      "texto": "1st Brazilian Fighter Squadron — English Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/1st_Brazilian_Fighter_Squadron"
+    },
+    {
+      "texto": "Republic P-47 Thunderbolt; National Republican Air Force; Spring 1945 offensive in Italy — English Wikipedia.",
+      "url": "https://en.wikipedia.org/wiki/Republic_P-47_Thunderbolt"
+    },
+    {
+      "texto": "Agência Senado, \"Piloto Alberto Torres, que afundou submarino nazista, é Herói da Pátria, aprova CE\", 12 November 2024.",
+      "url": "https://www12.senado.leg.br/noticias/materias/2024/11/12/piloto-alberto-torres-que-afundou-submarino-nazista-e-heroi-da-patria-aprova-ce"
+    },
+    {
+      "texto": "Italianismo, \"Piloto brasileiro morto na 2ª Guerra é homenageado na Itália\" (Cordeiro e Silva); and Aviation Safety Network, occurrence 169430 (Dornelles).",
+      "url": "https://italianismo.com.br/piloto-brasileiro-morto-na-2a-guerra-e-homenageado-na-italia/"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E4-senta-a-pua-capa.jpg",
+      "alt": "Parked P-47 fighter, seen from the front and side, with the code D5 and the ostrich emblem painted on the nose, a bomb under the wing and the Brazilian Air Force star on the fuselage",
+      "legenda": "A P-47D of the 1st Fighter Aviation Group, with the code D5, the ostrich emblem and the motto \"Senta a Pua\" on the engine cowling.",
+      "autor": "U.S. Army Air Forces",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:GAC_P-47s_of_Brazil.jpg",
+      "tipo": "epoca",
+      "foco": "35% 45%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-aviador.jpg",
+      "alt": "Airman in flight overalls and a white peaked cap standing on the wing of a polished-metal P-47, beside the round ostrich emblem bearing the words Senta a Pua",
+      "legenda": "A Brazilian Air Force airman on the wing of a P-47 with the group's emblem. Photo by Agência Nacional, from the set \"Chegada de aviadores da Força Aérea Brasileira\".",
+      "autor": "Agência Nacional — Arquivo Nacional",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Chegada_de_aviadores_da_For%C3%A7a_A%C3%A9rea_Brasileira_01.tif",
+      "tipo": "epoca",
+      "foco": "45% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-antiaerea.jpg",
+      "alt": "German gun crew seen from behind, some of the men shirtless and wearing helmets, around a four-barreled anti-aircraft gun firing upward, on a hillside with trees",
+      "legenda": "A German quadruple anti-aircraft gun firing on the Italian front. It is not a position that fired on the Brazilians: it is the kind of weapon that defended bridges, stations and depots.",
+      "autor": "Narodowe Archiwum Cyfrowe",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Stanowisko_niemieckiego,_poczw%C3%B3rnie_sprz%C4%99%C5%BConego_dzia%C5%82a_przeciwlotniczego_na_froncie_w%C5%82oskim_(2-2352).jpg",
+      "tipo": "epoca",
+      "foco": "40% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-ponte-revere.jpg",
+      "alt": "Steel truss bridge collapsed into the river, with twisted spans in the water and a masonry pier split in half",
+      "legenda": "The bridge between Revere and Ostiglia, over the Po, destroyed by the bombing.",
+      "autor": "Unknown author",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Ponte_di_Revere-Ostiglio_distutto_dai_bombardamenti.jpg",
+      "tipo": "epoca",
+      "foco": "50% 50%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-travessia-po.jpg",
+      "alt": "Color photo of the Po river with a pontoon bridge being crossed by trucks, the steel spans of the old bridge fallen in the water in the background and a jeep among rubble in the foreground",
+      "legenda": "Troops of the British 8th Army cross the Po on a pontoon bridge, beyond Ferrara, on 28 April 1945. In the background, the fallen spans of the old bridge.",
+      "autor": "Imperial War Museums",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:British_Eighth_Army_Troops_Crossing_the_River_Po,_Beyond_Ferrara,_Italy,_28_April_1945_TR2845.jpg",
+      "tipo": "epoca",
+      "ano": "1945",
+      "foco": "50% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-carta-po.jpg",
+      "alt": "U.S. Army map with the relief of the Apennines in shades of red, the front line dashed in blue and blue arrows of advance northward, toward Bologna; the Brazilian division appears in the lower left corner",
+      "legenda": "The dash for the Po Valley: the advance of the American IV and II Corps from 14 to 21 April 1945. The Brazilian division is in the lower left corner of the map.",
+      "autor": "U.S. Army",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:IVCorpsApr45.jpg",
+      "tipo": "carta"
+    }
+  ],
+  "proximo": null
+}

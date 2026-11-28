@@ -1,0 +1,362 @@
+{
+  "num": "E3",
+  "slug": "1a-elo",
+  "batalha": "A 1ª ELO na Itália",
+  "nome_busca": "1ª ELO da FAB na Itália",
+  "relacionados": ["monte-castello", "montese", "barbarigo"],
+  "titulo_video": "FAB 1944: o Piper desarmado que congelava a artilharia alemã",
+  "lugar": "Apeninos, norte da Itália: San Giorgio (Pistoia), Suviana e Porretta Terme",
+  "data": "12 de novembro de 1944 a 29 de abril de 1945",
+  "campanha": "A FAB na Segunda Guerra",
+  "estreia": null,
+  "pergunta": "Para que serve um avião sem arma numa frente de artilharia?",
+  "resumo": "1ª ELO: os Piper desarmados da FAB que fizeram 400 regulações de tiro para a artilharia da FEB na Itália, em 1944 e 1945, sem ter um avião abatido.",
+  "abertura": [
+    "No inverno de 1944 para 1945, nos Apeninos, um avião de tela, madeira e metal, com motor de 65 cv, decolava de Suviana antes do alvorecer. Levava dois homens, um rádio e nenhuma arma. Subia a 3.000 metros, a altitude que os observadores chamavam de segurança, e ficava em média quase duas horas à vista da linha alemã.",
+    "Era um Piper L-4H da 1ª Esquadrilha de Ligação e Observação, a 1ª ELO: a segunda unidade que a Força Aérea Brasileira mandou à Itália, ao lado do grupo de caça, e a menos lembrada das duas. Onze pilotos, dez aviões, nenhuma bomba. O comandante da Força Expedicionária Brasileira escreveu que o voo deles obrigou o inimigo a ficar \"em silêncio e imóvel\". Esta página mostra como uma peça que não captura nada faz isso."
+  ],
+  "numeros": [
+    {
+      "valor": "684 ou 682",
+      "rotulo": "missões de guerra: 684 pelo instituto histórico da Aeronáutica (INCAER) e pelo site da FAB; 682 pelo Museu Aeroespacial e pelo Museu Virtual da FEB",
+      "conf": "DIV"
+    },
+    {
+      "valor": "400",
+      "rotulo": "regulações de tiro para a artilharia, de novembro de 1944 a abril de 1945",
+      "conf": "2+"
+    },
+    {
+      "valor": "0",
+      "rotulo": "aviões da esquadrilha abatidos na Itália",
+      "conf": "2+"
+    },
+    {
+      "valor": "11 e 10",
+      "rotulo": "onze oficiais aviadores e dez aviões Piper L-4H, de 65 cv e sem armamento",
+      "conf": "2+"
+    },
+    {
+      "valor": "1h55",
+      "rotulo": "duração média de uma missão, pelo registro de voo citado por Rui Moreira Lima, segundo o Museu Virtual da FEB",
+      "conf": "1"
+    },
+    {
+      "valor": "3.000 → 2.000 m",
+      "rotulo": "a descida ordenada sobre Monte Castello em 21 de fevereiro de 1945, segundo o observador Elber de Mello Henriques",
+      "conf": "1"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Criação",
+      "valor": "Aviso nº 57, de 20 de julho de 1944, do ministro da Aeronáutica, Salgado Filho",
+      "conf": "2+"
+    },
+    {
+      "item": "Comando",
+      "valor": "Capitão aviador João Affonso Fabrício Belloc, promovido a major durante a campanha; subcomandante, o capitão de artilharia Adhemar Gutierrez Ferreira, do Exército",
+      "conf": "2+",
+      "nota": "O nome do subcomandante vem de uma fonte só, o opúsculo do INCAER"
+    },
+    {
+      "item": "Efetivo",
+      "valor": "11 oficiais aviadores, 1 intendente, 8 sargentos mecânicos de avião, 2 sargentos mecânicos de rádio, 8 soldados auxiliares e 10 aviões",
+      "conf": "2+",
+      "nota": "O Atlas Histórico do Brasil, da FGV, arredonda para cerca de 30 homens"
+    },
+    {
+      "item": "Pilotos e observadores",
+      "valor": "Piloto da FAB na frente, observador do Exército atrás: oficiais de artilharia, que falavam a língua da central de tiro",
+      "conf": "2+"
+    },
+    {
+      "item": "Avião",
+      "valor": "Piper L-4H \"Grasshopper\", versão militar do Cub J-3: motor Continental O-170-3 de 65 cv, dois lugares, estrutura de madeira e metal coberta de tela, trem fixo, rádio e nenhum armamento",
+      "conf": "2+"
+    },
+    {
+      "item": "Velocidade máxima",
+      "valor": "136 km/h ou 121 km/h: os dois números estão no mesmo site, História da FAB, de Rudnei Cunha, em páginas diferentes",
+      "conf": "DIV"
+    },
+    {
+      "item": "Artilharia servida",
+      "valor": "Artilharia Divisionária da FEB, do general Osvaldo Cordeiro de Farias: quatro grupos de obuses, a maioria de 105 mm. O obuseiro de 105 mm M2A1 alcança 11.270 m com granada de 15 kg",
+      "conf": "2+",
+      "nota": "O blog O Resgate dá três grupos de 105 mm e um de 155 mm; o Memorial da FEB fala em quatro grupos, principalmente de 105"
+    },
+    {
+      "item": "Primeira missão de guerra",
+      "valor": "12 de novembro de 1944, de San Giorgio (Pistoia): piloto, 1º tenente aviador João Torres Leite Soares; observador, 1º tenente Oswaldo Mescolin",
+      "conf": "2+",
+      "nota": "O Museu Virtual da FEB grafa o sobrenome do observador como Moscollin"
+    },
+    {
+      "item": "Bases na campanha",
+      "valor": "San Rossore, em Pisa (28 de outubro a 13 de novembro de 1944); San Giorgio, em Pistoia (até 10 de dezembro); Suviana (até 18 de março de 1945); Porretta Terme (até 27 de abril); Montecchio Emilia (até 4 de maio)",
+      "conf": "2+",
+      "nota": "A mudança para Porretta Terme aparece em 18 ou em 19 de março, conforme a fonte"
+    },
+    {
+      "item": "Altitude de trabalho",
+      "valor": "3.000 m, a \"altitude de segurança\"; 2.000 m por ordem do comando da artilharia em Monte Castello. Nenhuma fonte dá uma altitude padrão",
+      "conf": "1",
+      "nota": "Elber de Mello Henriques, observador da esquadrilha, em A FEB doze anos depois (1959), citado pelo opúsculo do INCAER"
+    },
+    {
+      "item": "Missões de guerra",
+      "valor": "684, pelo INCAER e pelo site da FAB; 682, pelo Museu Aeroespacial e pelo Museu Virtual da FEB",
+      "conf": "DIV"
+    },
+    {
+      "item": "Horas de voo na Itália",
+      "valor": "2.388h15 no total, sendo 1.282h50 em missão de guerra, pelo INCAER; 1.654 horas, pelo Museu Aeroespacial. Nenhuma fonte explica a diferença",
+      "conf": "DIV"
+    },
+    {
+      "item": "Regulações de tiro",
+      "valor": "400, em 184 dias de operação pela tabela do INCAER",
+      "conf": "2+",
+      "nota": "O Museu Aeroespacial fala em mais de 400; o texto do próprio INCAER arredonda os dias para quase 200"
+    },
+    {
+      "item": "Perdas",
+      "valor": "Nenhum avião abatido. Dois casos de parada total do motor em voo, por gelo no carburador, sem feridos",
+      "conf": "2+"
+    },
+    {
+      "item": "Última missão de guerra",
+      "valor": "29 de abril de 1945: piloto, aspirante Cornélio Lopes Cançado; observador, 2º tenente Iônio Portela Ferreira Alves",
+      "conf": "2+"
+    },
+    {
+      "item": "Extinção",
+      "valor": "Anunciada em 14 de junho de 1945, no Boletim Interno 73-A, por ordem verbal do comandante da divisão brasileira; oficializada pelo Aviso Ministerial nº 75, de 11 de outubro de 1945",
+      "conf": "2+"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "A posição no tabuleiro: uma artilharia que não vê",
+      "paragrafos": [
+        "A Força Expedicionária Brasileira levou a própria artilharia para a Itália. A Artilharia Divisionária, comandada pelo general Osvaldo Cordeiro de Farias, tinha quatro grupos de obuses, a maioria de 105 mm. O primeiro tiro foi dado em 16 de setembro de 1944, em Monte Bastione, segundo o site Defesa em Foco. O obuseiro de 105 mm M2A1 lança uma granada de 15 kg a até 11.270 metros.",
+        "A onze quilômetros, quem aponta o canhão não vê onde a granada cai. Em terreno plano, um observador no chão enxerga longe. Em montanha, ele enxerga até a crista seguinte, e o que está atrás dela, a estrada, a bateria, o depósito, não existe para a central de tiro. Nos Apeninos, a FEB tinha diante de si uma sequência de alturas ocupadas pelo adversário.",
+        "Artilharia que não vê não corrige o próprio tiro, e gasta munição para errar. O problema do tabuleiro era esse: faltava uma peça que enxergasse por cima das cristas. O general Mascarenhas de Moraes, comandante da FEB, usaria depois exatamente essa imagem para falar da esquadrilha: \"os únicos olhos que a Divisão possuía, além do conjunto de alturas que queríamos conquistar\"."
+      ]
+    },
+    {
+      "titulo": "A peça: um avião de passeio com rádio",
+      "paragrafos": [
+        "A peça que resolveu o problema é das mais modestas da guerra. O Piper L-4H \"Grasshopper\" é a versão militar do Cub J-3, um avião leve civil: estrutura de madeira e metal coberta de tela, trem de pouso fixo, sem flape, motor Continental de 65 cv. A velocidade máxima aparece como 136 km/h numa página e 121 km/h em outra do mesmo site, o História da FAB, de Rudnei Cunha. No Brasil o apelido era teco-teco.",
+        "Dois lugares, um atrás do outro: o piloto e o observador. Nenhuma arma. O equipamento que importava era o rádio, ligado à central de tiro da artilharia.",
+        "A ideia era americana. Em 6 de junho de 1942, o Departamento de Guerra dos Estados Unidos criou a aviação orgânica da artilharia: o avião leve pertencia ao grupo de artilharia, era pilotado por gente da artilharia e falava por rádio FM com o centro de direção de tiro. O Brasil montou a sua versão de outro jeito, com uma esquadrilha da Força Aérea posta ao lado da artilharia do Exército: piloto de uma força, observador da outra."
+      ]
+    },
+    {
+      "titulo": "A esquadrilha: onze pilotos, dez aviões",
+      "paragrafos": [
+        "A 1ª Esquadrilha de Ligação e Observação foi criada pelo Aviso nº 57, de 20 de julho de 1944, do ministro Salgado Filho. O comandante era o capitão aviador João Affonso Fabrício Belloc; o subcomandante, segundo o opúsculo do INCAER, o capitão de artilharia Adhemar Gutierrez Ferreira, do Exército. O efetivo era pequeno: 11 oficiais aviadores, 1 intendente, 8 sargentos mecânicos de avião, 2 sargentos mecânicos de rádio, 8 soldados auxiliares e 10 aviões.",
+        "Entre os pilotos havia sargentos aviadores, remanescentes da Aviação do Exército, escalados para voar como comandantes de aeronave levando um oficial observador no assento de trás. Belloc e Gutierrez pediram ao ministro a promoção desses sargentos a aspirante. Ela foi concedida no mesmo dia, e o próprio Salgado Filho trocou as insígnias. Os observadores eram oficiais de artilharia do Exército.",
+        "O treinamento, no Campo dos Afonsos, foi feito em Fairchild PT-19, por doutrina francesa. O PT-19 tem asa baixa, que tapa a vista do observador: para olhar o chão, é o avião errado. O Piper só foi aprendido na Itália, \"na tentativa e erro, em meio ao combate\". O emblema, um piloto de binóculo montado num canhão alado sobre nuvens, foi desenhado pelo capitão Fortunato Câmara de Oliveira, do Grupo de Caça, a pedido de Belloc, que recusou o emblema americano do Grasshopper. O lema era \"Olho nele!\"; nenhuma fonte explica de onde veio a frase."
+      ]
+    },
+    {
+      "titulo": "A entrada em jogo: do hipódromo à primeira missão",
+      "paragrafos": [
+        "A esquadrilha embarcou no Rio de Janeiro em 22 de setembro de 1944, no transporte General Meigs, com o 2º escalão da FEB. Chegou a Nápoles em 6 de outubro e a Livorno, por navio, no dia 12. De 28 de outubro a 13 de novembro ficou no hipódromo de San Rossore, em Pisa. Os aviões, americanos, foram recebidos em San Giusto. Em 5 de novembro começaram os voos de adaptação, e os aviões foram batizados; o site História da FAB registra nomes como \"Brasil\", \"Bandeirante\", \"Timbiras\" e \"Ceará\".",
+        "A primeira missão de guerra saiu de San Giorgio, em Pistoia, em 12 de novembro de 1944: o 1º tenente aviador João Torres Leite Soares nos comandos, o 1º tenente Oswaldo Mescolin como observador. Doze dias depois, em 24 de novembro, começaram os ataques da FEB a Monte Castello, repelidos naquele ano.",
+        "Em 10 de dezembro a esquadrilha mudou para Suviana. O motivo está nas fontes com um nome técnico, a \"barreira orográfica\" de Pistoia, a parede de montanhas diante da base. A base seguia a artilharia, e continuaria seguindo: Porretta Terme em março de 1945, Montecchio Emilia no fim de abril."
+      ]
+    },
+    {
+      "titulo": "O lance que se repete: como se regulava um tiro",
+      "paragrafos": [
+        "A missão típica tinha quatro passos. O observador localizava o alvo na carta quadriculada e passava as coordenadas pelo rádio à central de tiro do grupo. As primeiras granadas eram fumígenas, para o impacto ser visto do ar. O observador corrigia com quatro palavras: \"longo\", \"curto\", \"direita\", \"esquerda\". Enquadrado o alvo, a bateria inteira atirava, quatro peças.",
+        "Isso é uma regulação de tiro, e a esquadrilha fez 400 delas na Itália. O avião não disparou nenhuma granada; todas passaram por ele. A duração média de uma missão foi de 1h55, pelo registro de voo citado por Rui Moreira Lima, e algumas passaram de três horas.",
+        "O rádio servia também para o que não era tiro. Num dia que as fontes não datam, um P-47 do 1º Grupo de Caça cruzou o céu soltando fumaça preta, e o piloto, Raymundo da Costa Canário, saltou. Do Piper, o observador Elber de Mello Henriques acompanhou o paraquedas e passou a posição ao comando da artilharia, que organizou o resgate. Canário escondeu o paraquedas, esperou, foi recolhido por uma patrulha brasileira e voou no dia seguinte."
+      ]
+    },
+    {
+      "titulo": "O inverno em Suviana e o silêncio do outro lado",
+      "paragrafos": [
+        "No inverno a FEB parou, à espera do degelo. A esquadrilha não: voava todos os dias, de antes do alvorecer até a noite, como registrou Henriques. O frio trouxe um adversário que não atirava. Formava-se gelo no cone do carburador e o motor parava em voo. O remédio era planar até 300 a 600 metros, onde o ar mais quente derretia o gelo, à vista do inimigo. Houve dois casos de parada total: Cançado e Elber num avião, Fleming e Iônio em outro. Ninguém se feriu. Belloc escreveu ao general Cordeiro de Farias que \"nosso avião é frágil e impraticável para atuar nas condições atmosféricas atuais\". Continuaram voando, em cabine sem aquecimento, de pistas precárias, pousando à noite entre latas de material incandescente.",
+        "A ameaça que atirava era a antiaérea alemã de 88 mm. Nenhum avião da 1ª ELO foi abatido. O historiador da própria FAB, Daniel Evangelho Gonçalves, descreve assim o cálculo do outro lado: os alemães \"tinham de pensar várias vezes antes de tentar derrubar um teco-teco\", porque, se errassem o primeiro tiro, bastava uma ordem curta pelo rádio para começar a caça ao canhão que tinha revelado a posição. É prosa de historiador, não documento, mas descreve o mecanismo.",
+        "O mesmo mecanismo está registrado dos dois lados do Atlântico. Mascarenhas de Moraes, em A FEB pelo seu comandante, na citação do INCAER: o \"voo desassombrado\" daqueles aviões \"obrigou continuamente o inimigo a se manter em silêncio e imóvel, receoso do tiro certeiro de nossa Artilharia\". E o historiador americano Edgar F. Raines Jr., resumido pelo site War on the Rocks: as baterias alemãs aprenderam a segurar o fogo para que o clarão das bocas não atraísse granadas dirigidas pelos Cub."
+      ]
+    },
+    {
+      "titulo": "Monte Castello, Montese e a conta",
+      "paragrafos": [
+        "Em 21 de fevereiro de 1945, a FEB tomou Monte Castello em doze horas de combate, ao lado da 10ª Divisão de Montanha americana. Henriques, que era observador, conta que naquele dia os pilotos receberam ordem direta do comando da artilharia para sair da altitude de segurança, de 3.000 para 2.000 metros, e apoiar melhor a infantaria presa nas encostas. A ordem, cumprida sob o que ele chama de tremenda reação antiaérea, permitiu \"a identificação e consequente neutralização até de morteiros inimigos\".",
+        "A peça também tinha limite. Na tomada de Montese, em abril, o nevoeiro e as correntes de ar impediram os aviões de cobrir o ataque; a linha do tempo da esquadrilha anota o dia 15, e a batalha foi de 14 a 17 de abril. Montese custou 426 baixas à FEB em quatro dias. Nenhuma fonte liga uma coisa à outra, e esta página também não: fica o registro de que, naquela batalha, a artilharia trabalhou sem os olhos. Em 29 de abril, dia em que a 148ª Divisão alemã se rendeu em Fornovo di Taro, a esquadrilha voou a última missão de guerra, com Cornélio Lopes Cançado e Iônio Portela Ferreira Alves; o Defesa em Foco põe no mesmo dia, à 1h45, o último tiro da artilharia brasileira.",
+        "A conta final tem duas versões: 684 missões de guerra e 2.388h15 de voo na Itália, pelo INCAER; 682 missões e 1.654 horas, pelo Museu Aeroespacial. Média de 63 missões por piloto, com 70 para os que mais voaram. Quem passou de 35 missões sobre território inimigo recebeu a Air Medal americana das mãos do general Lucian Truscott. O relatório de Cordeiro de Farias, citado pelo INCAER, registra eficiência de 85%. Depois do fim da campanha, em 2 de maio, a esquadrilha fez o correio da FEB na ocupação, e sua extinção foi anunciada em 14 de junho de 1945."
+      ]
+    }
+  ],
+  "veredito": [
+    "A resposta está no valor relativo das peças. O Piper não capturava nada e, sozinho, não ameaçava nada. Mas mudava o valor de todas as peças do lado dele: com um observador a 3.000 metros e um rádio, quatro grupos de obuses que atiravam a onze quilômetros sem ver passaram a ver onde a granada caía e a corrigir o tiro seguinte.",
+    "E mudava o comportamento do outro lado. Uma bateria que atira mostra o clarão; com o avião em cima, mostrar o clarão era receber a resposta. O resultado, nas palavras do comandante da FEB, foi um inimigo \"em silêncio e imóvel\", e nenhum avião da esquadrilha abatido em mais de 680 missões de guerra.",
+    "O que a tese não diz é que o avião ganhou a batalha. Monte Castello caiu com infantaria na encosta e artilharia atrás; o avião disse à artilharia onde atirar. Em Montese ele não voou, e a cidade foi tomada do mesmo jeito. O correspondente Rubem Braga, que voou uma missão com a esquadrilha, escreveu no Diário Carioca sobre aquele avião modesto; o trecho que o INCAER reproduz começa por \"obscuro e quase esquecido do noticiário\" e o trata como um instrumento da derrota alemã. É a medida certa: um instrumento, que fazia os outros acertarem."
+  ],
+  "mitos": [
+    {
+      "circula": "A FAB na Itália foi o Senta a Pua, e só.",
+      "registro": "A Força Aérea Brasileira mandou duas unidades à Itália: o 1º Grupo de Aviação de Caça, com os P-47, e a 1ª Esquadrilha de Ligação e Observação, com dez Piper L-4H desarmados, que voou junto da FEB de novembro de 1944 a abril de 1945."
+    },
+    {
+      "circula": "Sem os aviões de observação, Montese custou caro: foi por isso que a FEB teve 426 baixas.",
+      "registro": "As fontes registram que o nevoeiro e as correntes de ar impediram os aviões de cobrir a tomada de Montese. Nenhuma delas afirma que isso causou as baixas. O que se sabe é que as duas coisas aconteceram na mesma batalha."
+    },
+    {
+      "circula": "A 1ª ELO voou 684 missões e 2.388 horas na Itália.",
+      "registro": "Esses são os números do INCAER. O Museu Aeroespacial registra 682 missões e 1.654 horas, e nenhuma fonte explica a diferença. O que as duas versões sustentam é mais de 680 missões de guerra, mais de 1.600 horas de voo e 400 regulações de tiro."
+    },
+    {
+      "circula": "A esquadrilha superou unidades americanas, inglesas e alemãs em horas de voo e número de missões, e a artilharia da FEB era a mais precisa do V Exército.",
+      "registro": "A primeira afirmação é de um único autor, o historiador da FAB Daniel Evangelho Gonçalves, sem confirmação independente. A segunda aparece no site História da FAB; um trabalho do Centro de Instrução de Aviação do Exército fala, com mais cautela, em \"uma das mais precisas entre os aliados\". Nenhuma das duas está demonstrada com números comparados."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "O que foi a 1ª ELO?",
+      "r": "A 1ª Esquadrilha de Ligação e Observação foi a unidade da FAB criada em 20 de julho de 1944 para observar para a artilharia da FEB na Itália. Tinha 11 oficiais aviadores e 10 aviões Piper L-4H, e os observadores eram oficiais de artilharia do Exército."
+    },
+    {
+      "p": "Qual avião a 1ª ELO usava na Itália?",
+      "r": "O Piper L-4H \"Grasshopper\", versão militar do Cub J-3, apelidado de teco-teco: motor de 65 cv, dois lugares, estrutura coberta de tela, um rádio e nenhum armamento."
+    },
+    {
+      "p": "Quantas missões a 1ª ELO voou na Segunda Guerra?",
+      "r": "As fontes divergem: 684 missões de guerra, pelo INCAER e pelo site da FAB, ou 682, pelo Museu Aeroespacial e pelo Museu Virtual da FEB. As regulações de tiro foram 400."
+    },
+    {
+      "p": "Algum avião da 1ª ELO foi abatido?",
+      "r": "Não. Nenhum avião da esquadrilha foi abatido na Itália. Houve dois casos de parada total do motor em voo, por gelo no carburador, sem feridos."
+    },
+    {
+      "p": "Para que servia um avião sem arma na artilharia?",
+      "r": "Para ver onde a granada caía. O observador passava as coordenadas do alvo pelo rádio e corrigia o tiro até enquadrá-lo. Com o avião no ar, a bateria inimiga que atirasse revelava a posição; segundo o comandante da FEB, isso manteve o inimigo \"em silêncio e imóvel\"."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Daniel Evangelho Gonçalves, Olho nele! Esquadrilhas de Ligação e Observação: vigília constante em defesa da Pátria, Instituto Histórico-Cultural da Aeronáutica (INCAER), 2016. Cita F. Vasques Vilanova, Com a 1ª ELO na Itália (1991); Elber de Mello Henriques, A FEB doze anos depois (1959); Mascarenhas de Moraes, A FEB pelo seu comandante (ed. 1960); e o relatório do general Cordeiro de Farias.",
+      "url": "https://www2.fab.mil.br/incaer/images/eventgallery/instituto/Opusculos/Textos/opusculo_Olho_Nele.pdf"
+    },
+    {
+      "texto": "Daniel Evangelho Gonçalves, \"Olho nele\": a 1ª ELO nos céus da Itália, revista Ideias em Destaque nº 55, INCAER, 2020.",
+      "url": null
+    },
+    {
+      "texto": "Daniela Alves Ferreira, Os olhos do céu: a atuação da 1ª ELO na Segunda Guerra Mundial, Centro de Instrução de Aviação do Exército, 2023.",
+      "url": null
+    },
+    {
+      "texto": "A ELO — Museu Virtual da FEB (Exército Brasileiro)",
+      "url": "https://museuvirtualdafeb.eb.mil.br/a-elo/"
+    },
+    {
+      "texto": "A 1ª Esquadrilha de Ligação e Observação na Campanha da Itália (1944–1945) — História da FAB, de Rudnei Cunha",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2021/01/07/a-1a-esquadrilha-de-ligacao-e-observacao-na-campanha-da-italia-1944-1945/"
+    },
+    {
+      "texto": "Piper L-4H Cub — História da FAB, de Rudnei Cunha",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2021/02/02/piper-l-4h-cub/"
+    },
+    {
+      "texto": "Dia da Aviação de Reconhecimento da FAB — Museu Aeroespacial (MUSAL)",
+      "url": "https://www2.fab.mil.br/musal/index.php/curiosidades-historicas-item-de-menu/790-dia-da-aviacao-de-reconhecimento-da-fab-2"
+    },
+    {
+      "texto": "Atlas Histórico do Brasil, FGV — verbete sobre a 1ª ELO",
+      "url": "https://atlas.fgv.br/verbete/8823"
+    },
+    {
+      "texto": "When the Piper Cub roamed the battlefield — War on the Rocks, 2017, resumindo Edgar F. Raines Jr., Eyes of Artillery (U.S. Army Center of Military History, 2000)",
+      "url": "https://warontherocks.com/2017/12/when-the-piper-cub-roamed-the-battlefield/"
+    },
+    {
+      "texto": "FEB: há 80 anos a artilharia brasileira encerrava sua campanha na Itália — Defesa em Foco",
+      "url": "https://www.defesaemfoco.com.br/feb-ha-80-anos-a-artilharia-brasileira-encerrava-sua-campanha-na-italia/"
+    },
+    {
+      "texto": "Artilharia Expedicionária — Memorial da FEB; e Artilharia Divisionária da FEB — blog O Resgate FEB",
+      "url": "https://memorialdafeb.com/2024/07/12/artilharia-expedicionaria/"
+    },
+    {
+      "texto": "M101 howitzer — Wikipédia em inglês",
+      "url": "https://en.wikipedia.org/wiki/M101_howitzer"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E3-1a-elo-capa.jpg",
+      "alt": "Avião leve de asa alta, com estrela americana e as letras GF na fuselagem, voa rente a um campo arado; ao fundo, uma casa de fazenda de pedra, estradas de terra e oliveiras",
+      "legenda": "Um Cub em voo rasante de patrulha na Itália, em 1º de maio de 1944. O avião é de uma seção aérea da artilharia americana, não da 1ª ELO; é da mesma família de aviões que a esquadrilha brasileira recebeu meses depois.",
+      "autor": "U.S. Army Signal Corps",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:SC_190478-S_-_A_Cub_plane_hedgehopping_on_a_routine_patrol_flight._1_May,_1944,_Italy._(49621725308).jpg",
+      "tipo": "epoca",
+      "ano": "1944",
+      "foco": "70% 75%"
+    },
+    {
+      "arquivo": "E3-1a-elo-artilharia-feb.jpg",
+      "alt": "Soldados brasileiros de capacete preparam granadas de artilharia enfileiradas no chão; ao fundo, à esquerda, a roda e o reparo de um obuseiro",
+      "legenda": "Artilheiros da FEB preparam a munição na Linha Gótica, em 1944. Era para essas peças que os Piper observavam.",
+      "autor": "U.S. Army Signal Corps",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Brazilian_Artillery,_Gothic_Line_WWII.jpg",
+      "tipo": "epoca",
+      "ano": "1944"
+    },
+    {
+      "arquivo": "E3-1a-elo-central-de-tiro.jpg",
+      "alt": "Numa sala de paredes caiadas, um militar debruçado sobre uma prancheta trabalha numa carta, sob transferidores pendurados na parede; à direita, outro, sentado, fala ao telefone e anota",
+      "legenda": "A outra ponta do rádio: a central de tiro de um grupo de artilharia americano, o 937º, na área de Sessa, Itália, em 5 de maio de 1944. Um homem na carta quadriculada, outro no telefone.",
+      "autor": "U.S. Army Signal Corps",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:SC_190479-S.jpg",
+      "tipo": "epoca",
+      "ano": "1944",
+      "foco": "50% 40%"
+    },
+    {
+      "arquivo": "E3-1a-elo-carta-belvedere.jpg",
+      "alt": "Trecho de carta topográfica quadriculada com dezenas de símbolos vermelhos de posições inimigas ao longo de uma crista, a localidade de Gaggio Montano e um quadro de título em inglês e português com a palavra Secreto",
+      "legenda": "Trecho da \"Carta com o dispositivo de defesa do inimigo nº 6\", do IV Corpo americano, de 19 de fevereiro de 1945, com título em inglês e português: as posições alemãs na área de Monte Castello, dois dias antes do ataque. Em vermelho, o que veio de fotografias aéreas.",
+      "autor": "U.S. Army (10th Mountain Division) — Denver Public Library / DPLA",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Enemy_defence_overprint_no._6_-_DPLA_-_399f49db31a63e676d8960085fbc007b.jpg",
+      "tipo": "carta",
+      "ano": "1945"
+    },
+    {
+      "arquivo": "E3-1a-elo-generais.jpg",
+      "alt": "Três generais brasileiros de túnica e bibico, em pé, lado a lado, num campo; atrás deles, soldados e uma bandeira",
+      "legenda": "O general Mascarenhas de Moraes, comandante da FEB, ao centro, entre os generais Zenóbio da Costa e Cordeiro de Farias, este o comandante da Artilharia Divisionária.",
+      "autor": "Exército Brasileiro",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Brazilian_Generals.jpg",
+      "tipo": "epoca"
+    },
+    {
+      "arquivo": "E3-1a-elo-truscott.jpg",
+      "alt": "Um general americano de quepe e jaqueta de couro prende uma condecoração no peito de um militar brasileiro de capacete e óculos, com o distintivo Brasil no ombro",
+      "legenda": "O general Lucian Truscott condecora um militar brasileiro na Itália, em 19 de maio de 1945. Foi Truscott quem entregou a Air Medal aos homens da esquadrilha com mais de 35 missões; a foto não identifica o condecorado.",
+      "autor": "Agência Nacional — Arquivo Nacional",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Soldados_da_Força_Expedicionária_Brasileira_na_Itália_(11).jpg",
+      "tipo": "epoca",
+      "ano": "1945"
+    }
+  ],
+  "proximo": "senta-a-pua"
+}

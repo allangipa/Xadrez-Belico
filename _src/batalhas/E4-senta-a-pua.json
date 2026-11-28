@@ -1,0 +1,367 @@
+{
+  "num": "E4",
+  "slug": "senta-a-pua",
+  "batalha": "Senta a Pua",
+  "relacionados": [
+    "monte-castello",
+    "montese",
+    "fornovo-di-taro"
+  ],
+  "titulo_video": "Senta a Pua: para que serve um caça num céu sem inimigo?",
+  "lugar": "Tarquinia e Pisa (bases); norte da Itália e vale do Pó",
+  "data": "Outubro de 1944 a maio de 1945",
+  "campanha": "A FAB na Segunda Guerra",
+  "estreia": null,
+  "pergunta": "Para que serve um caça num céu onde o inimigo já não voa?",
+  "resumo": "Senta a Pua: o 1º Grupo de Aviação de Caça voou 445 missões na Itália em P-47, num céu quase sem caça inimigo. Quem o derrubava era a antiaérea.",
+  "abertura": [
+    "Em outubro de 1944, o 1º Grupo de Aviação de Caça da Força Aérea Brasileira desembarcou na Itália com caças P-47 Thunderbolt e pilotos que tinham começado o treino em missões de defesa aérea. Chegou no momento em que a disputa pelo céu italiano acabava: depois de novembro daquele ano, segundo a revista da força aérea americana, não houve oposição aérea significativa.",
+    "O grupo voou 445 missões até o fim da guerra, e nenhuma das perdas brasileiras é atribuída a caça inimigo. Quem derrubou 16 pilotos foi a antiaérea. Esta página trata do que um caça faz quando o céu já é dele, de quanto isso custou a uma unidade que quase não recebia reposição, e do que o número mais repetido da FAB na guerra, os \"5% e 85%\", diz de fato."
+  ],
+  "numeros": [
+    {
+      "valor": "445",
+      "rotulo": "missões de guerra, em 2.546 surtidas ofensivas e 5.465 horas de voo",
+      "conf": "2+"
+    },
+    {
+      "valor": "16",
+      "rotulo": "pilotos abatidos em missão de combate, todos pela antiaérea; 5 morreram",
+      "conf": "2+"
+    },
+    {
+      "valor": "22",
+      "rotulo": "pilotos restavam em abril de 1945, metade do efetivo original, segundo o site História da FAB",
+      "conf": "1"
+    },
+    {
+      "valor": "44",
+      "rotulo": "surtidas em 11 missões no dia 22 de abril de 1945, voadas por 22 pilotos",
+      "conf": "2+"
+    },
+    {
+      "valor": "5% e 85%",
+      "rotulo": "das surtidas do comando e do crédito por depósitos de munição, de 6 a 29 de abril de 1945: \"danificados\" na versão mais próxima do documento, \"destruídos\" na que circula",
+      "conf": "DIV"
+    },
+    {
+      "valor": "99 ou 100",
+      "rotulo": "missões de Alberto Martins Torres, o piloto que mais voou: 99 pelo site História da FAB, 100 pela Agência Senado",
+      "conf": "DIV"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Período",
+      "valor": "Desembarque em Livorno em 6 de outubro de 1944; primeiros voos de combate em 31 de outubro, em esquadrilhas mistas com americanos; missões próprias a partir de 11 de novembro de 1944; em operação até o fim da guerra na Itália, em maio de 1945",
+      "conf": "2+"
+    },
+    {
+      "item": "Unidade e comando",
+      "valor": "1º Grupo de Aviação de Caça da FAB, criado pelo Decreto 6.123, de 18 de dezembro de 1943. Comandante: tenente-coronel aviador Nero Moura. Todos voluntários",
+      "conf": "2+"
+    },
+    {
+      "item": "Subordinação",
+      "valor": "Quarto esquadrão do 350th Fighter Group americano, da 12ª Força Aérea, sob o XXII Tactical Air Command. Indicativo de rádio: Jambock",
+      "conf": "2+",
+      "nota": "Na organização americana, o \"Grupo\" brasileiro era um esquadrão: os arquivos americanos o chamam de 1st Brazilian Fighter Squadron"
+    },
+    {
+      "item": "Bases",
+      "valor": "Tarquinia, a primeira; depois Pisa, de onde o grupo voava no inverno e na ofensiva de abril de 1945",
+      "conf": "2+"
+    },
+    {
+      "item": "Avião",
+      "valor": "Republic P-47D Thunderbolt: oito metralhadoras .50, motor radial Pratt & Whitney R-2800 de 2.000 cv, peso máximo de 7.938 kg, até 2.500 libras de bombas e até dez foguetes de 5 polegadas",
+      "conf": "2+"
+    },
+    {
+      "item": "Pilotos",
+      "valor": "48 fizeram missão de guerra, pelo museu da força aérea americana; 43 no embarque, de um efetivo de 350 homens, pelo coronel Sandro Bernardon e pelo site História da FAB; a sinopse de um documentário de 1999 fala em 49",
+      "conf": "DIV"
+    },
+    {
+      "item": "Missão",
+      "valor": "Interdição e reconhecimento armado em apoio ao V Exército americano, ao qual a FEB estava subordinada",
+      "conf": "1",
+      "nota": "Segundo o coronel Sandro Bernardon, da FAB, em texto publicado pela 12ª Força Aérea americana em 2020"
+    },
+    {
+      "item": "Oposição aérea",
+      "valor": "Nenhuma significativa depois de novembro de 1944; os alvos vitais eram defendidos por concentrações fora do comum de canhões antiaéreos",
+      "conf": "1",
+      "nota": "John L. Frisbee, na Air Force Magazine, 1987. A aviação da república fascista italiana ainda interceptou até 19 de abril de 1945, segundo a Wikipédia em inglês"
+    },
+    {
+      "item": "Esforço",
+      "valor": "445 missões, 2.546 surtidas ofensivas e 5.465 horas de voo em operação de guerra",
+      "conf": "2+",
+      "nota": "Tabela do livro do brigadeiro Lavenère-Wanderley (2002, p. 35); algumas fontes arredondam as surtidas para 2.550"
+    },
+    {
+      "item": "Armamento lançado",
+      "valor": "4.442 bombas, cerca de 1.010 toneladas, das quais 4.180 de 500 libras; 850 foguetes; 1.180.200 tiros de metralhadora .50",
+      "conf": "1",
+      "nota": "Tabela de Lavenère-Wanderley, citada pela Wikipédia em inglês"
+    },
+    {
+      "item": "Resultados creditados",
+      "valor": "1.304 viaturas destruídas e 686 danificadas; 250 vagões e 25 pontes destruídos; 13 locomotivas destruídas e 92 danificadas",
+      "conf": "1",
+      "nota": "Tabela de Lavenère-Wanderley. O museu da força aérea americana repete \"mais de 1.300 viaturas, 250 vagões e 25 pontes\", mas a origem é a mesma tabela"
+    },
+    {
+      "item": "Perdas em combate",
+      "valor": "16 pilotos abatidos em missão de combate, todos pela antiaérea; 5 mortos",
+      "conf": "2+",
+      "nota": "O site História da FAB detalha os outros onze: 5 presos e 6 evadidos. A Wikipédia em inglês, no artigo do P-47, fala em 15 aviões perdidos para a antiaérea"
+    },
+    {
+      "item": "Mortos fora de combate",
+      "valor": "4 em treinamento, pelo site História da FAB; 3 em acidente, pela Wikipédia",
+      "conf": "DIV"
+    },
+    {
+      "item": "Reposição",
+      "valor": "O grupo praticamente não recebia pilotos novos; em abril de 1945 restavam 22, e naquele mês chegaram dois",
+      "conf": "1",
+      "nota": "Site História da FAB (2025). O boletim da história do 350th Fighter Group, citado por Bernardon, registra que os brasileiros tinham poucas reposições em comparação com os esquadrões americanos"
+    },
+    {
+      "item": "22 de abril de 1945",
+      "valor": "22 pilotos, 11 missões, 44 surtidas. É o Dia da Aviação de Caça no Brasil",
+      "conf": "2+",
+      "nota": "Os alvos, segundo Bernardon: pontes, barcaças e viaturas na região de San Benedetto Po"
+    },
+    {
+      "item": "Reconhecimento",
+      "valor": "Presidential Unit Citation dos Estados Unidos, em 1986, pelo 22 de abril de 1945. O dia da entrega varia conforme a fonte: 22 de abril, 26 de abril ou 22 de maio de 1986",
+      "conf": "DIV",
+      "nota": "Só três unidades estrangeiras a receberam: o grupo brasileiro e os esquadrões 2 e 13 da força aérea australiana"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "O tabuleiro: um céu já ganho",
+      "paragrafos": [
+        "No fim de 1944, a frente italiana parou nas montanhas: os Apeninos, a Linha Gótica, o inverno. Atrás da linha alemã, ao norte, fica o vale do Pó, plano e cortado por um rio largo. Era por ali que passava o que o exército alemão na Itália consumia, de trem e de caminhão, atravessando pontes.",
+        "No ar, a disputa tinha acabado. John L. Frisbee, na Air Force Magazine, resumiu anos depois: não houve oposição aérea significativa depois de novembro de 1944. A primeira missão brasileira é de 31 de outubro, e as missões próprias do grupo, de 11 de novembro. A peça chega ao tabuleiro exatamente quando a peça igual a ela sai do jogo.",
+        "O adversário não desistiu do céu; mudou de arma. O mesmo Frisbee registra que os alemães defendiam todos os alvos vitais com concentrações fora do comum de canhões antiaéreos. A pergunta desta página nasce aí: um caça é feito para combater outro caça, e nesse tabuleiro o outro caça quase não aparece."
+      ]
+    },
+    {
+      "titulo": "A peça: um caça de sete toneladas",
+      "paragrafos": [
+        "O avião era o Republic P-47D Thunderbolt, que os americanos chamavam de Jug. Para um caça, é enorme: 7.938 kg de peso máximo, um motor radial Pratt & Whitney R-2800 de 18 cilindros e 2.000 cv, oito metralhadoras .50 nas asas, com 425 tiros cada uma.",
+        "Foi pensado como caça de escolta de grande altitude. Duas características o levaram para outro trabalho. O motor radial é refrigerado a ar e aguenta dano melhor que um motor de refrigeração líquida; e a estrutura, grande, absorve tiro e traz o piloto de volta. No fim da guerra, o P-47 tinha virado caça-bombardeiro.",
+        "O uso que o grupo brasileiro fez dele está na conta do armamento: das 4.442 bombas lançadas, 4.180 eram de 500 libras, cerca de 227 kg cada, segundo a tabela do brigadeiro Lavenère-Wanderley. Somam-se 850 foguetes e mais de 1,1 milhão de tiros de metralhadora. É a conta de um avião que passou a guerra atirando para baixo."
+      ]
+    },
+    {
+      "titulo": "O grupo: treinado para outra guerra",
+      "paragrafos": [
+        "O 1º Grupo de Aviação de Caça foi criado por decreto em 18 de dezembro de 1943, com o tenente-coronel aviador Nero Moura no comando e só voluntários nas fileiras. O treino foi nos Estados Unidos e no Panamá. No Panamá, os brasileiros voaram P-40 em missões de defesa aérea do Canal, isto é, de interceptação. Só em junho de 1944 passaram para o P-47.",
+        "Em 6 de outubro de 1944 o grupo desembarcou em Livorno e foi para Tarquinia, a primeira base; mais tarde operaria de Pisa. Na organização americana, virou o quarto esquadrão do 350th Fighter Group, da 12ª Força Aérea, sob o XXII Tactical Air Command, com o indicativo de rádio Jambock. As missões eram de interdição e reconhecimento armado em apoio ao V Exército americano, o mesmo ao qual a FEB estava subordinada, segundo o coronel Sandro Bernardon.",
+        "O emblema é um avestruz, desenhado por um dos pilotos. O lema, \"Senta a Pua!\", é atribuído ao tenente Rui Moreira Lima, que o teria trazido de uma expressão popular; no rádio, quem avistava o alvo ouvia a frase como ordem de atacar. A origem da expressão tem mais de uma versão: o museu da força aérea americana a traduz por uma imagem de briga de galo."
+      ]
+    },
+    {
+      "titulo": "O que a antiaérea cobra",
+      "paragrafos": [
+        "A primeira lição veio entre as missões mistas e as missões próprias. Em 6 de novembro de 1944, o tenente John Richardson Cordeiro e Silva foi derrubado pela antiaérea perto de Livergnano, nos Apeninos. Foi o primeiro piloto brasileiro morto em combate; a cidade de Pianoro o homenageou. O que derrubou o primeiro piloto do grupo não foi um caça, foi o chão, e seria assim até o fim.",
+        "O inverno cobrou caro. O grupo se dividia em quatro esquadrilhas com nome de cor: vermelha, amarela, azul e verde. Em fevereiro de 1945 a amarela foi dissolvida, com seis dos seus onze pilotos mortos ou feridos, segundo a Wikipédia em inglês. Em 4 de fevereiro, dois aviões caíram na mesma missão. O capitão Joel Miranda foi abatido perto de Castelfranco Veneto. O tenente Danilo Moura, derrubado atrás da linha alemã, andou 386 km em 24 dias, com ajuda de guerrilheiros italianos, até as linhas aliadas, e chegou com 19 kg a menos.",
+        "No fim, a conta foi de 16 pilotos abatidos em missão de combate, cinco deles mortos. O site História da FAB detalha os outros onze: cinco presos e seis que escaparam. Nenhuma das fontes consultadas atribui uma única perda brasileira a caça inimigo. Um dos cinco mortos foi o tenente Luiz Lopes Dornelles, atingido pela antiaérea em 26 de abril de 1945 quando metralhava o pátio ferroviário de Alessandria. Faltavam seis dias para a rendição alemã na Itália entrar em vigor."
+      ]
+    },
+    {
+      "titulo": "A resposta do outro lado: viver à noite",
+      "paragrafos": [
+        "A resposta à pergunta desta página foi escrita pelo comandante alemão na Itália. Em 10 de maio de 1945, depois da rendição, o general Heinrich von Vietinghoff deu uma declaração à inteligência das forças aéreas aliadas do Mediterrâneo. Nela, diz que o uso incessante dos caças-bombardeiros conseguiu paralisar todo o movimento durante o dia, e que até os tanques só podiam se deslocar à noite.",
+        "É isso que um caça faz num céu sem caça inimigo: deixa de disputar o céu e passa a tomar do adversário o dia. O que se move com luz vira alvo, e um exército inteiro passa a viver no escuro. A única resposta possível vem do chão, em canhões postos junto de cada ponte, estação e depósito. É a outra metade da frase de Frisbee, e é o que explica as perdas brasileiras.",
+        "Duas ressalvas. Vietinghoff fala de todos os caças-bombardeiros aliados, que eram centenas; os brasileiros eram um esquadrão de um grupo americano, e a frase descreve o efeito da peça, não o mérito de uma unidade. E o céu não estava vazio. A aviação da república fascista italiana voou caças Bf 109 até abril de 1945, com a última interceptação em 19 de abril, segundo a Wikipédia em inglês; em 2 de abril, enfrentou sobre Ghedi os P-47 de outro esquadrão do mesmo 350th Fighter Group, com resultado que muda conforme o lado: 14 Bf 109 perdidos, na versão italiana, ou 6 abatidos, na de um veterano americano. E em 24 e 25 de abril o tenente americano Raymond Knight, do mesmo grupo, destruiu aviões alemães no chão em Ghedi e Bergamo. A aviação inimiga existia, pouca e escondida em aeródromo."
+      ]
+    },
+    {
+      "titulo": "A peça sem reserva e o 22 de abril",
+      "paragrafos": [
+        "O grupo brasileiro tinha um problema que os esquadrões americanos ao lado não tinham: quase não recebia pilotos novos. O boletim da história do 350th Fighter Group, citado por Bernardon, registra que os brasileiros tinham poucas reposições em comparação com os esquadrões americanos e que, apesar da desvantagem, nunca se queixaram de cansaço. Segundo o site História da FAB, em abril de 1945 restavam 22 pilotos, metade do efetivo original, e naquele mês chegaram dois.",
+        "Quem ficou voou mais. Pela mesma fonte, 28 pilotos passaram de 35 missões e havia piloto voando duas ou mais vezes por dia. O que mais voou foi Alberto Martins Torres: 99 missões pelo História da FAB, 100 pela Agência Senado. É o mesmo homem que, como aspirante, estava a bordo do Catalina da FAB que lançou as últimas cargas sobre o submarino alemão U-199, ao largo do Rio de Janeiro, em 31 de julho de 1943.",
+        "Em abril de 1945 começou a ofensiva final na Itália: o 8º Exército britânico atacou a partir do dia 9, e o V Exército americano em meados do mês (14 de abril pela Wikipédia em inglês, 16 no texto de Bernardon). A frente cedeu e o exército alemão recuou para o Pó. Um exército em retirada não pode esperar a noite. Em 22 de abril, segundo Bernardon, as esquadrilhas brasileiras decolaram de cinco em cinco minutos a partir das 8h30, contra pontes, barcaças e viaturas na região de San Benedetto Po. Foram 11 missões e 44 surtidas, voadas por 22 pilotos: o mesmo número que, pelo História da FAB, era o efetivo do grupo naquele mês, o que dá duas saídas por piloto em média. Dois P-47 voltaram avariados pela antiaérea, e um piloto foi derrubado e capturado. É por esse dia que o Brasil comemora o Dia da Aviação de Caça."
+      ]
+    },
+    {
+      "titulo": "O rio e a conta",
+      "paragrafos": [
+        "O Pó é largo demais para se atravessar sem ponte ou balsa, e as pontes eram alvo de bombardeiros médios e de caças-bombardeiros desde janeiro, segundo a história da força aérea americana. Vietinghoff escreveu sobre o resultado: a destruição de quase todas as balsas e pontes tornou impossível uma retirada ordenada pelo Pó, e as travessias do Reno e do Pó foram influenciadas de forma decisiva pelo emprego das forças aéreas aliadas. Foi ao sul desse rio que, em 29 de abril, em Fornovo di Taro, uma divisão alemã inteira se rendeu à FEB. Nenhuma fonte diz que ela se rendeu por causa da aviação; o que se pode dizer é que as pontes daquele rio eram alvo do grupo, e de todos os outros.",
+        "A conta do grupo inteiro, pela tabela de Lavenère-Wanderley: 445 missões, 2.546 surtidas ofensivas, 5.465 horas de voo de guerra, 1.304 viaturas, 250 vagões e 25 pontes destruídos. O museu da força aérea americana repete os três últimos números, mas tirados da mesma tabela.",
+        "E há o número famoso. Na forma que circula, o grupo teria feito 5% das missões aliadas e destruído 85% dos depósitos de munição alemães. As versões mais próximas do documento dizem outra coisa. Entre 6 e 29 de abril de 1945, o grupo voou 5% das surtidas táticas do XXII Tactical Air Command, e a ele foram creditados 85% dos depósitos de munição e 36% dos depósitos de combustível que o comando registrou como danificados, além de 28% das pontes destruídas. É uma conta de crédito, de 24 dias, dentro de um comando e não de todos os aliados, e aparece ligada à recomendação de 17 de maio de 1945 em que o coronel Ariel W. Nielsen, comandante do 350th Fighter Group, pedia uma condecoração para o grupo. Nenhuma das fontes que a repetem dá o número de arquivo do documento original."
+      ]
+    }
+  ],
+  "veredito": [
+    "Um céu ganho não é o fim do jogo: é uma casa livre, e a peça que ocupa uma casa livre ataca o que está atrás dela. O caça brasileiro começou o treino aprendendo a interceptar, e esse combate quase não aconteceu. No lugar dele, o P-47 fez o trabalho que o comandante alemão descreveu depois da rendição: tirou do adversário o dia, as pontes e a retirada em ordem. Deu certo porque a peça servia para isso, com um motor e uma estrutura que aguentavam tiro, e porque não havia mais ninguém no ar para impedir.",
+    "O preço saiu de onde o adversário ainda podia cobrar. Todas as perdas brasileiras em combate vieram da antiaérea, e caíram sobre uma unidade sem reserva: em abril, o mês de maior esforço, o grupo voava com metade dos pilotos com que tinha começado. O 22 de abril é menos a história de um dia de sorte que a de uma peça usada até o limite.",
+    "O número famoso resiste melhor na forma estreita do que na larga. \"Destruiu 85% dos paióis alemães\" é mais do que as fontes sustentam. O que elas sustentam é que, em 24 dias de abril, na conta de quem o comandava, o esquadrão brasileiro pesou muito mais do que o seu tamanho. E há um eco entre duas peças brasileiras do mesmo céu: o comandante da FEB escreveu que o avião de observação desarmado obrigava a artilharia inimiga a ficar em silêncio e imóvel; o comandante alemão escreveu que os caças-bombardeiros paralisaram todo o movimento durante o dia. Uma congelava a linha de frente; a outra, a retaguarda."
+  ],
+  "mitos": [
+    {
+      "circula": "O Senta a Pua fez 5% das missões aliadas e destruiu 85% dos depósitos de munição alemães.",
+      "registro": "O período é curto, de 6 a 29 de abril de 1945, e a base é um comando, o XXII Tactical Air Command, não todos os aliados. O grupo voou 5% das surtidas táticas desse comando e recebeu o crédito por 85% dos depósitos de munição que ele registrou como danificados, palavra que a própria FAB usa. \"Destruídos\" é arredondamento a favor, e o documento original não é citado com número de arquivo por nenhuma das fontes."
+    },
+    {
+      "circula": "Os pilotos brasileiros foram à Itália combater a Luftwaffe no ar.",
+      "registro": "Nenhuma das fontes consultadas registra vitória brasileira em combate aéreo, nem perda brasileira para caça inimigo. A tabela de Lavenère-Wanderley traz \"aviões: 2 destruídos, 9 danificados\", sem dizer se no ar ou no chão. O trabalho era de ataque ao solo, e os 16 pilotos abatidos em combate foram derrubados pela antiaérea."
+    },
+    {
+      "circula": "Em 1945 não havia mais nenhum avião inimigo na Itália.",
+      "registro": "Não houve oposição aérea significativa depois de novembro de 1944, mas a aviação da república fascista italiana voou Bf 109 até abril de 1945 e chegou a enfrentar P-47 do mesmo 350th Fighter Group em 2 de abril. Nos dias 24 e 25 de abril, ainda havia aviões alemães nos aeródromos de Ghedi e Bergamo, destruídos no chão. Não se achou em fonte boa quantos aviões o Eixo tinha na Itália em 1945."
+    },
+    {
+      "circula": "No dia 22 de abril de 1945 o grupo fez 44 missões.",
+      "registro": "Foram 44 surtidas em 11 missões, cada missão com uma esquadrilha de quatro aviões, voadas por 22 pilotos."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "O que foi o Senta a Pua?",
+      "r": "É o nome pelo qual ficou conhecido o 1º Grupo de Aviação de Caça da FAB, que lutou na Itália de outubro de 1944 a maio de 1945 com caças P-47 Thunderbolt, como quarto esquadrão do 350th Fighter Group americano. \"Senta a Pua!\" é o lema do grupo, usado no rádio como ordem de atacar."
+    },
+    {
+      "p": "Quantas missões o Senta a Pua fez na Itália?",
+      "r": "445 missões, em 2.546 surtidas ofensivas e 5.465 horas de voo de guerra, pela tabela do livro do brigadeiro Lavenère-Wanderley."
+    },
+    {
+      "p": "Quantos pilotos brasileiros do Senta a Pua morreram na guerra?",
+      "r": "Cinco morreram em combate, entre 16 abatidos pela antiaérea. Fora de combate, as fontes divergem: quatro mortos em treinamento, pelo site História da FAB, ou três em acidente, pela Wikipédia."
+    },
+    {
+      "p": "Por que 22 de abril é o Dia da Aviação de Caça?",
+      "r": "Porque em 22 de abril de 1945 o grupo fez o seu maior esforço num só dia: 11 missões e 44 surtidas, voadas por 22 pilotos, contra alvos na região do rio Pó. A Presidential Unit Citation americana, de 1986, foi concedida por esse dia."
+    },
+    {
+      "p": "O Senta a Pua destruiu 85% dos depósitos de munição alemães?",
+      "r": "Não nessa forma. Entre 6 e 29 de abril de 1945, o grupo voou 5% das surtidas do XXII Tactical Air Command e recebeu o crédito por 85% dos depósitos de munição que esse comando registrou como danificados. É uma conta de crédito, de 24 dias, dentro de um comando."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Nelson Freire Lavenère-Wanderley, A Força Aérea Brasileira na Segunda Guerra Mundial, 2ª ed., CECOMSAER, 2002, p. 35 (a tabela de resultados, citada pela Wikipédia em inglês).",
+      "url": null
+    },
+    {
+      "texto": "Mediterranean Allied Air Forces — Air Surrender Documents, HQ MAAF Intelligence Section, maio de 1945, Tab A: declaração do general von Vietinghoff, 10/05/1945 (reprodução em allworldwars.com).",
+      "url": "https://allworldwars.com/Mediterranean-Allied-Air-Forces.html"
+    },
+    {
+      "texto": "John L. Frisbee, \"Valor: The Path of Duty\", Air Force Magazine, 1º de abril de 1987.",
+      "url": "https://www.airandspaceforces.com/article/valor-the-path-of-duty/"
+    },
+    {
+      "texto": "Cel. Sandro Bernardon (FAB), \"Senta a Pua! (Hit 'em hard!)\", 12ª Força Aérea americana, 21 de abril de 2020 — com a citação do boletim do 350th Fighter Group.",
+      "url": "https://www.afsouth.af.mil/News/Article-Display/Article/2158918/senta-a-pua-hit-em-hard/"
+    },
+    {
+      "texto": "National Museum of the U.S. Air Force, \"WWII Brazilian Air Force Aircrews\".",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196882/wwii-brazilian-air-force-aircrews/"
+    },
+    {
+      "texto": "Rudnei Cunha, \"O 1º Grupo de Aviação de Caça e a U.S. Presidential Unit Citation\", História da FAB, 7 de agosto de 2025.",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2025/08/07/o-1o-grupo-de-aviacao-de-caca-e-a-u-s-presidential-unit-citation/"
+    },
+    {
+      "texto": "Força Aérea Brasileira, \"75 anos — Primeiro Grupo de Aviação de Caça combateu forças nazistas na Itália\".",
+      "url": "https://www.fab.mil.br/noticias/mostra/24331/75%20ANOS%20-%20Primeiro%20Grupo%20de%20Avia%C3%A7%C3%A3o%20de%20Ca%C3%A7a%20combateu%20for%C3%A7as%20nazistas%20na%20It%C3%A1lia"
+    },
+    {
+      "texto": "Borges e Mello, artigo sobre o 1º Grupo de Aviação de Caça, InternetModeler, fevereiro de 2001 (cópia do Wayback Machine).",
+      "url": "https://web.archive.org/web/20081215111820/http://www.internetmodeler.com/2001/february/aviation/brazil1.htm"
+    },
+    {
+      "texto": "1st Brazilian Fighter Squadron — Wikipédia em inglês.",
+      "url": "https://en.wikipedia.org/wiki/1st_Brazilian_Fighter_Squadron"
+    },
+    {
+      "texto": "Republic P-47 Thunderbolt; National Republican Air Force; Spring 1945 offensive in Italy — Wikipédia em inglês.",
+      "url": "https://en.wikipedia.org/wiki/Republic_P-47_Thunderbolt"
+    },
+    {
+      "texto": "Agência Senado, \"Piloto Alberto Torres, que afundou submarino nazista, é Herói da Pátria, aprova CE\", 12 de novembro de 2024.",
+      "url": "https://www12.senado.leg.br/noticias/materias/2024/11/12/piloto-alberto-torres-que-afundou-submarino-nazista-e-heroi-da-patria-aprova-ce"
+    },
+    {
+      "texto": "Italianismo, \"Piloto brasileiro morto na 2ª Guerra é homenageado na Itália\" (Cordeiro e Silva); e Aviation Safety Network, ocorrência 169430 (Dornelles).",
+      "url": "https://italianismo.com.br/piloto-brasileiro-morto-na-2a-guerra-e-homenageado-na-italia/"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E4-senta-a-pua-capa.jpg",
+      "alt": "Caça P-47 estacionado, visto de frente e de lado, com o código D5 e o emblema do avestruz pintados no nariz, uma bomba sob a asa e a estrela da FAB na fuselagem",
+      "legenda": "Um P-47D do 1º Grupo de Aviação de Caça, com o código D5, o emblema do avestruz e o lema \"Senta a Pua\" na carenagem do motor.",
+      "autor": "U.S. Army Air Forces",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:GAC_P-47s_of_Brazil.jpg",
+      "tipo": "epoca",
+      "foco": "35% 45%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-aviador.jpg",
+      "alt": "Aviador de macacão e quepe branco de pé sobre a asa de um P-47 de metal polido, ao lado do emblema redondo do avestruz com a inscrição Senta a Pua",
+      "legenda": "Um aviador da FAB sobre a asa de um P-47 com o emblema do grupo. Foto da Agência Nacional, do conjunto \"Chegada de aviadores da Força Aérea Brasileira\".",
+      "autor": "Agência Nacional — Arquivo Nacional",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Chegada_de_aviadores_da_For%C3%A7a_A%C3%A9rea_Brasileira_01.tif",
+      "tipo": "epoca",
+      "foco": "45% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-antiaerea.jpg",
+      "alt": "Guarnição alemã de costas, alguns homens sem camisa e de capacete, em torno de um canhão antiaéreo de quatro canos que dispara para o alto, numa encosta com árvores",
+      "legenda": "Um canhão antiaéreo quádruplo alemão atirando na frente italiana. Não é uma posição que tenha atirado nos brasileiros: é o tipo de arma que defendia pontes, estações e depósitos.",
+      "autor": "Narodowe Archiwum Cyfrowe",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Stanowisko_niemieckiego,_poczw%C3%B3rnie_sprz%C4%99%C5%BConego_dzia%C5%82a_przeciwlotniczego_na_froncie_w%C5%82oskim_(2-2352).jpg",
+      "tipo": "epoca",
+      "foco": "40% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-ponte-revere.jpg",
+      "alt": "Ponte metálica treliçada caída dentro do rio, com vãos retorcidos na água e um pilar de alvenaria partido ao meio",
+      "legenda": "A ponte entre Revere e Ostiglia, sobre o Pó, destruída pelos bombardeios.",
+      "autor": "Autor desconhecido",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Ponte_di_Revere-Ostiglio_distutto_dai_bombardamenti.jpg",
+      "tipo": "epoca",
+      "foco": "50% 50%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-travessia-po.jpg",
+      "alt": "Foto colorida do rio Pó com uma ponte flutuante cruzada por caminhões, os vãos metálicos da ponte antiga caídos na água ao fundo e um jipe entre escombros no primeiro plano",
+      "legenda": "Tropas do 8º Exército britânico atravessam o Pó por uma ponte flutuante, além de Ferrara, em 28 de abril de 1945. Ao fundo, os vãos caídos da ponte antiga.",
+      "autor": "Imperial War Museums",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:British_Eighth_Army_Troops_Crossing_the_River_Po,_Beyond_Ferrara,_Italy,_28_April_1945_TR2845.jpg",
+      "tipo": "epoca",
+      "ano": "1945",
+      "foco": "50% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-carta-po.jpg",
+      "alt": "Mapa do exército americano com o relevo dos Apeninos em tons de vermelho, a linha de frente tracejada em azul e setas azuis de avanço para o norte, em direção a Bolonha; a divisão brasileira aparece no canto inferior esquerdo",
+      "legenda": "A arrancada para o vale do Pó: o avanço do IV e do II Corpos americanos de 14 a 21 de abril de 1945. A divisão brasileira está no canto inferior esquerdo da carta.",
+      "autor": "U.S. Army",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:IVCorpsApr45.jpg",
+      "tipo": "carta"
+    }
+  ],
+  "proximo": null
+}

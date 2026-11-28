@@ -1,0 +1,368 @@
+{
+  "num": "E4",
+  "slug": "senta-a-pua",
+  "batalha": "Senta a Pua",
+  "nome_busca": "Grupo de caza Senta a Pua",
+  "relacionados": [
+    "monte-castello",
+    "montese",
+    "fornovo-di-taro"
+  ],
+  "titulo_video": "Senta a Pua: ¿para qué sirve un caza en un cielo sin enemigo?",
+  "lugar": "Tarquinia y Pisa (bases); norte de Italia y valle del Po",
+  "data": "Octubre de 1944 a mayo de 1945",
+  "campanha": "La FAB en la Segunda Guerra Mundial",
+  "estreia": null,
+  "pergunta": "¿Para qué sirve un caza en un cielo donde el enemigo ya no vuela?",
+  "resumo": "Senta a Pua: el 1.º Grupo de Aviación de Caza voló 445 misiones en Italia en P-47, en un cielo casi sin caza enemigo. Quien lo derribaba era la antiaérea.",
+  "abertura": [
+    "En octubre de 1944, el 1.º Grupo de Aviación de Caza de la Fuerza Aérea Brasileña desembarcó en Italia con cazas P-47 Thunderbolt y pilotos que habían empezado el entrenamiento en misiones de defensa aérea. Llegó en el momento en que la disputa por el cielo italiano terminaba: después de noviembre de ese año, según la revista de la fuerza aérea estadounidense, no hubo oposición aérea significativa.",
+    "El grupo voló 445 misiones hasta el fin de la guerra, y ninguna de las pérdidas brasileñas se atribuye a un caza enemigo. Quien derribó a 16 pilotos fue la artillería antiaérea. Esta página trata de lo que hace un caza cuando el cielo ya es suyo, de cuánto le costó eso a una unidad que casi no recibía reemplazos, y de lo que dice de hecho la cifra más repetida de la FAB en la guerra, el \"5% y 85%\"."
+  ],
+  "numeros": [
+    {
+      "valor": "445",
+      "rotulo": "misiones de guerra, en 2.546 salidas ofensivas y 5.465 horas de vuelo",
+      "conf": "2+"
+    },
+    {
+      "valor": "16",
+      "rotulo": "pilotos derribados en misión de combate, todos por la antiaérea; 5 murieron",
+      "conf": "2+"
+    },
+    {
+      "valor": "22",
+      "rotulo": "pilotos quedaban en abril de 1945, la mitad del efectivo original, según el sitio História da FAB",
+      "conf": "1"
+    },
+    {
+      "valor": "44",
+      "rotulo": "salidas en 11 misiones el 22 de abril de 1945, voladas por 22 pilotos",
+      "conf": "2+"
+    },
+    {
+      "valor": "5% y 85%",
+      "rotulo": "de las salidas del mando y del crédito por depósitos de munición, del 6 al 29 de abril de 1945: \"dañados\" en la versión más cercana al documento, \"destruidos\" en la que circula",
+      "conf": "DIV"
+    },
+    {
+      "valor": "99 o 100",
+      "rotulo": "misiones de Alberto Martins Torres, el piloto que más voló: 99 según el sitio História da FAB, 100 según la Agência Senado",
+      "conf": "DIV"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Período",
+      "valor": "Desembarco en Livorno el 6 de octubre de 1944; primeros vuelos de combate el 31 de octubre, en escuadrillas mixtas con estadounidenses; misiones propias a partir del 11 de noviembre de 1944; en operación hasta el fin de la guerra en Italia, en mayo de 1945",
+      "conf": "2+"
+    },
+    {
+      "item": "Unidad y mando",
+      "valor": "1.º Grupo de Aviación de Caza de la FAB, creado por el Decreto 6.123, del 18 de diciembre de 1943. Comandante: teniente coronel aviador Nero Moura. Todos voluntarios",
+      "conf": "2+"
+    },
+    {
+      "item": "Subordinación",
+      "valor": "Cuarto escuadrón del 350th Fighter Group estadounidense, de la 12.ª Fuerza Aérea, bajo el XXII Tactical Air Command. Indicativo de radio: Jambock",
+      "conf": "2+",
+      "nota": "En la organización estadounidense, el \"Grupo\" brasileño era un escuadrón: los archivos estadounidenses lo llaman 1st Brazilian Fighter Squadron"
+    },
+    {
+      "item": "Bases",
+      "valor": "Tarquinia, la primera; después Pisa, desde donde el grupo volaba en el invierno y en la ofensiva de abril de 1945",
+      "conf": "2+"
+    },
+    {
+      "item": "Avión",
+      "valor": "Republic P-47D Thunderbolt: ocho ametralladoras .50, motor radial Pratt & Whitney R-2800 de 2.000 cv, peso máximo de 7.938 kg, hasta 2.500 libras de bombas y hasta diez cohetes de 5 pulgadas",
+      "conf": "2+"
+    },
+    {
+      "item": "Pilotos",
+      "valor": "48 hicieron misión de guerra, según el museo de la fuerza aérea estadounidense; 43 en el embarque, de un efectivo de 350 hombres, según el coronel Sandro Bernardon y el sitio História da FAB; la sinopsis de un documental de 1999 habla de 49",
+      "conf": "DIV"
+    },
+    {
+      "item": "Misión",
+      "valor": "Interdicción y reconocimiento armado en apoyo al V Ejército estadounidense, al que la FEB estaba subordinada",
+      "conf": "1",
+      "nota": "Según el coronel Sandro Bernardon, de la FAB, en un texto publicado por la 12.ª Fuerza Aérea estadounidense en 2020"
+    },
+    {
+      "item": "Oposición aérea",
+      "valor": "Ninguna significativa después de noviembre de 1944; los blancos vitales estaban defendidos por concentraciones fuera de lo común de cañones antiaéreos",
+      "conf": "1",
+      "nota": "John L. Frisbee, en la Air Force Magazine, 1987. La aviación de la república fascista italiana todavía interceptó hasta el 19 de abril de 1945, según la Wikipedia en inglés"
+    },
+    {
+      "item": "Esfuerzo",
+      "valor": "445 misiones, 2.546 salidas ofensivas y 5.465 horas de vuelo en operación de guerra",
+      "conf": "2+",
+      "nota": "Tabla del libro del brigadier Lavenère-Wanderley (2002, p. 35); algunas fuentes redondean las salidas a 2.550"
+    },
+    {
+      "item": "Armamento lanzado",
+      "valor": "4.442 bombas, unas 1.010 toneladas, de las cuales 4.180 de 500 libras; 850 cohetes; 1.180.200 disparos de ametralladora .50",
+      "conf": "1",
+      "nota": "Tabla de Lavenère-Wanderley, citada por la Wikipedia en inglés"
+    },
+    {
+      "item": "Resultados acreditados",
+      "valor": "1.304 vehículos destruidos y 686 dañados; 250 vagones y 25 puentes destruidos; 13 locomotoras destruidas y 92 dañadas",
+      "conf": "1",
+      "nota": "Tabla de Lavenère-Wanderley. El museo de la fuerza aérea estadounidense repite \"más de 1.300 vehículos, 250 vagones y 25 puentes\", pero el origen es la misma tabla"
+    },
+    {
+      "item": "Pérdidas en combate",
+      "valor": "16 pilotos derribados en misión de combate, todos por la antiaérea; 5 muertos",
+      "conf": "2+",
+      "nota": "El sitio História da FAB detalla los otros once: 5 prisioneros y 6 evadidos. La Wikipedia en inglés, en el artículo del P-47, habla de 15 aviones perdidos por la antiaérea"
+    },
+    {
+      "item": "Muertos fuera de combate",
+      "valor": "4 en entrenamiento, según el sitio História da FAB; 3 en accidente, según la Wikipedia",
+      "conf": "DIV"
+    },
+    {
+      "item": "Reemplazos",
+      "valor": "El grupo prácticamente no recibía pilotos nuevos; en abril de 1945 quedaban 22, y ese mes llegaron dos",
+      "conf": "1",
+      "nota": "Sitio História da FAB (2025). El boletín de la historia del 350th Fighter Group, citado por Bernardon, registra que los brasileños tenían pocos reemplazos en comparación con los escuadrones estadounidenses"
+    },
+    {
+      "item": "22 de abril de 1945",
+      "valor": "22 pilotos, 11 misiones, 44 salidas. Es el Día de la Aviación de Caza en Brasil",
+      "conf": "2+",
+      "nota": "Los blancos, según Bernardon: puentes, barcazas y vehículos en la zona de San Benedetto Po"
+    },
+    {
+      "item": "Reconocimiento",
+      "valor": "Presidential Unit Citation de Estados Unidos, en 1986, por el 22 de abril de 1945. El día de la entrega varía según la fuente: 22 de abril, 26 de abril o 22 de mayo de 1986",
+      "conf": "DIV",
+      "nota": "Solo tres unidades extranjeras la recibieron: el grupo brasileño y los escuadrones 2 y 13 de la fuerza aérea australiana"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "El tablero: un cielo ya ganado",
+      "paragrafos": [
+        "A fines de 1944, el frente italiano se detuvo en las montañas: los Apeninos, la Línea Gótica, el invierno. Detrás de la línea alemana, al norte, está el valle del Po, llano y cortado por un río ancho. Por allí pasaba lo que el ejército alemán en Italia consumía, en tren y en camión, cruzando puentes.",
+        "En el aire, la disputa había terminado. John L. Frisbee, en la Air Force Magazine, lo resumió años después: no hubo oposición aérea significativa después de noviembre de 1944. La primera misión brasileña es del 31 de octubre, y las misiones propias del grupo, del 11 de noviembre. La pieza llega al tablero exactamente cuando la pieza igual a ella sale del juego.",
+        "El adversario no renunció al cielo; cambió de arma. El mismo Frisbee registra que los alemanes defendían todos los blancos vitales con concentraciones fuera de lo común de cañones antiaéreos. La pregunta de esta página nace ahí: un caza está hecho para combatir a otro caza, y en ese tablero el otro caza casi no aparece."
+      ]
+    },
+    {
+      "titulo": "La pieza: un caza de siete toneladas",
+      "paragrafos": [
+        "El avión era el Republic P-47D Thunderbolt, al que los estadounidenses llamaban Jug. Para un caza, es enorme: 7.938 kg de peso máximo, un motor radial Pratt & Whitney R-2800 de 18 cilindros y 2.000 cv, ocho ametralladoras .50 en las alas, con 425 disparos cada una.",
+        "Fue pensado como caza de escolta de gran altitud. Dos características lo llevaron a otro trabajo. El motor radial se refrigera por aire y aguanta el daño mejor que un motor de refrigeración líquida; y la estructura, grande, absorbe los impactos y trae al piloto de vuelta. Al final de la guerra, el P-47 se había convertido en cazabombardero.",
+        "El uso que el grupo brasileño hizo de él está en la cuenta del armamento: de las 4.442 bombas lanzadas, 4.180 eran de 500 libras, unos 227 kg cada una, según la tabla del brigadier Lavenère-Wanderley. Se suman 850 cohetes y más de 1,1 millones de disparos de ametralladora. Es la cuenta de un avión que pasó la guerra disparando hacia abajo."
+      ]
+    },
+    {
+      "titulo": "El grupo: entrenado para otra guerra",
+      "paragrafos": [
+        "El 1.º Grupo de Aviación de Caza fue creado por decreto el 18 de diciembre de 1943, con el teniente coronel aviador Nero Moura al mando y solo voluntarios en las filas. El entrenamiento fue en Estados Unidos y en Panamá. En Panamá, los brasileños volaron P-40 en misiones de defensa aérea del Canal, es decir, de interceptación. Solo en junio de 1944 pasaron al P-47.",
+        "El 6 de octubre de 1944 el grupo desembarcó en Livorno y fue a Tarquinia, la primera base; más tarde operaría desde Pisa. En la organización estadounidense, pasó a ser el cuarto escuadrón del 350th Fighter Group, de la 12.ª Fuerza Aérea, bajo el XXII Tactical Air Command, con el indicativo de radio Jambock. Las misiones eran de interdicción y reconocimiento armado en apoyo al V Ejército estadounidense, el mismo al que la FEB estaba subordinada, según el coronel Sandro Bernardon.",
+        "El emblema es un avestruz, dibujado por uno de los pilotos. El lema, \"Senta a Pua!\", se atribuye al teniente Rui Moreira Lima, que lo habría traído de una expresión popular; en la radio, quien avistaba el blanco oía la frase como orden de atacar. El origen de la expresión tiene más de una versión: el museo de la fuerza aérea estadounidense la traduce con una imagen de riña de gallos."
+      ]
+    },
+    {
+      "titulo": "Lo que cobra la antiaérea",
+      "paragrafos": [
+        "La primera lección llegó entre las misiones mixtas y las misiones propias. El 6 de noviembre de 1944, el teniente John Richardson Cordeiro e Silva fue derribado por la antiaérea cerca de Livergnano, en los Apeninos. Fue el primer piloto brasileño muerto en combate; la ciudad de Pianoro le rindió homenaje. Lo que derribó al primer piloto del grupo no fue un caza, fue el suelo, y sería así hasta el final.",
+        "El invierno cobró caro. El grupo se dividía en cuatro escuadrillas con nombre de color: roja, amarilla, azul y verde. En febrero de 1945 la amarilla fue disuelta, con seis de sus once pilotos muertos o heridos, según la Wikipedia en inglés. El 4 de febrero, dos aviones cayeron en la misma misión. El capitán Joel Miranda fue derribado cerca de Castelfranco Veneto. El teniente Danilo Moura, derribado detrás de la línea alemana, caminó 386 km en 24 días, con ayuda de guerrilleros italianos, hasta las líneas aliadas, y llegó con 19 kg menos.",
+        "Al final, la cuenta fue de 16 pilotos derribados en misión de combate, cinco de ellos muertos. El sitio História da FAB detalla los otros once: cinco prisioneros y seis que escaparon. Ninguna de las fuentes consultadas atribuye una sola pérdida brasileña a un caza enemigo. Uno de los cinco muertos fue el teniente Luiz Lopes Dornelles, alcanzado por la antiaérea el 26 de abril de 1945 cuando ametrallaba el patio ferroviario de Alessandria. Faltaban seis días para que la rendición alemana en Italia entrara en vigor."
+      ]
+    },
+    {
+      "titulo": "La respuesta del otro lado: vivir de noche",
+      "paragrafos": [
+        "La respuesta a la pregunta de esta página la escribió el comandante alemán en Italia. El 10 de mayo de 1945, después de la rendición, el general Heinrich von Vietinghoff dio una declaración a la inteligencia de las fuerzas aéreas aliadas del Mediterráneo. En ella dice que el uso incesante de los cazabombarderos logró paralizar todo el movimiento durante el día, y que hasta los tanques solo podían desplazarse de noche.",
+        "Eso es lo que hace un caza en un cielo sin caza enemigo: deja de disputar el cielo y pasa a quitarle el día al adversario. Lo que se mueve con luz se vuelve blanco, y un ejército entero pasa a vivir a oscuras. La única respuesta posible viene del suelo, en cañones puestos junto a cada puente, estación y depósito. Es la otra mitad de la frase de Frisbee, y es lo que explica las pérdidas brasileñas.",
+        "Dos salvedades. Vietinghoff habla de todos los cazabombarderos aliados, que eran centenares; los brasileños eran un escuadrón de un grupo estadounidense, y la frase describe el efecto de la pieza, no el mérito de una unidad. Y el cielo no estaba vacío. La aviación de la república fascista italiana voló cazas Bf 109 hasta abril de 1945, con la última interceptación el 19 de abril, según la Wikipedia en inglés; el 2 de abril, enfrentó sobre Ghedi a los P-47 de otro escuadrón del mismo 350th Fighter Group, con un resultado que cambia según el bando: 14 Bf 109 perdidos, en la versión italiana, o 6 derribados, en la de un veterano estadounidense. Y el 24 y el 25 de abril el teniente estadounidense Raymond Knight, del mismo grupo, destruyó aviones alemanes en tierra en Ghedi y Bérgamo. La aviación enemiga existía, escasa y escondida en aeródromos."
+      ]
+    },
+    {
+      "titulo": "La pieza sin reserva y el 22 de abril",
+      "paragrafos": [
+        "El grupo brasileño tenía un problema que los escuadrones estadounidenses de al lado no tenían: casi no recibía pilotos nuevos. El boletín de la historia del 350th Fighter Group, citado por Bernardon, registra que los brasileños tenían pocos reemplazos en comparación con los escuadrones estadounidenses y que, a pesar de la desventaja, nunca se quejaron de cansancio. Según el sitio História da FAB, en abril de 1945 quedaban 22 pilotos, la mitad del efectivo original, y ese mes llegaron dos.",
+        "Los que quedaron volaron más. Según la misma fuente, 28 pilotos pasaron de 35 misiones y había pilotos volando dos o más veces por día. El que más voló fue Alberto Martins Torres: 99 misiones según História da FAB, 100 según la Agência Senado. Es el mismo hombre que, como aspirante, iba a bordo del Catalina de la FAB que lanzó las últimas cargas sobre el submarino alemán U-199, frente a Río de Janeiro, el 31 de julio de 1943.",
+        "En abril de 1945 empezó la ofensiva final en Italia: el 8.º Ejército británico atacó a partir del día 9, y el V Ejército estadounidense a mediados del mes (14 de abril según la Wikipedia en inglés, 16 en el texto de Bernardon). El frente cedió y el ejército alemán retrocedió hacia el Po. Un ejército en retirada no puede esperar la noche. El 22 de abril, según Bernardon, las escuadrillas brasileñas despegaron cada cinco minutos a partir de las 8:30, contra puentes, barcazas y vehículos en la zona de San Benedetto Po. Fueron 11 misiones y 44 salidas, voladas por 22 pilotos: la misma cifra que, según História da FAB, era el efectivo del grupo ese mes, lo que da dos salidas por piloto en promedio. Dos P-47 volvieron averiados por la antiaérea, y un piloto fue derribado y capturado. Por ese día Brasil conmemora el Día de la Aviación de Caza."
+      ]
+    },
+    {
+      "titulo": "El río y la cuenta",
+      "paragrafos": [
+        "El Po es demasiado ancho para cruzarlo sin puente o balsa, y los puentes eran blanco de bombarderos medios y de cazabombarderos desde enero, según la historia de la fuerza aérea estadounidense. Vietinghoff escribió sobre el resultado: la destrucción de casi todas las balsas y puentes hizo imposible una retirada ordenada por el Po, y los cruces del Reno y del Po fueron influidos de forma decisiva por el empleo de las fuerzas aéreas aliadas. Fue al sur de ese río donde, el 29 de abril, en Fornovo di Taro, una división alemana entera se rindió a la FEB. Ninguna fuente dice que se rindió a causa de la aviación; lo que se puede decir es que los puentes de aquel río eran blanco del grupo, y de todos los demás.",
+        "La cuenta del grupo entero, según la tabla de Lavenère-Wanderley: 445 misiones, 2.546 salidas ofensivas, 5.465 horas de vuelo de guerra, 1.304 vehículos, 250 vagones y 25 puentes destruidos. El museo de la fuerza aérea estadounidense repite las tres últimas cifras, pero sacadas de la misma tabla.",
+        "Y está la cifra famosa. En la forma que circula, el grupo habría hecho el 5% de las misiones aliadas y destruido el 85% de los depósitos de munición alemanes. Las versiones más cercanas al documento dicen otra cosa. Entre el 6 y el 29 de abril de 1945, el grupo voló el 5% de las salidas tácticas del XXII Tactical Air Command, y se le acreditaron el 85% de los depósitos de munición y el 36% de los depósitos de combustible que el mando registró como dañados, además del 28% de los puentes destruidos. Es una cuenta de crédito, de 24 días, dentro de un mando y no de todos los aliados, y aparece ligada a la recomendación del 17 de mayo de 1945 en la que el coronel Ariel W. Nielsen, comandante del 350th Fighter Group, pedía una condecoración para el grupo. Ninguna de las fuentes que la repiten da el número de archivo del documento original."
+      ]
+    }
+  ],
+  "veredito": [
+    "Un cielo ganado no es el fin del juego: es una casilla libre, y la pieza que ocupa una casilla libre ataca lo que está detrás de ella. El caza brasileño empezó el entrenamiento aprendiendo a interceptar, y ese combate casi no ocurrió. En su lugar, el P-47 hizo el trabajo que el comandante alemán describió después de la rendición: le quitó al adversario el día, los puentes y la retirada en orden. Funcionó porque la pieza servía para eso, con un motor y una estructura que aguantaban los impactos, y porque ya no había nadie en el aire para impedirlo.",
+    "El precio salió de donde el adversario todavía podía cobrar. Todas las pérdidas brasileñas en combate vinieron de la antiaérea, y cayeron sobre una unidad sin reserva: en abril, el mes de mayor esfuerzo, el grupo volaba con la mitad de los pilotos con que había empezado. El 22 de abril es menos la historia de un día de suerte que la de una pieza usada hasta el límite.",
+    "La cifra famosa resiste mejor en la forma estrecha que en la amplia. \"Destruyó el 85% de los polvorines alemanes\" es más de lo que las fuentes sostienen. Lo que sostienen es que, en 24 días de abril, en la cuenta de quien lo mandaba, el escuadrón brasileño pesó mucho más que su tamaño. Y hay un eco entre dos piezas brasileñas del mismo cielo: el comandante de la FEB escribió que el avión de observación desarmado obligaba a la artillería enemiga a quedarse en silencio e inmóvil; el comandante alemán escribió que los cazabombarderos paralizaron todo el movimiento durante el día. Una congelaba la línea del frente; la otra, la retaguardia."
+  ],
+  "mitos": [
+    {
+      "circula": "El Senta a Pua hizo el 5% de las misiones aliadas y destruyó el 85% de los depósitos de munición alemanes.",
+      "registro": "El período es corto, del 6 al 29 de abril de 1945, y la base es un mando, el XXII Tactical Air Command, no todos los aliados. El grupo voló el 5% de las salidas tácticas de ese mando y recibió el crédito por el 85% de los depósitos de munición que este registró como dañados, palabra que usa la propia FAB. \"Destruidos\" es un redondeo a favor, y ninguna de las fuentes cita el documento original con número de archivo."
+    },
+    {
+      "circula": "Los pilotos brasileños fueron a Italia a combatir a la Luftwaffe en el aire.",
+      "registro": "Ninguna de las fuentes consultadas registra una victoria brasileña en combate aéreo, ni una pérdida brasileña ante un caza enemigo. La tabla de Lavenère-Wanderley trae \"aviones: 2 destruidos, 9 dañados\", sin decir si en el aire o en tierra. El trabajo era de ataque al suelo, y los 16 pilotos derribados en combate lo fueron por la antiaérea."
+    },
+    {
+      "circula": "En 1945 ya no había ningún avión enemigo en Italia.",
+      "registro": "No hubo oposición aérea significativa después de noviembre de 1944, pero la aviación de la república fascista italiana voló Bf 109 hasta abril de 1945 y llegó a enfrentar a P-47 del mismo 350th Fighter Group el 2 de abril. Los días 24 y 25 de abril todavía había aviones alemanes en los aeródromos de Ghedi y Bérgamo, destruidos en tierra. No se halló en una fuente sólida cuántos aviones tenía el Eje en Italia en 1945."
+    },
+    {
+      "circula": "El 22 de abril de 1945 el grupo hizo 44 misiones.",
+      "registro": "Fueron 44 salidas en 11 misiones, cada misión con una escuadrilla de cuatro aviones, voladas por 22 pilotos."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "¿Qué fue el Senta a Pua?",
+      "r": "Es el nombre con el que se conoció al 1.º Grupo de Aviación de Caza de la FAB, que luchó en Italia de octubre de 1944 a mayo de 1945 con cazas P-47 Thunderbolt, como cuarto escuadrón del 350th Fighter Group estadounidense. \"Senta a Pua!\" es el lema del grupo, usado en la radio como orden de atacar."
+    },
+    {
+      "p": "¿Cuántas misiones hizo el Senta a Pua en Italia?",
+      "r": "445 misiones, en 2.546 salidas ofensivas y 5.465 horas de vuelo de guerra, según la tabla del libro del brigadier Lavenère-Wanderley."
+    },
+    {
+      "p": "¿Cuántos pilotos brasileños del Senta a Pua murieron en la guerra?",
+      "r": "Cinco murieron en combate, entre 16 derribados por la antiaérea. Fuera de combate, las fuentes divergen: cuatro muertos en entrenamiento, según el sitio História da FAB, o tres en accidente, según la Wikipedia."
+    },
+    {
+      "p": "¿Por qué el 22 de abril es el Día de la Aviación de Caza?",
+      "r": "Porque el 22 de abril de 1945 el grupo hizo su mayor esfuerzo en un solo día: 11 misiones y 44 salidas, voladas por 22 pilotos, contra blancos en la zona del río Po. La Presidential Unit Citation estadounidense, de 1986, fue concedida por ese día."
+    },
+    {
+      "p": "¿El Senta a Pua destruyó el 85% de los depósitos de munición alemanes?",
+      "r": "No en esa forma. Entre el 6 y el 29 de abril de 1945, el grupo voló el 5% de las salidas del XXII Tactical Air Command y recibió el crédito por el 85% de los depósitos de munición que ese mando registró como dañados. Es una cuenta de crédito, de 24 días, dentro de un mando."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Nelson Freire Lavenère-Wanderley, A Força Aérea Brasileira na Segunda Guerra Mundial, 2.ª ed., CECOMSAER, 2002, p. 35 (la tabla de resultados, citada por la Wikipedia en inglés).",
+      "url": null
+    },
+    {
+      "texto": "Mediterranean Allied Air Forces — Air Surrender Documents, HQ MAAF Intelligence Section, mayo de 1945, Tab A: declaración del general von Vietinghoff, 10/05/1945 (reproducción en allworldwars.com).",
+      "url": "https://allworldwars.com/Mediterranean-Allied-Air-Forces.html"
+    },
+    {
+      "texto": "John L. Frisbee, \"Valor: The Path of Duty\", Air Force Magazine, 1.º de abril de 1987.",
+      "url": "https://www.airandspaceforces.com/article/valor-the-path-of-duty/"
+    },
+    {
+      "texto": "Cnel. Sandro Bernardon (FAB), \"Senta a Pua! (Hit 'em hard!)\", 12.ª Fuerza Aérea estadounidense, 21 de abril de 2020 — con la cita del boletín del 350th Fighter Group.",
+      "url": "https://www.afsouth.af.mil/News/Article-Display/Article/2158918/senta-a-pua-hit-em-hard/"
+    },
+    {
+      "texto": "National Museum of the U.S. Air Force, \"WWII Brazilian Air Force Aircrews\".",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196882/wwii-brazilian-air-force-aircrews/"
+    },
+    {
+      "texto": "Rudnei Cunha, \"O 1º Grupo de Aviação de Caça e a U.S. Presidential Unit Citation\", História da FAB, 7 de agosto de 2025.",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2025/08/07/o-1o-grupo-de-aviacao-de-caca-e-a-u-s-presidential-unit-citation/"
+    },
+    {
+      "texto": "Fuerza Aérea Brasileña, \"75 anos — Primeiro Grupo de Aviação de Caça combateu forças nazistas na Itália\".",
+      "url": "https://www.fab.mil.br/noticias/mostra/24331/75%20ANOS%20-%20Primeiro%20Grupo%20de%20Avia%C3%A7%C3%A3o%20de%20Ca%C3%A7a%20combateu%20for%C3%A7as%20nazistas%20na%20It%C3%A1lia"
+    },
+    {
+      "texto": "Borges y Mello, artículo sobre el 1.º Grupo de Aviación de Caza, InternetModeler, febrero de 2001 (copia de Wayback Machine).",
+      "url": "https://web.archive.org/web/20081215111820/http://www.internetmodeler.com/2001/february/aviation/brazil1.htm"
+    },
+    {
+      "texto": "1st Brazilian Fighter Squadron — Wikipedia en inglés.",
+      "url": "https://en.wikipedia.org/wiki/1st_Brazilian_Fighter_Squadron"
+    },
+    {
+      "texto": "Republic P-47 Thunderbolt; National Republican Air Force; Spring 1945 offensive in Italy — Wikipedia en inglés.",
+      "url": "https://en.wikipedia.org/wiki/Republic_P-47_Thunderbolt"
+    },
+    {
+      "texto": "Agência Senado, \"Piloto Alberto Torres, que afundou submarino nazista, é Herói da Pátria, aprova CE\", 12 de noviembre de 2024.",
+      "url": "https://www12.senado.leg.br/noticias/materias/2024/11/12/piloto-alberto-torres-que-afundou-submarino-nazista-e-heroi-da-patria-aprova-ce"
+    },
+    {
+      "texto": "Italianismo, \"Piloto brasileiro morto na 2ª Guerra é homenageado na Itália\" (Cordeiro e Silva); y Aviation Safety Network, registro 169430 (Dornelles).",
+      "url": "https://italianismo.com.br/piloto-brasileiro-morto-na-2a-guerra-e-homenageado-na-italia/"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E4-senta-a-pua-capa.jpg",
+      "alt": "Caza P-47 estacionado, visto de frente y de lado, con el código D5 y el emblema del avestruz pintados en el morro, una bomba bajo el ala y la estrella de la FAB en el fuselaje",
+      "legenda": "Un P-47D del 1.º Grupo de Aviación de Caza, con el código D5, el emblema del avestruz y el lema \"Senta a Pua\" en el carenado del motor.",
+      "autor": "U.S. Army Air Forces",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:GAC_P-47s_of_Brazil.jpg",
+      "tipo": "epoca",
+      "foco": "35% 45%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-aviador.jpg",
+      "alt": "Aviador de mono de vuelo y gorra blanca de pie sobre el ala de un P-47 de metal pulido, junto al emblema redondo del avestruz con la inscripción Senta a Pua",
+      "legenda": "Un aviador de la FAB sobre el ala de un P-47 con el emblema del grupo. Foto de la Agência Nacional, del conjunto \"Chegada de aviadores da Força Aérea Brasileira\" (llegada de aviadores de la Fuerza Aérea Brasileña).",
+      "autor": "Agência Nacional — Arquivo Nacional",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Chegada_de_aviadores_da_For%C3%A7a_A%C3%A9rea_Brasileira_01.tif",
+      "tipo": "epoca",
+      "foco": "45% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-antiaerea.jpg",
+      "alt": "Dotación alemana de espaldas, algunos hombres sin camisa y con casco, alrededor de un cañón antiaéreo de cuatro tubos que dispara hacia lo alto, en una ladera con árboles",
+      "legenda": "Un cañón antiaéreo cuádruple alemán disparando en el frente italiano. No es una posición que haya disparado contra los brasileños: es el tipo de arma que defendía puentes, estaciones y depósitos.",
+      "autor": "Narodowe Archiwum Cyfrowe",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Stanowisko_niemieckiego,_poczw%C3%B3rnie_sprz%C4%99%C5%BConego_dzia%C5%82a_przeciwlotniczego_na_froncie_w%C5%82oskim_(2-2352).jpg",
+      "tipo": "epoca",
+      "foco": "40% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-ponte-revere.jpg",
+      "alt": "Puente metálico de celosía caído dentro del río, con tramos retorcidos en el agua y un pilar de mampostería partido por la mitad",
+      "legenda": "El puente entre Revere y Ostiglia, sobre el Po, destruido por los bombardeos.",
+      "autor": "Autor desconocido",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Ponte_di_Revere-Ostiglio_distutto_dai_bombardamenti.jpg",
+      "tipo": "epoca",
+      "foco": "50% 50%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-travessia-po.jpg",
+      "alt": "Foto en color del río Po con un puente flotante cruzado por camiones, los tramos metálicos del puente antiguo caídos en el agua al fondo y un jeep entre escombros en primer plano",
+      "legenda": "Tropas del 8.º Ejército británico cruzan el Po por un puente flotante, más allá de Ferrara, el 28 de abril de 1945. Al fondo, los tramos caídos del puente antiguo.",
+      "autor": "Imperial War Museums",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:British_Eighth_Army_Troops_Crossing_the_River_Po,_Beyond_Ferrara,_Italy,_28_April_1945_TR2845.jpg",
+      "tipo": "epoca",
+      "ano": "1945",
+      "foco": "50% 40%"
+    },
+    {
+      "arquivo": "E4-senta-a-pua-carta-po.jpg",
+      "alt": "Mapa del ejército estadounidense con el relieve de los Apeninos en tonos de rojo, la línea del frente en trazos azules y flechas azules de avance hacia el norte, en dirección a Bolonia; la división brasileña aparece en la esquina inferior izquierda",
+      "legenda": "El arranque hacia el valle del Po: el avance del IV y del II Cuerpos estadounidenses del 14 al 21 de abril de 1945. La división brasileña está en la esquina inferior izquierda de la carta.",
+      "autor": "U.S. Army",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:IVCorpsApr45.jpg",
+      "tipo": "carta"
+    }
+  ],
+  "proximo": null
+}

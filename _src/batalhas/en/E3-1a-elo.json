@@ -1,0 +1,362 @@
+{
+  "num": "E3",
+  "slug": "1a-elo",
+  "batalha": "The 1st ELO in Italy",
+  "nome_busca": "Brazilian 1st ELO in Italy",
+  "relacionados": ["monte-castello", "montese", "barbarigo"],
+  "titulo_video": "Brazilian Air Force 1944: the unarmed Piper that froze the German artillery",
+  "lugar": "Apennines, northern Italy: San Giorgio (Pistoia), Suviana and Porretta Terme",
+  "data": "12 November 1944 to 29 April 1945",
+  "campanha": "The Brazilian Air Force in World War II",
+  "estreia": null,
+  "pergunta": "What use is an unarmed plane on an artillery front?",
+  "resumo": "1st ELO: the unarmed Brazilian Pipers that flew 400 fire adjustments for the FEB's artillery in Italy, in 1944 and 1945, with no plane shot down.",
+  "abertura": [
+    "In the winter of 1944 to 1945, in the Apennines, a plane of fabric, wood and metal, with a 65 hp engine, took off from Suviana before dawn. It carried two men, a radio and no weapon. It climbed to 3,000 meters, the altitude the observers called the safety altitude, and stayed on average almost two hours in sight of the German line.",
+    "It was a Piper L-4H of the 1st Liaison and Observation Flight, the 1st ELO: the second unit the Brazilian Air Force sent to Italy, alongside the fighter group, and the less remembered of the two. Eleven pilots, ten planes, not one bomb. The commander of the Brazilian Expeditionary Force wrote that their flying forced the enemy to stay \"silent and motionless\". This page shows how a piece that captures nothing does that."
+  ],
+  "numeros": [
+    {
+      "valor": "684 or 682",
+      "rotulo": "combat missions: 684 according to the Brazilian Air Force's historical institute (INCAER) and the FAB website; 682 according to the Aerospace Museum and the FEB Virtual Museum",
+      "conf": "DIV"
+    },
+    {
+      "valor": "400",
+      "rotulo": "fire adjustments for the artillery, from November 1944 to April 1945",
+      "conf": "2+"
+    },
+    {
+      "valor": "0",
+      "rotulo": "planes of the flight shot down in Italy",
+      "conf": "2+"
+    },
+    {
+      "valor": "11 and 10",
+      "rotulo": "eleven pilot officers and ten Piper L-4H planes, of 65 hp and unarmed",
+      "conf": "2+"
+    },
+    {
+      "valor": "1h55",
+      "rotulo": "average length of a mission, from the flight log cited by Rui Moreira Lima, according to the FEB Virtual Museum",
+      "conf": "1"
+    },
+    {
+      "valor": "3,000 → 2,000 m",
+      "rotulo": "the descent ordered over Monte Castello on 21 February 1945, according to the observer Elber de Mello Henriques",
+      "conf": "1"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Creation",
+      "valor": "Notice No. 57, of 20 July 1944, from the Minister of Aeronautics, Salgado Filho",
+      "conf": "2+"
+    },
+    {
+      "item": "Command",
+      "valor": "Captain (pilot) João Affonso Fabrício Belloc, promoted to major during the campaign; second in command, Artillery Captain Adhemar Gutierrez Ferreira, of the Army",
+      "conf": "2+",
+      "nota": "The name of the second in command comes from a single source, the INCAER booklet"
+    },
+    {
+      "item": "Strength",
+      "valor": "11 pilot officers, 1 quartermaster officer, 8 aircraft mechanic sergeants, 2 radio mechanic sergeants, 8 auxiliary soldiers and 10 planes",
+      "conf": "2+",
+      "nota": "The Atlas Histórico do Brasil, from FGV, rounds it to about 30 men"
+    },
+    {
+      "item": "Pilots and observers",
+      "valor": "An Air Force pilot in front, an Army observer behind: artillery officers, who spoke the language of the fire direction center",
+      "conf": "2+"
+    },
+    {
+      "item": "Aircraft",
+      "valor": "Piper L-4H \"Grasshopper\", the military version of the J-3 Cub: Continental O-170-3 engine of 65 hp, two seats, wood-and-metal structure covered in fabric, fixed landing gear, a radio and no armament",
+      "conf": "2+"
+    },
+    {
+      "item": "Top speed",
+      "valor": "136 km/h or 121 km/h: both numbers are on the same website, História da FAB, by Rudnei Cunha, on different pages",
+      "conf": "DIV"
+    },
+    {
+      "item": "Artillery served",
+      "valor": "The FEB's Divisional Artillery, under General Osvaldo Cordeiro de Farias: four howitzer battalions, most of them 105 mm. The 105 mm M2A1 howitzer reaches 11,270 m with a 15 kg shell",
+      "conf": "2+",
+      "nota": "The blog O Resgate gives three 105 mm battalions and one of 155 mm; the Memorial da FEB speaks of four battalions, mainly of 105"
+    },
+    {
+      "item": "First combat mission",
+      "valor": "12 November 1944, from San Giorgio (Pistoia): pilot, 1st Lieutenant (pilot) João Torres Leite Soares; observer, 1st Lieutenant Oswaldo Mescolin",
+      "conf": "2+",
+      "nota": "The FEB Virtual Museum spells the observer's surname Moscollin"
+    },
+    {
+      "item": "Bases during the campaign",
+      "valor": "San Rossore, in Pisa (28 October to 13 November 1944); San Giorgio, in Pistoia (until 10 December); Suviana (until 18 March 1945); Porretta Terme (until 27 April); Montecchio Emilia (until 4 May)",
+      "conf": "2+",
+      "nota": "The move to Porretta Terme appears on 18 or on 19 March, depending on the source"
+    },
+    {
+      "item": "Working altitude",
+      "valor": "3,000 m, the \"safety altitude\"; 2,000 m by order of the artillery command at Monte Castello. No source gives a standard altitude",
+      "conf": "1",
+      "nota": "Elber de Mello Henriques, an observer of the flight, in A FEB doze anos depois (1959), cited by the INCAER booklet"
+    },
+    {
+      "item": "Combat missions",
+      "valor": "684, according to INCAER and the FAB website; 682, according to the Aerospace Museum and the FEB Virtual Museum",
+      "conf": "DIV"
+    },
+    {
+      "item": "Flying hours in Italy",
+      "valor": "2,388h15 in total, of which 1,282h50 on combat missions, according to INCAER; 1,654 hours, according to the Aerospace Museum. No source explains the difference",
+      "conf": "DIV"
+    },
+    {
+      "item": "Fire adjustments",
+      "valor": "400, in 184 days of operation by the INCAER table",
+      "conf": "2+",
+      "nota": "The Aerospace Museum speaks of more than 400; INCAER's own text rounds the days to almost 200"
+    },
+    {
+      "item": "Losses",
+      "valor": "No plane shot down. Two cases of total engine failure in flight, from carburetor ice, with no one hurt",
+      "conf": "2+"
+    },
+    {
+      "item": "Last combat mission",
+      "valor": "29 April 1945: pilot, Aspirant Cornélio Lopes Cançado; observer, 2nd Lieutenant Iônio Portela Ferreira Alves",
+      "conf": "2+"
+    },
+    {
+      "item": "Disbandment",
+      "valor": "Announced on 14 June 1945, in Internal Bulletin 73-A, by verbal order of the commander of the Brazilian division; made official by Ministerial Notice No. 75, of 11 October 1945",
+      "conf": "2+"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "The position on the board: an artillery that cannot see",
+      "paragrafos": [
+        "The Brazilian Expeditionary Force took its own artillery to Italy. The Divisional Artillery, commanded by General Osvaldo Cordeiro de Farias, had four howitzer battalions, most of them 105 mm. The first round was fired on 16 September 1944, at Monte Bastione, according to the website Defesa em Foco. The 105 mm M2A1 howitzer throws a 15 kg shell as far as 11,270 meters.",
+        "At eleven kilometers, whoever lays the gun does not see where the shell lands. On flat ground, an observer on the ground sees a long way. In the mountains, he sees as far as the next crest, and what lies behind it, the road, the battery, the depot, does not exist for the fire direction center. In the Apennines, the FEB had in front of it a succession of heights held by the opponent.",
+        "Artillery that cannot see does not correct its own fire, and spends ammunition to miss. That was the problem on the board: a piece was missing that could see over the crests. General Mascarenhas de Moraes, commander of the FEB, would later use exactly that image to speak of the flight: \"the only eyes the Division had, beyond the line of heights we wanted to conquer\"."
+      ]
+    },
+    {
+      "titulo": "The piece: a touring plane with a radio",
+      "paragrafos": [
+        "The piece that solved the problem is one of the most modest of the war. The Piper L-4H \"Grasshopper\" is the military version of the J-3 Cub, a civilian light plane: wood-and-metal structure covered in fabric, fixed landing gear, no flaps, a Continental engine of 65 hp. The top speed appears as 136 km/h on one page and 121 km/h on another of the same website, História da FAB, by Rudnei Cunha. In Brazil its nickname was teco-teco.",
+        "Two seats, one behind the other: the pilot and the observer. No weapon. The equipment that mattered was the radio, linked to the artillery's fire direction center.",
+        "The idea was American. On 6 June 1942, the United States War Department created the artillery's organic aviation: the light plane belonged to the artillery battalion, was flown by artillerymen and talked by FM radio to the fire direction center. Brazil put its version together differently, with an Air Force flight placed alongside the Army's artillery: the pilot from one service, the observer from the other."
+      ]
+    },
+    {
+      "titulo": "The flight: eleven pilots, ten planes",
+      "paragrafos": [
+        "The 1st Liaison and Observation Flight was created by Notice No. 57, of 20 July 1944, from Minister Salgado Filho. The commander was Captain (pilot) João Affonso Fabrício Belloc; the second in command, according to the INCAER booklet, Artillery Captain Adhemar Gutierrez Ferreira, of the Army. The strength was small: 11 pilot officers, 1 quartermaster officer, 8 aircraft mechanic sergeants, 2 radio mechanic sergeants, 8 auxiliary soldiers and 10 planes.",
+        "Among the pilots there were sergeant pilots, left over from the old Army Aviation, detailed to fly as aircraft commanders carrying an observer officer in the back seat. Belloc and Gutierrez asked the minister to promote those sergeants to aspirant. The promotion was granted the same day, and Salgado Filho himself changed their insignia. The observers were Army artillery officers.",
+        "The training, at Campo dos Afonsos, was done on the Fairchild PT-19, under French doctrine. The PT-19 has a low wing, which blocks the observer's view: for looking at the ground, it is the wrong plane. The Piper was only learned in Italy, \"by trial and error, in the middle of combat\". The emblem, a pilot with binoculars riding a winged cannon above clouds, was drawn by Captain Fortunato Câmara de Oliveira, of the Fighter Group, at the request of Belloc, who turned down the American Grasshopper emblem. The motto was \"Olho nele!\" (\"Eyes on him!\"); no source explains where the phrase came from."
+      ]
+    },
+    {
+      "titulo": "Coming into play: from the racecourse to the first mission",
+      "paragrafos": [
+        "The flight embarked in Rio de Janeiro on 22 September 1944, on the transport General Meigs, with the FEB's 2nd echelon. It reached Naples on 6 October and Livorno, by ship, on the 12th. From 28 October to 13 November it stayed at the San Rossore racecourse, in Pisa. The planes, American, were received at San Giusto. On 5 November the familiarization flights began, and the planes were christened; the website História da FAB records names such as \"Brasil\", \"Bandeirante\", \"Timbiras\" and \"Ceará\".",
+        "The first combat mission left San Giorgio, in Pistoia, on 12 November 1944: 1st Lieutenant (pilot) João Torres Leite Soares at the controls, 1st Lieutenant Oswaldo Mescolin as observer. Twelve days later, on 24 November, the FEB's attacks on Monte Castello began, repelled that year.",
+        "On 10 December the flight moved to Suviana. The reason is in the sources under a technical name, the \"orographic barrier\" of Pistoia, the wall of mountains in front of the base. The base followed the artillery, and would go on following it: Porretta Terme in March 1945, Montecchio Emilia at the end of April."
+      ]
+    },
+    {
+      "titulo": "The move that repeats: how a fire mission was adjusted",
+      "paragrafos": [
+        "The typical mission had four steps. The observer located the target on the gridded map and passed the coordinates by radio to the battalion's fire direction center. The first shells were smoke rounds, so that the impact could be seen from the air. The observer corrected with four words: \"over\", \"short\", \"right\", \"left\". With the target bracketed, the whole battery fired, four guns.",
+        "That is a fire adjustment, and the flight carried out 400 of them in Italy. The plane did not fire a single shell; all of them went through it. The average length of a mission was 1h55, from the flight log cited by Rui Moreira Lima, and some went past three hours.",
+        "The radio also served for what was not gunnery. On a day the sources do not date, a P-47 of the 1st Fighter Group crossed the sky trailing black smoke, and the pilot, Raymundo da Costa Canário, bailed out. From the Piper, the observer Elber de Mello Henriques followed the parachute and passed the position to the artillery command, which organized the rescue. Canário hid the parachute, waited, was picked up by a Brazilian patrol and flew the next day."
+      ]
+    },
+    {
+      "titulo": "The winter at Suviana and the silence on the other side",
+      "paragrafos": [
+        "In the winter the FEB stopped, waiting for the thaw. The flight did not: it flew every day, from before dawn until night, as Henriques recorded. The cold brought an adversary that did not shoot. Ice formed in the carburetor throat and the engine stopped in flight. The remedy was to glide down to 300 to 600 meters, where the warmer air melted the ice, in sight of the enemy. There were two cases of total failure: Cançado and Elber in one plane, Fleming and Iônio in another. No one was hurt. Belloc wrote to General Cordeiro de Farias that \"our plane is fragile and impractical for operating in the present atmospheric conditions\". They went on flying, in an unheated cabin, from makeshift strips, landing at night between cans of burning material.",
+        "The threat that did shoot was the German 88 mm anti-aircraft gun. No plane of the 1st ELO was shot down. The FAB's own historian, Daniel Evangelho Gonçalves, describes the calculation on the other side like this: the Germans \"had to think several times before trying to bring down a teco-teco\", because, if they missed the first shot, a short order over the radio was enough to start the hunt for the gun that had given away its position. It is a historian's prose, not a document, but it describes the mechanism.",
+        "The same mechanism is recorded on both sides of the Atlantic. Mascarenhas de Moraes, in A FEB pelo seu comandante, as quoted by INCAER: the \"fearless flying\" of those planes \"continually forced the enemy to keep silent and motionless, fearful of the accurate fire of our Artillery\". And the American historian Edgar F. Raines Jr., as summarized by the website War on the Rocks: the German batteries learned to hold their fire so that the muzzle flash would not draw shells directed by the Cubs."
+      ]
+    },
+    {
+      "titulo": "Monte Castello, Montese and the tally",
+      "paragrafos": [
+        "On 21 February 1945, the FEB took Monte Castello in twelve hours of fighting, alongside the American 10th Mountain Division. Henriques, who was an observer, says that on that day the pilots received a direct order from the artillery command to leave the safety altitude, from 3,000 down to 2,000 meters, and give better support to the infantry pinned on the slopes. The order, carried out under what he calls a tremendous anti-aircraft reaction, allowed \"the identification and consequent neutralization even of enemy mortars\".",
+        "The piece also had a limit. In the capture of Montese, in April, the fog and the air currents kept the planes from covering the attack; the flight's timeline notes the 15th, and the battle ran from 14 to 17 April. Montese cost the FEB 426 casualties in four days. No source links one thing to the other, and neither does this page: what stays on record is that, in that battle, the artillery worked without its eyes. On 29 April, the day the German 148th Division surrendered at Fornovo di Taro, the flight flew its last combat mission, with Cornélio Lopes Cançado and Iônio Portela Ferreira Alves; Defesa em Foco puts on the same day, at 1:45, the last round of the Brazilian artillery.",
+        "The final tally has two versions: 684 combat missions and 2,388h15 of flying in Italy, according to INCAER; 682 missions and 1,654 hours, according to the Aerospace Museum. An average of 63 missions per pilot, with 70 for those who flew the most. Those who passed 35 missions over enemy territory received the American Air Medal from the hands of General Lucian Truscott. The report by Cordeiro de Farias, cited by INCAER, records an efficiency of 85%. After the end of the campaign, on 2 May, the flight ran the FEB's mail during the occupation, and its disbandment was announced on 14 June 1945."
+      ]
+    }
+  ],
+  "veredito": [
+    "The answer lies in the relative value of the pieces. The Piper captured nothing and, on its own, threatened nothing. But it changed the value of every piece on its side: with an observer at 3,000 meters and a radio, four howitzer battalions that fired at eleven kilometers without seeing began to see where the shell landed and to correct the next round.",
+    "And it changed the behavior of the other side. A battery that fires shows its flash; with the plane overhead, showing the flash meant receiving the reply. The result, in the words of the FEB's commander, was an enemy \"silent and motionless\", and not one plane of the flight shot down in more than 680 combat missions.",
+    "What the thesis does not say is that the plane won the battle. Monte Castello fell with infantry on the slope and artillery behind; the plane told the artillery where to fire. At Montese it did not fly, and the town was taken all the same. The correspondent Rubem Braga, who flew one mission with the flight, wrote in the Diário Carioca about that modest plane; the passage INCAER reproduces begins with \"obscure and almost forgotten by the news\" and treats it as an instrument of the German defeat. That is the right measure: an instrument, which made the others hit."
+  ],
+  "mitos": [
+    {
+      "circula": "The FAB in Italy was Senta a Pua, and nothing else.",
+      "registro": "The Brazilian Air Force sent two units to Italy: the 1st Fighter Aviation Group, with the P-47s, and the 1st Liaison and Observation Flight, with ten unarmed Piper L-4Hs, which flew alongside the FEB from November 1944 to April 1945."
+    },
+    {
+      "circula": "Without the observation planes, Montese came at a high price: that is why the FEB had 426 casualties.",
+      "registro": "The sources record that the fog and the air currents kept the planes from covering the capture of Montese. None of them states that this caused the casualties. What is known is that the two things happened in the same battle."
+    },
+    {
+      "circula": "The 1st ELO flew 684 missions and 2,388 hours in Italy.",
+      "registro": "Those are INCAER's numbers. The Aerospace Museum records 682 missions and 1,654 hours, and no source explains the difference. What both versions support is more than 680 combat missions, more than 1,600 flying hours and 400 fire adjustments."
+    },
+    {
+      "circula": "The flight surpassed American, British and German units in flying hours and number of missions, and the FEB's artillery was the most accurate in the Fifth Army.",
+      "registro": "The first claim comes from a single author, the FAB historian Daniel Evangelho Gonçalves, without independent confirmation. The second appears on the website História da FAB; a paper from the Brazilian Army Aviation Instruction Center speaks, more cautiously, of \"one of the most accurate among the Allies\". Neither of the two has been demonstrated with compared numbers."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "What was the 1st ELO?",
+      "r": "The 1st Liaison and Observation Flight was the Brazilian Air Force unit created on 20 July 1944 to observe for the FEB's artillery in Italy. It had 11 pilot officers and 10 Piper L-4H planes, and the observers were Army artillery officers."
+    },
+    {
+      "p": "Which plane did the 1st ELO use in Italy?",
+      "r": "The Piper L-4H \"Grasshopper\", the military version of the J-3 Cub, nicknamed teco-teco: a 65 hp engine, two seats, fabric-covered structure, a radio and no armament."
+    },
+    {
+      "p": "How many missions did the 1st ELO fly in the Second World War?",
+      "r": "The sources differ: 684 combat missions, according to INCAER and the FAB website, or 682, according to the Aerospace Museum and the FEB Virtual Museum. The fire adjustments numbered 400."
+    },
+    {
+      "p": "Was any plane of the 1st ELO shot down?",
+      "r": "No. No plane of the flight was shot down in Italy. There were two cases of total engine failure in flight, from carburetor ice, with no one hurt."
+    },
+    {
+      "p": "What use was an unarmed plane to the artillery?",
+      "r": "To see where the shell landed. The observer passed the target's coordinates by radio and corrected the fire until it was bracketed. With the plane in the air, an enemy battery that fired gave away its position; according to the FEB's commander, this kept the enemy \"silent and motionless\"."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "Daniel Evangelho Gonçalves, Olho nele! Esquadrilhas de Ligação e Observação: vigília constante em defesa da Pátria, Instituto Histórico-Cultural da Aeronáutica (INCAER), 2016. Cites F. Vasques Vilanova, Com a 1ª ELO na Itália (1991); Elber de Mello Henriques, A FEB doze anos depois (1959); Mascarenhas de Moraes, A FEB pelo seu comandante (1960 ed.); and the report by General Cordeiro de Farias.",
+      "url": "https://www2.fab.mil.br/incaer/images/eventgallery/instituto/Opusculos/Textos/opusculo_Olho_Nele.pdf"
+    },
+    {
+      "texto": "Daniel Evangelho Gonçalves, \"Olho nele\": a 1ª ELO nos céus da Itália, Ideias em Destaque journal no. 55, INCAER, 2020.",
+      "url": null
+    },
+    {
+      "texto": "Daniela Alves Ferreira, Os olhos do céu: a atuação da 1ª ELO na Segunda Guerra Mundial, Brazilian Army Aviation Instruction Center, 2023.",
+      "url": null
+    },
+    {
+      "texto": "A ELO — FEB Virtual Museum (Brazilian Army)",
+      "url": "https://museuvirtualdafeb.eb.mil.br/a-elo/"
+    },
+    {
+      "texto": "A 1ª Esquadrilha de Ligação e Observação na Campanha da Itália (1944–1945) — História da FAB, by Rudnei Cunha",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2021/01/07/a-1a-esquadrilha-de-ligacao-e-observacao-na-campanha-da-italia-1944-1945/"
+    },
+    {
+      "texto": "Piper L-4H Cub — História da FAB, by Rudnei Cunha",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2021/02/02/piper-l-4h-cub/"
+    },
+    {
+      "texto": "Dia da Aviação de Reconhecimento da FAB — Aerospace Museum (MUSAL)",
+      "url": "https://www2.fab.mil.br/musal/index.php/curiosidades-historicas-item-de-menu/790-dia-da-aviacao-de-reconhecimento-da-fab-2"
+    },
+    {
+      "texto": "Atlas Histórico do Brasil, FGV — entry on the 1st ELO",
+      "url": "https://atlas.fgv.br/verbete/8823"
+    },
+    {
+      "texto": "When the Piper Cub roamed the battlefield — War on the Rocks, 2017, summarizing Edgar F. Raines Jr., Eyes of Artillery (U.S. Army Center of Military History, 2000)",
+      "url": "https://warontherocks.com/2017/12/when-the-piper-cub-roamed-the-battlefield/"
+    },
+    {
+      "texto": "FEB: há 80 anos a artilharia brasileira encerrava sua campanha na Itália — Defesa em Foco",
+      "url": "https://www.defesaemfoco.com.br/feb-ha-80-anos-a-artilharia-brasileira-encerrava-sua-campanha-na-italia/"
+    },
+    {
+      "texto": "Artilharia Expedicionária — Memorial da FEB; and Artilharia Divisionária da FEB — the blog O Resgate FEB",
+      "url": "https://memorialdafeb.com/2024/07/12/artilharia-expedicionaria/"
+    },
+    {
+      "texto": "M101 howitzer — English Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/M101_howitzer"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E3-1a-elo-capa.jpg",
+      "alt": "High-wing light plane, with the American star and the letters GF on the fuselage, flies just above a plowed field; in the background, a stone farmhouse, dirt roads and olive trees",
+      "legenda": "A Cub hedgehopping on a patrol flight in Italy, on 1 May 1944. The plane belongs to an air section of the American artillery, not to the 1st ELO; it is from the same family of planes the Brazilian flight received months later.",
+      "autor": "U.S. Army Signal Corps",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:SC_190478-S_-_A_Cub_plane_hedgehopping_on_a_routine_patrol_flight._1_May,_1944,_Italy._(49621725308).jpg",
+      "tipo": "epoca",
+      "ano": "1944",
+      "foco": "70% 75%"
+    },
+    {
+      "arquivo": "E3-1a-elo-artilharia-feb.jpg",
+      "alt": "Brazilian soldiers in helmets prepare artillery shells lined up on the ground; in the background, on the left, the wheel and carriage of a howitzer",
+      "legenda": "FEB gunners prepare ammunition on the Gothic Line, in 1944. These were the guns the Pipers observed for.",
+      "autor": "U.S. Army Signal Corps",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Brazilian_Artillery,_Gothic_Line_WWII.jpg",
+      "tipo": "epoca",
+      "ano": "1944"
+    },
+    {
+      "arquivo": "E3-1a-elo-central-de-tiro.jpg",
+      "alt": "In a whitewashed room, a soldier bent over a plotting board works on a map, beneath protractors hanging on the wall; on the right, another, seated, talks on the telephone and takes notes",
+      "legenda": "The other end of the radio: the fire direction center of an American artillery battalion, the 937th, in the Sessa area, Italy, on 5 May 1944. One man at the gridded map, another on the telephone.",
+      "autor": "U.S. Army Signal Corps",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:SC_190479-S.jpg",
+      "tipo": "epoca",
+      "ano": "1944",
+      "foco": "50% 40%"
+    },
+    {
+      "arquivo": "E3-1a-elo-carta-belvedere.jpg",
+      "alt": "Section of a gridded topographic map with dozens of red symbols for enemy positions along a crest, the village of Gaggio Montano and a title box in English and Portuguese with the word Secreto",
+      "legenda": "Section of the \"Enemy Defence Overprint No. 6\", from the American IV Corps, of 19 February 1945, titled in English and Portuguese: the German positions in the Monte Castello area, two days before the attack. In red, what came from aerial photographs.",
+      "autor": "U.S. Army (10th Mountain Division) — Denver Public Library / DPLA",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Enemy_defence_overprint_no._6_-_DPLA_-_399f49db31a63e676d8960085fbc007b.jpg",
+      "tipo": "carta",
+      "ano": "1945"
+    },
+    {
+      "arquivo": "E3-1a-elo-generais.jpg",
+      "alt": "Three Brazilian generals in tunics and garrison caps, standing side by side in a field; behind them, soldiers and a flag",
+      "legenda": "General Mascarenhas de Moraes, commander of the FEB, in the center, between Generals Zenóbio da Costa and Cordeiro de Farias, the latter the commander of the Divisional Artillery.",
+      "autor": "Exército Brasileiro",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Brazilian_Generals.jpg",
+      "tipo": "epoca"
+    },
+    {
+      "arquivo": "E3-1a-elo-truscott.jpg",
+      "alt": "An American general in a peaked cap and leather jacket pins a decoration on the chest of a Brazilian serviceman in helmet and glasses, with the Brasil badge on his shoulder",
+      "legenda": "General Lucian Truscott decorates a Brazilian serviceman in Italy, on 19 May 1945. It was Truscott who handed the Air Medal to the men of the flight with more than 35 missions; the photo does not identify the man being decorated.",
+      "autor": "Agência Nacional — Arquivo Nacional",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Soldados_da_Força_Expedicionária_Brasileira_na_Itália_(11).jpg",
+      "tipo": "epoca",
+      "ano": "1945"
+    }
+  ],
+  "proximo": "senta-a-pua"
+}

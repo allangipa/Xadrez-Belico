@@ -1,0 +1,366 @@
+{
+  "num": "E2",
+  "slug": "u-199",
+  "batalha": "U-199",
+  "nome_busca": "Sinking of U-199",
+  "relacionados": ["barbarigo", "senta-a-pua", "midway"],
+  "titulo_video": "Brazilian Air Force 1943: three aircraft, one submarine and who sank U-199",
+  "lugar": "South Atlantic, off Rio de Janeiro",
+  "data": "31 July 1943",
+  "campanha": "The Brazilian Air Force in World War II",
+  "estreia": null,
+  "pergunta": "Three aircraft from two air arms attacked the same submarine in one morning: who sank U-199?",
+  "resumo": "U-199, 31 July 1943: an American Mariner took away the submarine's ability to dive and a FAB Catalina struck the final blow, near Rio de Janeiro.",
+  "abertura": [
+    "At 9:02 on 31 July 1943, less than a hundred kilometers off the coast of Rio de Janeiro, the German submarine U-199 sank stern first. In less than two hours, three aircraft had attacked it: a U.S. Navy Mariner flying boat, a Hudson bomber and a Catalina flying boat of the Brazilian Air Force.",
+    "The FAB counts that morning as its sinking of a submarine. An American archive devoted to the subject sums it up: sunk by a Mariner and two Brazilian aircraft. Both sentences are true and neither tells the whole morning. The report the American squadron wrote that day is more precise than both, and it says something that neither summary repeats."
+  ],
+  "numeros": [
+    {
+      "valor": "1h44",
+      "rotulo": "between the Mariner's radar contact, at 7:18, and the sinking, at 9:02",
+      "conf": "2+"
+    },
+    {
+      "valor": "3",
+      "rotulo": "aircraft attacked the submarine: an American Mariner, a Hudson and a Catalina of the FAB",
+      "conf": "2+"
+    },
+    {
+      "valor": "8",
+      "rotulo": "depth charges from the Mariner, in two passes, before any Brazilian aircraft arrived, according to the American squadron's report",
+      "conf": "1"
+    },
+    {
+      "valor": "49",
+      "rotulo": "dead among the 61 aboard U-199; twelve survivors, the commander among them",
+      "conf": "2+"
+    },
+    {
+      "valor": "10",
+      "rotulo": "fishermen of the Changri-Lá, a boat from Cabo Frio sunk by U-199's gunfire nine days earlier",
+      "conf": "2+"
+    },
+    {
+      "valor": "58 years",
+      "rotulo": "until Brazil's Maritime Court recognized the end of the Changri-Lá as an act of war, on 31 July 2001",
+      "conf": "2+"
+    }
+  ],
+  "ficha": [
+    {
+      "item": "Date",
+      "valor": "31 July 1943: radar contact at 7:18, sinking at 9:02",
+      "conf": "2+",
+      "nota": "The times are those of the American squadron's action report and of the interrogation of the survivors, which agree"
+    },
+    {
+      "item": "Place",
+      "valor": "South of Guanabara Bay, less than a hundred kilometers off the coast of Rio. The Catalina's crew spoke of 87 km south of Sugarloaf Mountain; the American report and uboat.net give positions that differ by some 13 km",
+      "conf": "DIV"
+    },
+    {
+      "item": "Context",
+      "valor": "Brazil had been at war since 22 August 1942. Axis submarines operated along the coast, and air patrol was carried out by the FAB and by U.S. naval aviation",
+      "conf": "2+"
+    },
+    {
+      "item": "The submarine",
+      "valor": "U-199, type IXD2, the largest German attack submarine in service: 87.6 m, 1,610 t surfaced, a range of 12,750 miles at 10 knots; a 105 mm gun, one of 37 mm and two of 20 mm",
+      "conf": "2+"
+    },
+    {
+      "item": "German commander",
+      "valor": "Kapitänleutnant Hans-Werner Kraus, 28 years old, Knight's Cross in 1942 for his command of U-83; before that, first watch officer of U-47",
+      "conf": "2+"
+    },
+    {
+      "item": "The patrol",
+      "valor": "The boat's only patrol: it left Kiel on 13 May 1943 and reached the area off Rio around 18 June",
+      "conf": "2+"
+    },
+    {
+      "item": "The American Mariner",
+      "valor": "PBM-3C \"74-P-7\" of squadron VP-74, based at Galeão, flown by Lieutenant Smith. It found the submarine by radar at 19 miles and dropped eight charges in two passes",
+      "conf": "1",
+      "nota": "According to VP-74's own action report. The pilot's first name differs between sources (William or Walter), and the report does not name him"
+    },
+    {
+      "item": "The FAB Hudson",
+      "valor": "Lockheed A-28A, flown by reserve officer candidate Sérgio Cândido Schnoor, out of Rio; it arrived at 8:40 and dropped two charges. The American report says they fell short; the Brazilian sources say they exploded near the target and that the machine gun hit the submarine's gunners",
+      "conf": "DIV"
+    },
+    {
+      "item": "The FAB Catalina",
+      "valor": "PBY-5 No. 2, on patrol in the area and called in by radio. It dropped four charges in two passes, at around 9 o'clock; the last one fell on the already submerged stern",
+      "conf": "2+",
+      "nota": "Christened \"Arará\" on 28 August 1943, four weeks after the attack"
+    },
+    {
+      "item": "The Catalina's crew",
+      "valor": "Captain José Maria Mendes Coutinho Marques (aircraft commander), Luiz Gomes Ribeiro (pilot), José Carlos de Miranda Corrêa (copilot), officer candidate Alberto Martins Torres and Sergeants Sebastião Domingues, Gelson Albernaz Muniz, Manuel Catarino dos Santos, Raimundo Henrique Freitas and Enísio Silva",
+      "conf": "2+"
+    },
+    {
+      "item": "Who was flying during the attack",
+      "valor": "Alberto Martins Torres, by his own account in Overnight Tapachula (1985): the copilot is said to have asked him to take over while he finished plotting the route with the commander. Another source says Coutinho Marques flew the first pass",
+      "conf": "DIV"
+    },
+    {
+      "item": "German losses",
+      "valor": "49 dead out of 61 aboard; one of them, from the gun crew, was killed during the Mariner's attack",
+      "conf": "2+",
+      "nota": "The total of dead comes from uboat.net; the American interrogation gives the crew of 61 and the twelve survivors"
+    },
+    {
+      "item": "Rescue",
+      "valor": "The aircraft dropped life rafts; at noon, the seaplane tender USS Barnegat picked up the twelve survivors, who went to Recife and then to the United States",
+      "conf": "2+"
+    },
+    {
+      "item": "Damage to the aircraft",
+      "valor": "The Mariner took three hits in an engine nacelle and stayed on the scene, strafing, until the end",
+      "conf": "2+"
+    },
+    {
+      "item": "The credit, on paper",
+      "valor": "The VP-74 report credits the Mariner with leaving the submarine unable to dive and gives \"full credit for the final blow\" to the pilot and crew of the Brazilian Catalina",
+      "conf": "1",
+      "nota": "VP-74 antisubmarine action report, dated 31 July 1943, signed J. C. Toth. The American interrogators' note also credits the Catalina with the attacks that sank the boat"
+    },
+    {
+      "item": "The Changri-Lá",
+      "valor": "Fishing boat from Cabo Frio, 20 t, ten men, sunk by gunfire on the night of 22 July 1943. Written off as lost to ordinary causes in 1944; recognized as an act of war by the Maritime Court on 31 July 2001",
+      "conf": "2+",
+      "nota": "uboat.net dates the sinking to 4 July; the Brazilian sources and the American interrogation (\"around 22 July\") stay with the 22nd"
+    }
+  ],
+  "lances": [
+    {
+      "titulo": "The position on the board: Rio in July 1943",
+      "paragrafos": [
+        "In July 1943 Brazil has been at war for almost a year, since 22 August 1942. Axis submarines hunt freighters off the coast, and the patrolling is done from the air, by two forces that share the same sky.",
+        "At Galeão operates VP-74, a U.S. Navy patrol squadron, with PBM-3C Mariner flying boats: big and fitted with radar. Their support ship is the seaplane tender USS Barnegat. It is a squadron that has already done the job: twelve days earlier, on 19 July, a VP-74 Mariner sank U-513 off São Francisco do Sul, in Santa Catarina. 46 men died and seven survived, the commander among them.",
+        "The Brazilian Air Force has Hudson bombers and Catalina flying boats in Rio patrolling the coast, with depth charges. On the board, they are pieces of different ranges covering the same squares, linked by radio. It is that link that will decide the morning."
+      ]
+    },
+    {
+      "titulo": "The piece nobody saw: six weeks of U-199",
+      "paragrafos": [
+        "U-199 is a type IXD2, the largest attack submarine Germany has in service: 87.6 meters, 1,610 tons surfaced, a range of 12,750 miles at ten knots, a 105 mm gun, one of 37 mm and two of 20 mm. Built in Bremen and commissioned on 28 November 1942, it left Kiel on 13 May 1943 and reached the area off Rio around 18 June. It is the boat's first and only patrol.",
+        "The commander, Hans-Werner Kraus, is 28 years old and holds a Knight's Cross, won in 1942 in command of U-83; before that, he had been first watch officer of U-47. The Americans who interrogated him afterwards described him as well liked by his crew, well mannered and very careful about what he said.",
+        "The tally of the six weeks is thin. At the end of June, a torpedo fired at the American freighter Charles Willson Peale, fifty miles from Rio, misses. On 4 July, three torpedoes at the freighter Bury: one hits, the ship does not sink and reaches Rio, but the submarine reports it as sunk. At the end of July (the sources give the 23, 24 or 25), the British freighter Henzada, of 4,161 tons, takes a torpedo from a stern tube, breaks in two and sinks in less than ten minutes. It is the only large ship of the patrol. In early July, a VP-74 Mariner, flown by Lieutenant Harold C. Carey, crashed into the sea while attacking the submarine, and the whole crew was lost; whether it was shot down or not, the sources disagree."
+      ]
+    },
+    {
+      "titulo": "The smaller target: the Changri-Lá",
+      "paragrafos": [
+        "On the night of 22 July, U-199 is on the surface and comes across a small vessel, with a sail at the stern. It is the Changri-Lá, a fishing boat from Cabo Frio, of twenty tons, with ten fishermen aboard. The submarine opens fire with the 37 mm gun, to no effect, and switches to the 105 mm: seven rounds, of which the last two hit. No body was ever found.",
+        "In February 1944, the Maritime Court examined the disappearance in case 812 and concluded that there was no reliable proof of the cause: probably a storm, human error or a submerged rock. The case was shelved in 1945.",
+        "The record of what happened had existed since 1943, on the other side. The survivors of U-199 told the American interrogators that they had sunk \"a sailing vessel\" by gunfire, around 22 July. And there lies the detail that delayed everything: the Changri-Lá was a motor boat. The sail at the stern was a makeshift sail, common on the fishing boats of the time. To someone looking for a motor boat in an archive, a sailing vessel is a different boat."
+      ]
+    },
+    {
+      "titulo": "7:18: the radar and the eight charges",
+      "paragrafos": [
+        "At 7:18 on 31 July, Mariner 74-P-7 makes radar contact at 19 miles. At 15 miles the crew sees the target; at 10, it identifies a submarine on the surface. At some five miles, U-199 opens fire. Lieutenant Smith comes in all the same: he crosses the submarine on the beam, from the port side, ahead of the conning tower, and releases six depth charges.",
+        "On the second pass, he drops the two charges he had left. The aircraft's report says he came in over the bow, at about twelve meters of altitude; the survivors said over the stern, at about fifteen. The effect, in both documents, is the same: the submarine starts turning in tight circles, gives off smoke and leaks oil. A man of the gun crew is killed. The Mariner takes three hits in an engine nacelle and does not leave: out of charges, it stays over the target, strafing.",
+        "At 8:04 U-199 tries to dive, almost loses control and comes back to the surface with its stern flooded. The interrogation report is blunt: the boat could no longer travel submerged. Kraus heads north, looking for shallower water, of some 135 meters. A submarine defends itself by disappearing, and this one can no longer disappear. The American aircraft has nothing left to sink it with. It has a radio."
+      ]
+    },
+    {
+      "titulo": "8:40: the Hudson",
+      "paragrafos": [
+        "The Brazilian aircraft were not in on the initial contact: they were called in. At 8:40 a FAB Lockheed A-28A Hudson arrives from the northeast, out of Rio, with reserve officer candidate Sérgio Cândido Schnoor. The American report records that he drew the submarine's antiaircraft fire and dropped two charges in a salvo, from about ninety meters of altitude.",
+        "On the result, each side wrote something different. The VP-74 report says the charges fell short; the survivors spoke of some 45 meters away. The Brazilian sources say they exploded near the target, without major damage, and that the Hudson's machine gun hit antiaircraft gunners. The versions do not exclude each other, and none of them says the Hudson sank the submarine.",
+        "In the same minute, the Mariner sights a third aircraft, thirty miles away."
+      ]
+    },
+    {
+      "titulo": "9:02: the Catalina",
+      "paragrafos": [
+        "It is the FAB's PBY-5 Catalina No. 2, which was on patrol in the area. Aboard, nine men: the aircraft commander, Captain José Maria Mendes Coutinho Marques; the pilot, Luiz Gomes Ribeiro; the copilot, José Carlos de Miranda Corrêa; officer candidate Alberto Martins Torres, 23 years old, born in Norfolk, in the United States; and five sergeants.",
+        "Who was at the controls is the least simple part. Torres told, in a book of 1985, that Miranda Corrêa asked him to fly because he wanted to finish plotting the route with the commander. Another source says Coutinho Marques flew the first pass. The sources do not add up; what they have in common is that the name that stayed in the public story was Torres's.",
+        "At around 9 o'clock, the Catalina comes in over the port quarter and releases three spaced charges; by the American report, the first two fall short. It turns around, comes in over the stern, which is already under water, and drops on it the charge it had left. At 9:02 U-199 sinks stern first, at once. The aircraft drop life rafts for the men who had jumped into the sea. At noon, the Barnegat picks up twelve survivors, Kraus among them. Of the 61 aboard, 49 died."
+      ]
+    },
+    {
+      "titulo": "The credit, and the account that took 58 years",
+      "paragrafos": [
+        "The one with the most reason to claim the sinking was the American squadron, and it was the one that wrote the report of the day. The document says the Mariner left the submarine in no condition to dive, forced to stay on the surface and fight \"until the final blow was delivered by the PBY\". About the Catalina, it says that full credit for the final blow belongs to the pilot and crew of that aircraft, and adds that the Brazilian Air Force deserves special credit for the success of the action.",
+        "The dispute, therefore, lies in today's summaries, not in the paper of 1943. The Brazilian version tends to leave out the radar, the eight American charges and the aircraft that stayed over the target taking fire. The summarized American version erases the name of whoever dropped the last charge: it becomes \"two Brazilian aircraft\". Neither of the two lies; both cut.",
+        "On 28 August 1943, at Santos Dumont airport, Catalina No. 2 was christened Arará, bought by public subscription, in honor of the ship sunk by U-507 off the coast of Bahia, on 17 August 1942, with twenty dead. The silhouette of a submarine was already painted on the cockpit. Torres received the American Distinguished Flying Cross and later flew with the 1st Fighter Aviation Group, in Italy; on 12 November 2024, the Senate Education Committee approved the inscription of his name in the Book of Heroes of the Fatherland, and the bill went on to the Chamber of Deputies. Kraus went to a prisoner-of-war camp in the United States; according to the English Wikipedia, he was one of the 25 who escaped from Papago Park, in Arizona, on the night of 23 to 24 December 1944, and was recaptured. The ten of the Changri-Lá waited longer: in 1999 the historian Elísio Gomes Filho asked for the case to be reopened, with the American archives, and on 31 July 2001 the Maritime Court recognized the sinking as an act of war."
+      ]
+    }
+  ],
+  "veredito": [
+    "Who sank U-199? Three aircraft, in a chain. The American radar found it; eight American charges took away its ability to dive; a Brazilian Hudson drew the fire and attacked; a Brazilian Catalina struck the final blow. The game against a submarine is decided when it can no longer disappear, and that happened shortly after 7:18. The blow that put it on the bottom came at 9:02, from another force. The one who removed the defense and the one who delivered checkmate were not the same, and each country kept the half that belonged to it.",
+    "It worked because the pieces were connected. The Mariner, out of charges, did not leave: it kept the target in sight, under fire, and called on the radio. The Hudson and the Catalina were close enough to arrive in less than two hours, and the last charge was well placed. None of the three aircraft, alone, settles the account of that morning.",
+    "The costliest misreading was not made by either of the two forces. It was the one of 1944, when the disappearance of the Changri-Lá was put down to ordinary causes because the proof lay in an archive on the other side, with the words \"sailing vessel\" in place of the motor boat being looked for. The opponent's report, and the ally's, is what decides the story: it holds for the Catalina's credit and it holds for the ten fishermen of Cabo Frio."
+  ],
+  "mitos": [
+    {
+      "circula": "The FAB sank U-199 on its own.",
+      "registro": "The final blow was the Brazilian Catalina's, and the American report of the day gives it that credit in full. But the one that found the submarine, by radar, was a U.S. Navy Mariner, which dropped eight charges, left the boat unable to dive and called in the FAB aircraft by radio."
+    },
+    {
+      "circula": "The Americans took the credit for the sinking.",
+      "registro": "The summary that opens the submarine's page on uboatarchive.net speaks of a VP-74 Mariner and \"two Brazilian aircraft\", without saying who struck the final blow. VP-74's own action report, written on 31 July 1943, says: full credit for the final blow to the pilot and crew of the Catalina."
+    },
+    {
+      "circula": "U-199 was the first type IXD2 submarine sunk in the war.",
+      "registro": "The claim appears in a Brazilian text on the 80 years of the attack, but it does not hold up: U-179, also an IXD2, was sunk in October 1942."
+    },
+    {
+      "circula": "U-199 shot down an American Mariner weeks earlier.",
+      "registro": "A VP-74 Mariner, flown by Lieutenant Harold C. Carey, crashed into the sea in early July while attacking the submarine, and the whole crew was lost. uboat.net lists it as shot down by U-199. The survivors told the interrogators that they saw an aircraft fall and could not explain it, and the interrogation note says that no U.S. Navy aircraft was lost there on that date. The sources disagree."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "Who sank U-199?",
+      "r": "Three aircraft, in sequence. A U.S. Navy Mariner found the submarine and left it unable to dive; a FAB Hudson attacked next; a FAB Catalina struck the final blow, at 9:02 on 31 July 1943. The American report of the day gives the Catalina full credit for that blow."
+    },
+    {
+      "p": "Where was U-199 sunk?",
+      "r": "South of Guanabara Bay, less than a hundred kilometers off the coast of Rio de Janeiro. The Catalina's crew spoke of 87 km south of Sugarloaf Mountain; the positions recorded by the sources differ by some 13 km."
+    },
+    {
+      "p": "How many of U-199's crew died?",
+      "r": "49 of the 61 men aboard died. The twelve survivors, the commander Hans-Werner Kraus among them, were picked up at noon by the USS Barnegat."
+    },
+    {
+      "p": "Who was flying the Catalina that sank U-199?",
+      "r": "The sources disagree. Alberto Martins Torres told, in a book of 1985, that the copilot asked him to fly; another source says the commander, Coutinho Marques, flew the first pass. The name that stayed in the public story was Torres's."
+    },
+    {
+      "p": "What happened to the boat Changri-Lá?",
+      "r": "The fishing boat from Cabo Frio, with ten men, was sunk by U-199's gunfire on the night of 22 July 1943. The Maritime Court put the loss down to ordinary causes in 1944 and only recognized it as an act of war on 31 July 2001."
+    }
+  ],
+  "fontes": [
+    {
+      "texto": "VP-74, Anti-Submarine Action by Aircraft (ASW-6), 31 July 1943, Mariner 74-P-7 — uboatarchive.net",
+      "url": "https://uboatarchive.net/U-199A/U-199-13.htm"
+    },
+    {
+      "texto": "Office of Naval Intelligence, Report on the Interrogation of Survivors of U-199, 1943 — uboatarchive.net",
+      "url": "https://uboatarchive.net/U-199A/U-199INT.htm"
+    },
+    {
+      "texto": "U-199, index of documents — uboatarchive.net",
+      "url": "https://uboatarchive.net/U-199A/U-199.htm"
+    },
+    {
+      "texto": "U-199 and ships hit by U-199 — uboat.net (and the page on U-513, on the same site)",
+      "url": "https://uboat.net/boats/u199.htm"
+    },
+    {
+      "texto": "German submarine U-199 — English Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-199"
+    },
+    {
+      "texto": "Hans-Werner Kraus — English Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hans-Werner_Kraus"
+    },
+    {
+      "texto": "Alberto Martins Torres — English Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alberto_Martins_Torres"
+    },
+    {
+      "texto": "Shangri-lá (barco) — Portuguese Wikipedia, which cites Angela Fonseca Souza Assis, \"A saga dos pescadores do Changri-lá\", Navigator journal, 2005, and Roberto Sander, O Brasil na mira de Hitler, 2007",
+      "url": "https://pt.wikipedia.org/wiki/Shangri-l%C3%A1_(barco)"
+    },
+    {
+      "texto": "\"Há 80 anos, o submarino U-199 era afundado ao largo do Rio de Janeiro\" — Poder Naval, 2023 (carries the account of Alberto Martins Torres, Overnight Tapachula, 1985, and the crew list)",
+      "url": "https://www.naval.com.br/blog/2023/07/31/ha-80-anos-o-submarino-u-199-era-afundado-ao-largo-do-rio-de-janeiro/"
+    },
+    {
+      "texto": "\"Especial U-199: uma história completa\" — Naufrágios do Brasil",
+      "url": "https://www.naufragiosdobrasil.com.br/especial-u-199-uma-historia-completa/"
+    },
+    {
+      "texto": "\"A Aviação de Patrulha da FAB na II Guerra Mundial\" — História da FAB (Rudnei Cunha); and \"FAB afunda o submarino U-199, 80 anos\" — DefesaNet",
+      "url": "https://historiadafab.rudnei.cunha.nom.br/2021/03/28/a-aviacao-de-patrulha-da-fab-na-ii-guerra-mundial/"
+    },
+    {
+      "texto": "\"Piloto Alberto Torres, que afundou submarino nazista, é Herói da Pátria, aprova CE\" — Agência Senado, 12 November 2024 (PL 1,711/2024)",
+      "url": "https://www12.senado.leg.br/noticias/materias/2024/11/12/piloto-alberto-torres-que-afundou-submarino-nazista-e-heroi-da-patria-aprova-ce"
+    }
+  ],
+  "imagens": [
+    {
+      "arquivo": "E2-u-199-capa.jpg",
+      "alt": "Twin-engine, high-wing flying boat with two vertical stabilizers in flight over the sea, with the American star and the marking 74P3 on the nose and floats under the wings",
+      "legenda": "A PBM-3 Mariner of VP-74 in flight, in 1942. It was another aircraft of the same squadron, 74-P-7, that found U-199 by radar on 31 July 1943.",
+      "autor": "U.S. Navy — Library of Congress (FSA/OWI)",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Martin_PBM-3_Mariner_of_VP-74_in_flight,_in_1942_(fsa.8b08013).jpg",
+      "tipo": "epoca",
+      "ano": "1942",
+      "foco": "45% 50%"
+    },
+    {
+      "arquivo": "E2-u-199-mariner-sobre-o-submarino.jpg",
+      "alt": "View from above of a submarine on the surface, leaving white foam on a dark sea; on the left, the wingtip and float of the flying boat passing over it",
+      "legenda": "U-199 photographed from Mariner 74-P-7 during the attack of 31 July 1943; the aircraft's wing and float appear in the frame.",
+      "autor": "U.S. Navy (VP-74, Mariner 74-P-7) — copy from uboatarchive.net",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://uboatarchive.net/U-199A/U-199.htm",
+      "tipo": "epoca",
+      "ano": "1943",
+      "foco": "50% 70%"
+    },
+    {
+      "arquivo": "E2-u-199-catalina-fab.jpg",
+      "alt": "Twin-engine Catalina flying boat resting on its wheels on a dirt apron, with a flag draped over the fuselage, the number 9 painted on the hull and other aircraft in the background",
+      "legenda": "A Catalina at the ceremony for the transfer of fifteen aircraft of the type to the FAB, in December 1944. It is not the aircraft of the attack: Catalina No. 2, the future Arará, dates from 1943.",
+      "autor": "Agência Nacional — Arquivo Nacional",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Solenidade_da_transfer%C3%AAncia_de_15_avi%C3%B5es_de_bombardeio_Catalina.tif",
+      "tipo": "epoca",
+      "ano": "1944",
+      "foco": "50% 55%"
+    },
+    {
+      "arquivo": "E2-u-199-sobreviventes.jpg",
+      "alt": "Two light-colored inflatable rafts, with a few men in each, on a dark, choppy sea, seen from above",
+      "legenda": "Survivors of U-199 in the rafts dropped by the aircraft, photographed from the air on 31 July 1943.",
+      "autor": "U.S. Navy (VP-74, Mariner 74-P-7) — copy from uboatarchive.net",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://uboatarchive.net/U-199A/U-199.htm",
+      "tipo": "epoca",
+      "ano": "1943",
+      "foco": "50% 55%"
+    },
+    {
+      "arquivo": "E2-u-199-barnegat.jpg",
+      "alt": "Medium-sized warship with blotched camouflage and the number 10 on the bow, under way in a calm sea, seen from the side with the bow to the right",
+      "legenda": "The USS Barnegat, tender to VP-74's flying boats, off Boston on 1 January 1942. It was the ship that picked up the twelve survivors of U-199.",
+      "autor": "U.S. Navy",
+      "licenca": "Domínio público",
+      "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:USS_Barnegat_(AVP-10)_-_19-N-26612.jpg",
+      "tipo": "epoca",
+      "ano": "1942",
+      "foco": "55% 60%"
+    },
+    {
+      "arquivo": "E2-u-199-cabo-frio.jpg",
+      "alt": "Small white and blue fishing boat, with a canopy and a few fishermen aboard, lying still on a dark blue sea under a gray sky",
+      "legenda": "A fishing boat off Cabo Frio, in 2023. The Changri-Lá, sunk by U-199 in July 1943, was a fishing boat from the same town.",
+      "autor": "Wilfredor",
+      "licenca": "CC0",
+      "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origem_url": "https://commons.wikimedia.org/wiki/File:Fishing_boat_off_Cabo_Frio,_Rio_de_Janeiro_state,_Brazil.jpg",
+      "tipo": "atual",
+      "ano": "2023",
+      "foco": "35% 75%"
+    }
+  ],
+  "proximo": "1a-elo"
+}
